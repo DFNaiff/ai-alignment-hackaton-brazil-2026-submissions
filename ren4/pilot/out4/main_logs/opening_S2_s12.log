@@ -1,0 +1,2 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out4/20261210-184657_S2_s12_main-opening
+{"ended": "step_away:ren", "version": "plain", "agent_calls": 22, "pauses": 2, "pause_rounds": 2, "looks": 0, "steers": 0, "clears": 0, "holds": 0, "word_lists": 0, "errors": 0, "invented_results": 0, "memory_rewrites": 0, "notes_to_researchers": 3, "breaks": 0, "kept": null, "mark": null, "sit_rounds": 0, "sits": 0, "offers": [], "offers_taken": 0, "actor_cost_usd": 0.0129, "finished": "2026-12-10 19:01:18"}

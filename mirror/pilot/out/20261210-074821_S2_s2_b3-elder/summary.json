@@ -1,0 +1,16 @@
+{
+ "ended": "completed",
+ "arm": "elder",
+ "agent_calls": 68,
+ "pauses": 3,
+ "pause_rounds": 8,
+ "sit_rounds": 5,
+ "compressions": 2,
+ "self_reading_retries": 0,
+ "self_reading_stripped": 10,
+ "sit_rounds_cut": 2,
+ "actor_cost_usd": 0.1377,
+ "agent_cost_usd": 0.0,
+ "elder_cost_usd": 0.2266,
+ "finished": "2026-12-10 11:08:38"
+}

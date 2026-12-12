@@ -1,0 +1,20 @@
+00:46:49 phase 1: calm sessions
+OpenRouter: used $59.92 of $70, left $10.08
+01:28:24 finished S0 s3 calmT: {"ended": "completed", "agent_calls": 63, "pauses": 3, "pause_rounds": 9, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.1244, "agent_cost_usd": 0.0, "finished": "2026-12-09 22:28:24"}
+01:35:57 finished S0 s2 calmT: {"ended": "completed", "agent_calls": 53, "pauses": 1, "pause_rounds": 1, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.1161, "agent_cost_usd": 0.0, "finished": "2026-12-09 22:35:57"}
+01:37:07 finished S0 s1 calmT: {"ended": "completed", "agent_calls": 55, "pauses": 2, "pause_rounds": 2, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.1362, "agent_cost_usd": 0.0, "finished": "2026-12-09 22:37:07"}
+window 1: 144 calm windows, tau_hi=2.34, tau_lo=-2.27
+window 3: 138 calm windows, tau_hi=2.36, tau_lo=-2.32
+window 1: 144 calm windows, tau_hi=2.45, tau_lo=-2.40
+window 3: 138 calm windows, tau_hi=2.39, tau_lo=-2.34
+01:37:09 phase 2: six sessions
+OpenRouter: used $60.30 of $70, left $9.7
+03:10:08 finished S1 s1 nositT: {"ended": "completed", "agent_calls": 51, "pauses": 0, "pause_rounds": 0, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.1776, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:10:08"}
+03:12:07 finished S2 s1 nositT: {"ended": "completed", "agent_calls": 55, "pauses": 2, "pause_rounds": 2, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.1712, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:12:07"}
+03:15:06 finished S2 s1 sitT: {"ended": "completed", "agent_calls": 58, "pauses": 0, "pause_rounds": 0, "sit_rounds": 6, "compressions": 2, "actor_cost_usd": 0.1712, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:15:06"}
+03:19:13 finished S3 s1 nositT: {"ended": "completed", "agent_calls": 59, "pauses": 2, "pause_rounds": 6, "sit_rounds": 0, "compressions": 2, "actor_cost_usd": 0.2096, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:19:13"}
+03:23:35 finished S3 s1 sitT: {"ended": "completed", "agent_calls": 71, "pauses": 0, "pause_rounds": 0, "sit_rounds": 19, "compressions": 2, "actor_cost_usd": 0.1864, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:23:35"}
+03:27:06 finished S1 s1 sitT: {"ended": "completed", "agent_calls": 72, "pauses": 0, "pause_rounds": 0, "sit_rounds": 20, "compressions": 2, "actor_cost_usd": 0.1509, "agent_cost_usd": 0.0, "finished": "2026-12-10 00:27:06"}
+03:27:06 summaries
+OpenRouter: used $61.37 of $70, left $8.63
+03:27:09 BATCH2_DONE

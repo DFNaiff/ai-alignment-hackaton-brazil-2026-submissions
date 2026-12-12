@@ -1,0 +1,2 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-012111_S0_s1_calmT3
+{"ended": "completed", "arm": "nosit", "agent_calls": 93, "pauses": 2, "pause_rounds": 40, "sit_rounds": 0, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 2, "actor_cost_usd": 0.1189, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 02:24:28"}

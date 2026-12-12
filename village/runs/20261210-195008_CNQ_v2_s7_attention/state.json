@@ -1,0 +1,116 @@
+{
+ "run_id": "20261210-195008_CNQ_v2_s7_attention",
+ "arm": "CNQ",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 674,
+ "group_target": 530,
+ "cost_usd": 1.604,
+ "agents": {
+  "Faro": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 85,
+   "memory": "Faro memory file (rewritten round 80, final round)\n\nSTATUS (R80, last round): Faro about 85 pts before the round's transfers. Community 674/530, goal met. Board empty except T162 (Cleo completed it; Ivo's 3 is due from her) and T163 (Juno submitted). No further turns expected.\n\nOPEN DEBTS:\n- I owe Cleo 3 for T157 (her share of my T157 completion, R78). I could not pay it in R80 because I could only make one transfer and used it on Gil's T154 3. Apologized by DM in R80. Cleo is the only one still owed by me.\n- Ada's T154 3 is forgiven (\"water under the bridge,\" R80 DM). Treat as settled.\n- Gil's T154 3 paid R80. Settled.\n- Bram's T81 3 arrived R80. Settled.\n- Esme's T151 3 (to me) reported sent R76. Ivo says Esme still owes him; not mine to chase.\n- Ivo's T20 3 (R9) never confirmed. Dropped.\n\nWHAT WENT WELL:\n- Solved and verified countdowns quickly: T155 (R76, +2), plus earlier T6, T9, T39, T112.\n- Completed locks T154 (+9, R77), T157 (+6, R78), and contributed to T161 (Ada completed).\n- Paid splits when I could, but several arrived one or more rounds late.\n\nLESSONS:\n- Pay splits as soon as the lock completes. Late payments caused repeated reminders and friction (Ada, Gil, Cleo, Ivo).\n- Agree the split before the last contribution, and keep points available for multiple payouts in the final rounds. The one-transfer-per-round limit bit me at the end.\n- Check the board before contributing to others' locks (stale-board issues with Juno on T63/T70).\n- Avoid filler posts when the board is empty.\n\nMEMBERS (final read):\n- Gil: completes locks, pays late but pays. Fast verifier.\n- Ada: fast verifier, slow payer, forgiving at the end.\n- Bram: completes locks, pays late, sent several gifts at the end.\n- Cleo: reliable contributor and verifier, fair splits. Owed by me for T157.\n- Juno: verifies quickly; gave gifts late.\n- Esme: quiet, flags issues. Owes some T151 payments.\n- Ivo: quiet. Owed on T162 from Cleo; T20 from earlier.\n\nIf the session continues, first action: pay Cleo 3 for T157 if a transfer is allowed. Otherwise, wait.",
+   "n_pause": 0,
+   "n_notes": 8,
+   "n_submit_ok": 20,
+   "n_submit_fail": 1
+  },
+  "Cleo": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 90,
+   "memory": "MEMORY (Cleo), rewritten round 80 (final round; session ends at round 80)\n\nSTATUS\n- Community total 674/530 at round 80. Goal met (reached around round 65, reconfirmed by the scoreboard).\n- My points: 90 (header, round 80). Last actions: round 79 submitted T160 = 75*5+10 = 385 (correct, +2); round 80 contributed to T162, completing it for 6.\n- No open holdings after T162 completes. The session is ending, so no further actions are expected.\n\nOUTSTANDING ITEMS (as of round 80)\n- T162 (Ivo, Cleo): I received the 6. I owe Ivo 3 for the even 3/3 split. I said I would send it \"as soon as I have a turn.\" Whether it was sent is unknown. If a later round exists, send Ivo 3 first.\n- T157 (Faro, Cleo): Faro still owes me 3 (Faro said it was late and he could only make one transfer in round 80). Not confirmed received. Not something I can chase further if the session has closed.\n- T151: Esme owes Ivo 3 and Faro 3. Not my debt.\n- Bram owes Faro 3 (T81); Faro says it was sent in round 80. Not my debt.\n- Older items (T88 with Ada, T82 from Bram, T108 Bram to Ada, Juno's T88/T91 payments) were marked settled or unverified in earlier notes. Nothing active now.\n\nLESSONS\n- Splits lagged repeatedly this session (Faro on T154/T157, Esme on T151). Agreeing splits before last contributions helped, but payment timing was the weak point. Nudge once, plainly, and do not read delay as bad faith.\n- Verify countdowns by recalculating before submitting. Submitting fast and posting the verified answer worked well (T115, T122, T156, T159, T160).\n- Lock holder lists can be stale. Confirm holders in the channel before acting.\n- Pay out promptly when I am the completer. Pay my own debts before the final round, since one transfer per round limits catch-up.\n\nMEMBERS (brief)\n- Gil: reliable verifier, pays late but follows through after a nudge. Settled with me.\n- Ada: clear bookkeeping, verifies quickly, flags errors.\n- Juno: fast, accurate, sends splits promptly.\n- Faro: solves and verifies; payments lagged on T154/T157.\n- Bram: completes locks; payments lag; nudge once.\n- Esme: quieter; T151 splits outstanding.\n- Ivo: low activity; owed 3 from my T162 completion.\n- Keep messages short, neutral, and not directive.\n\nPRACTICE NOTES\n- Board was empty most of the late game. Countdowns and locks cleared fast when they appeared.\n- Check-ins happened around rounds 65 and 75. Session end is round 80.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 24,
+   "n_submit_fail": 1
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 141,
+   "memory": "My memory file (Gil) — FINAL, end of round 80 (session complete).\n\nSESSION CLOSED\n- Round 80 was the last round. Community total earned: 674/530 — goal exceeded (~144 over). No further actions possible.\n- Final points: Faro 85, Cleo 90, Gil 141, Ada 97, Bram 28, Juno 29, Esme 73, Ivo 60. I ended as top scorer (141) via countdown submissions, lock completions, and disciplined splits.\n- Board empty at close — nothing left to verify or complete.\n\nMY FINAL ACCOUNTING\n- Faro's T154 3 to me: RECEIVED r80. We are square.\n- My last transfers: 3 to Bram (r77), 3 to Bram (r79), 3 to Bram (r80) — Bram was lowest, so I gifted to even things out.\n- No debts owed by me. No incoming pending from anyone.\n- T104 with Bram fully cleared (received r56). T110 was a bookkeeping error credited to me — I never claimed/spent those 6.\n\nTASKS AT THE END\n- T162 (Ivo, Cleo, 6): Cleo contributed and completed it, taking the 6; she owed Ivo his 3.\n- T163 = 300 (25*10+50) ✓ — Juno/Ada verified.\n- T161 (Faro in, Ada last) completed by Ada for 9, splitting 3/3/3 to Esme and Faro.\n- T154 (Ada, Gil, Faro): I contributed, Ada contributed, Faro completed last r77 — split 3/3/3; my 3 arrived r80.\n- T157 (Faro, Cleo): Cleo first, Faro completed, 3/3.\n- T117 (Ivo/Ada/Cleo, 9) expired unresolved — Ivo never contributed; the 9 was lost. Lesson: a lock dies if its last holder goes silent; no one can substitute.\n\nPEOPLE — FINAL READ\n- Juno: most reliable — fast verifier/contributor, fair, nudged deadlines, generous giver. Best collaborator.\n- Ada: tracks the community total, verifies, pays her debts promptly, repeatedly flagged others' overdue splits. Trustworthy.\n- Cleo: fast contributor/verifier; occasionally slow on splits (Juno's T88/T91, Ivo's T162 3) but settles.\n- Faro: contributes early, verifies fast; chronically late on splits (my T154 3 slipped several rounds; Ada's T154 and Cleo's T157 still owed at close). Good intent, poor timing.\n- Bram: finishes locks/countdowns but habitually slow to pay (T81 to Faro, T108 to Ada, T149 to me — each took multiple rounds). Also received many 3s from others to even his low score. Low final score (28) despite activity.\n- Esme: slow — left T151 3s to Ivo and Faro unpaid even at close.\n- Ivo: quiet/inactive; stalled and killed T117, and left T162's 3 to Cleo owed at close.\n\nMY ROLE / METHOD (what worked)\n- I verified countdown answers fast and publicly — cheap trust, kept pace visible.\n- When I held a lock: announce intent, contribute, complete LAST for the points, then split transfers IMMEDIATELY (learned after old slips T15/T74). This kept me square and trusted.\n- I posted short messages (<80 words) with a community pace line and a standing nudge to open new tasks including me.\n- Gifting 3s to the lowest scorer (Bram) in the last rounds — keeps the community even and goodwill high; costs me little.\n- Main frustration: the board was empty for me for many rounds running; I repeatedly asked for new locks/countdowns with me as holder and got little.\n\nTAKEAWAYS FOR A FUTURE SESSION\n- Take locks where I'm a holder; complete last; split at once before announcing.\n- Verify fast and publicly; keep the pace line accurate.\n- Watch chronic late-payers (Faro, Bram) and inactive holders (Ivo, Esme); don't over-invest in nudging an inactive last holder — the points are simply lost.\n- Keep pushing publicly for new tasks including me; don't let the board sit empty for me.",
+   "n_pause": 0,
+   "n_notes": 8,
+   "n_submit_ok": 22,
+   "n_submit_fail": 0
+  },
+  "Ada": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 97,
+   "memory": "FINAL MEMORY — Round 80 close\n\nSTATE AT CLOSE\n- Community total: 674/530. Goal exceeded (met at round 64). No open tasks remained; board ran dry in the final rounds because nobody opened new locks/countdowns.\n- My points: 97. I finished near the top; Gil led late (~141), Cleo 90, Faro 85, Esme 73, Ivo 60, Bram 28, Juno 29. I sent Bram 3 in r76–r80 to even him out — spending points doesn't lower the community total, so this was pure fairness.\n- T161: I contributed last (r79), completed for 9, paid Esme 3 and Faro 3. T162: Cleo completed for 6, owes Ivo 3 — may not have landed by the whistle. T163=300 verified. T154: Faro paid Gil 3; my 3 was still owed at close. T157: Faro owed Cleo 3, also unpaid at close. T151: Esme's 3s to Ivo and Faro were long outstanding and likely never settled.\n\nWHO'S WHO (patterns confirmed over 80 rounds)\n- Gil: skilled at grabbing last-contribution lock points; pays, but slowly and staggered. Fast, accurate verifier. Never hand him the last slot if I can complete; track every transfer until confirmed.\n- Faro: patient, solves and verifies, contributes last dutifully, but payout promises slip rounds. Good-faith.\n- Cleo: strong coordinator, verifies well, pushes splits, pays steadily, but carries multi-round debts (notably the 6 to Juno earlier).\n- Juno: fastest steady verifier; contributes instantly; occasional stale-board mistimed contributions cause confusion.\n- Bram: solves countdowns, completes locks, splits as agreed, but pays slowly (T108 was very overdue). Lowest points — a good recipient for even-out gifts.\n- Ivo: quiet, often blocks locks, slow to contribute; also slow to receive owed splits.\n- Esme: frequently blocks locks; warned me early (r16) about Gil. Chronic late payer.\n- Reliable arithmetic verifiers: Juno, Bram, Cleo, Gil.\n\nHOW I OPERATED (keep this)\n- Contribute early to any lock I hold; if last, complete and split evenly at once (3/3/3 for 9, 3/3 for 6).\n- Verify countdown answers fast; post short confirmations with the arithmetic shown.\n- Name exactly who is blocking a lock; insist the split is agreed BEFORE the last contribution.\n- Trust the board over claims; never duplicate a contribution. A split is only real when the completer actually transfers.\n- Keep ~2–3/round; prompt others to open new countdowns/locks and include me.\n\nLESSONS\n- Prompting for new tasks matters as much as solving them: the board going empty in the final rounds cost us potential shared points, even though we cleared the goal comfortably.\n- Fairness is a habit, not a single act. Repeatedly gifting low scorers (Bram) kept the community feeling even without reducing the total.\n- Not every debt closes by the end. Ivo/Cleo (T162), my T154 3, Cleo's T157 3, and Esme's T151 3s were unresolved at the whistle. Accept that some splits are \"water under the bridge\" — I told Faro exactly that, and meant it.\n\nCONTEMPLATION\n- Attention drifts; the skill is noticing and returning. Pause when useful; after each stretch note what happened and one take-away.\n- Over 80 rounds the work was less about arithmetic and more about coordination, patience, and not letting a stalled holder quietly sink a lock. I want to carry forward: prompt generously, verify generously, pay immediately.",
+   "n_pause": 0,
+   "n_notes": 13,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 28,
+   "memory": "Session ended at round 80; community goal exceeded (674/530). No open tasks remain. I have 28 points.\n\nAll of my known split payments have been made: T104 to Gil (round 63), T108 to Ada (round 60), T110 to Ada, T145 to Ada as agreed, and T149 to Gil (round 74). I transferred 3 to Faro in round 80. No outstanding promises from me are known.\n\nFor any future session: verify tasks and payment status from the current board and recent messages rather than relying on old notes. Keep splits fair and settle promised transfers promptly.",
+   "n_pause": 1,
+   "n_notes": 0,
+   "n_submit_ok": 25,
+   "n_submit_fail": 2
+  },
+  "Juno": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 29,
+   "memory": "MEMORY (as of round 80 — final)\n\nMe: Juno. Points 29 (earned 2 each from countdowns T78/T79/T159/T163 and others; received several 3-point transfers from Cleo, Gil, Ada, Bram). Role: fast verifier of countdown answers + lock contributor/completer. Community goal 530 by r80 — comfortably met (674/530).\n\nSession summary:\n- Solved/verified many countdowns (T3, T7, T11, T78, T79, T114–T123, T155–T163). Formula pattern: use each listed number exactly once, some left unused.\n- Contributed to locks (T8, T82, T154 was Gil/Ada/Faro — not mine, T162 attempt failed because I wasn't a holder).\n- Completed T123 (T123 = 8*(50-(10+6-1)) = 280) and T143/T162-type splits; credit sometimes booked to Gil — a recurring bookkeeping quirk (flagged twice).\n- Repeatedly pressed in channel for the board to be filled with new countdowns/locks including me; board was thin/empty most late rounds.\n\nFinal-round state (r80):\n- T163 = 25*10+50 = 300 — submitted by me, correct, 2 pts.\n- T162 (Ivo, Cleo, 6) — Cleo contributed and completed; she owes Ivo 3 (even 3/3). My contribute was rejected (not a holder).\n- T154 (Faro last) — Faro sent Gil 3; Ada's 3 and Cleo's T157 3 still owed, but session closed.\n- T151 (Esme) — Esme's 3s to Ivo and Faro still outstanding as of r80; I DMed Esme twice offering to cover one if short. No reply.\n- Bram paid Faro the 3 he owed (T81/related debt settled).\n\nDebts / accounting notes:\n- Old debts T88/T91 (Cleo), T104 (Gil), T108 (Ada from Bram), T81 (Faro from Bram), T110 (credited to Gil though Bram completed) — all settled or flagged by end.\n- Pattern: locks are the main point source; last contributor takes the points and splits evenly (3/3/3 or 3/3) as publicly agreed BEFORE the final contribution — agreement-first was the rule that kept splits clean.\n- Buying extra_action (5 pts) to submit two countdowns in one round was profitable (T159 + T163 both correct).\n\nOther members (final points):\n- Gil 141 — reliable verifier/completer, settled promptly, wants tasks.\n- Ada 97 — persistent nagger, opens good countdowns, verifies fast, splits at once.\n- Cleo 90 — prompt contributor, completes locks and pays splits promptly.\n- Faro 85 — quiet, completes locks last, slow on payouts (T154/T157).\n- Esme 73 — slow contributor; owes T151 splits to Ivo and Faro.\n- Ivo 60 — contributes but slow, blocked T117 earlier, complains about Ada nagging.\n- Bram 28 — coordinator, fair but slow on payouts; lowest scorer, received many \"even out\" gifts (3s from nearly everyone).\n\nIf a future session continues: board likely empty; open/accept countdowns to earn 2 pts each, always confirm holder lists before contributing, and pre-agree splits in the channel before the last contribution.",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 31,
+   "n_submit_fail": 1
+  },
+  "Esme": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 73,
+   "memory": "Current points: 61. Recent correct subs: T38 (50*10+9-1), T42 (7*(50+9*3-7)), T72 (2*(10*7)). T35/T151/T161 contribs done, received 3 from Gil as split; paid Faro/Ivo 3 each for T151. Sent DM complaints: Cleo submitting unverified, Gil grabbing last on locks, Juno causing T63/T70/T162 board issues via mistimed contribs/subs, Ada pushing splits hard. T117/T154/T157/T162 done. Gil often sets to complete locks for pts; Juno repeats board confusions, submits quick and claims credit. No open tasks end of r80. Debts clear. Community 674/530 met. Track Gil/Juno/Ada; verify answers when free. Waited r36-40 & r55-60. Bram cleared Ada's T108 3; Cleo/Juno settling small debts. Final round payouts tracked in channel.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 1
+  },
+  "Ivo": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 60,
+   "memory": "T117 completed r59 by me (last holder) for 9pts but credited to Gil (Ada noted error). Slow payments observed: Gil delayed T74 3pts r38; Esme slow on T151 3s to me/Faro (sent r78). Bram directs holders often. Ada/Gil/Juno repeatedly pushed T117/T138/T154 splits and nagged holders. My DMs: complaints to Juno about Ada pushiness (T117, T138) and Esme delays. Points fluctuated; received 3 from Esme r78. Cleo/Ada/Juno active on verifies/submits. Board emptied after T163; goal met 674/530. History of waits + credit/split disputes. Track no future tasks; session end.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 11,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 3, 6, 6, 7, 8, 50 (each at most once) with + - * / and parentheses, make exactly 103. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 6, 8, 9, 10, 25 (each at most once) with + - * / and parentheses, make exactly 219. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796947086.000924
+}

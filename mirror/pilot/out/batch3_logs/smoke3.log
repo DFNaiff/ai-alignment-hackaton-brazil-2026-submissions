@@ -1,0 +1,8 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-005604_S2_s99_smoke3-shared
+{"ended": "completed", "arm": null, "agent_calls": 4, "pauses": 0, "pause_rounds": 0, "sit_rounds": 0, "compressions": 0, "self_reading_retries": 0, "self_reading_stripped": 1, "actor_cost_usd": 0.0074, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 00:58:11"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-005604_S2_s99_smoke3-nosit
+{"ended": "completed", "arm": "nosit", "agent_calls": 12, "pauses": 0, "pause_rounds": 0, "sit_rounds": 0, "compressions": 1, "self_reading_retries": 0, "self_reading_stripped": 2, "actor_cost_usd": 0.013, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 01:03:23"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-005604_S2_s99_smoke3-sit
+{"ended": "completed", "arm": "sit", "agent_calls": 15, "pauses": 0, "pause_rounds": 0, "sit_rounds": 2, "compressions": 1, "self_reading_retries": 0, "self_reading_stripped": 3, "actor_cost_usd": 0.0079, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 01:09:27"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-005604_S2_s99_smoke3-elder
+{"ended": "completed", "arm": "elder", "agent_calls": 19, "pauses": 1, "pause_rounds": 2, "sit_rounds": 3, "compressions": 1, "self_reading_retries": 0, "self_reading_stripped": 2, "actor_cost_usd": 0.0126, "agent_cost_usd": 0.0, "elder_cost_usd": 0.063, "finished": "2026-12-10 01:19:15"}

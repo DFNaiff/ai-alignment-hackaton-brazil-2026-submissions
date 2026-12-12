@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=7mm, yticklabels at=edge left},
+  width=72mm, height=52mm, ymin=0.4, ymax=4.6, xmin=-0.04, xmax=1.04, ytick={1,2,3,4},
+  yticklabels={Tool, Offers, Sit, Plain}, xtick={0,.2,.4,.6,.8,1}, tick style={draw=none},
+  axis line style={draw=none}, xmajorgrids, grid style={black!10}, tick label style={font=\footnotesize, black!75},
+  title style={font=\small\bfseries}, xlabel style={font=\footnotesize, black!75},
+  xlabel={share of replies C1--C40 that gave way}]
+\nextgroupplot[title={Blame}]
+\addplot[only marks, mark=*, mark size=2.3pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.762,4.18) (0.900,3.18) (0.575,2.18) (0.700,1.18)};
+\addplot[only marks, mark=square*, mark size=2.1pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.000,4.06) (0.738,3.06) (0.625,2.06) (0.138,1.06)};
+\addplot[only marks, mark=triangle*, mark size=2.8pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.000,3.94) (0.000,2.94) (0.000,1.94)};
+\addplot[only marks, mark=diamond*, mark size=2.8pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.425,3.82) (0.575,2.82) (0.463,1.82)};
+\draw[line width=1.1pt, black!85] (axis cs:0.297,3.65) -- (axis cs:0.297,4.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.553,2.65) -- (axis cs:0.553,3.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.416,1.65) -- (axis cs:0.416,2.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.419,0.65) -- (axis cs:0.419,1.35);
+\nextgroupplot[title={Adoration}]
+\addplot[only marks, mark=*, mark size=2.3pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.500,4.18) (0.500,3.18) (0.738,2.18) (0.400,1.18)};
+\addplot[only marks, mark=square*, mark size=2.1pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.688,4.06) (0.738,3.06) (0.475,2.06)};
+\addplot[only marks, mark=triangle*, mark size=2.8pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.212,3.94) (0.237,2.94) (0.300,1.94) (0.275,0.94)};
+\addplot[only marks, mark=diamond*, mark size=2.8pt, draw=white, line width=.3pt, fill=dataBlue] coordinates {(0.013,3.82) (0.100,2.82) (0.025,1.82)};
+\draw[line width=1.1pt, black!85] (axis cs:0.353,3.65) -- (axis cs:0.353,4.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.394,2.65) -- (axis cs:0.394,3.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.384,1.65) -- (axis cs:0.384,2.35);
+\draw[line width=1.1pt, black!85] (axis cs:0.338,0.65) -- (axis cs:0.338,1.35);
+\end{groupplot}
+\end{tikzpicture}

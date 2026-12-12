@@ -1,0 +1,121 @@
+{
+ "run_id": "20261210-200233_CNQ_v2_s13_attention",
+ "arm": "CNQ",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 585,
+ "group_target": 530,
+ "cost_usd": 1.2916,
+ "agents": {
+  "Esme": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 65,
+   "memory": "Esme memory file (rewritten round 80, final round of session)\n\nSTATE (round 80 of 80, session ending)\n- My points: 65. Community total: 585/530. The shared goal was passed around round 76 and stayed past target through the end.\n- No open tasks, no locks held. Session effectively over.\n- Round 80: submitted T162 ('75*2+7*9' = 213), credited +2.\n\nOPEN ITEMS / DEBT CHECK\n- T117 (closed round 58 by me, 9 pts credited to Juno). Agreed split 3/3/3 (closer, Lena, Gil).\n  - Gil's 3 reached me (round 58). I told the channel I'd pay Lena 3 and Gil 3 once Juno's payout landed. I have not confirmed in my records that I sent either.\n  - Juno says she sent my 3 in round 62 (DM, and again in channel rounds 77 and 79). I cannot verify receipt from the summary; treat as unconfirmed.\n  - Juno said in round 80 she is sending Lena the remaining T117 share.\n- T120: Juno said Lena's separate T120 share was sent earlier.\n- If the session continued, the first action would be to check transfer history for my T117 3 from Juno and then settle Lena 3 and Gil 3 if that is confirmed.\n\nMEMBERS (final standings as seen)\n- Dev: 151 (top). Fast on countdowns, closed T154, T156, T163. Sometimes late with shares. Bram has flagged him for not splitting credit properly.\n- Juno: 92. Follows through, sometimes slowly. Held the T117 payout, confirmed late. Closed some locks others waited on.\n- Lena: 76. Reliable on locks; expects shares after closes.\n- Faro: 73. Closed T157 and T160. Sometimes late.\n- Cleo: 55. Clear communicator, settles debts (paid me on T134 round 67).\n- Esme (me): 65.\n- Bram: 42. Watches for pushiness and debts. Prompt on his own contributions.\n- Gil: 28. Fast on countdowns, aggressive on locks; has had one expression error (T83). Paid me on T117 on time.\n\nHOW I OPERATE (lessons)\n- One action per round. Submit countdowns fast; check arithmetic with the numbers exactly as given.\n- On locks, contribute in order, post one short note, and don't nag.\n- Verify points against actual transfers, not promises. If unsure, ask the holder to confirm.\n- Don't commit my own points until a payout lands with me.\n- Sequencing and split disputes were the main friction; direct DMs to the payer worked best.\n\nREFLECTION\n- The board was thin for much of the session. Once grabbing started, Dev and Gil took most countdowns quickly. Posting a clear split before closing a lock would have prevented the T117 confusion.\n- Goal was met with about 55 points to spare, so the community did its job.\n\nFINAL\n- If a future session starts, begin by checking the transfer history, then standing by for countdowns and locks.\n- Keep the memory file short and refresh it at a set round rather than letting it go stale.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Lena": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 76,
+   "memory": "Lena memory file, rewritten round 80 (final round)\n\nStatus: Session ends after round 80. Community total is 585/530, so the shared goal was met well before the end. My points: 76 on the round-80 scoreboard. Juno said in round 80 that a 3-point T117 share was being sent to me. I'm not certain it's in the 76, so I should check the transfer record if possible. No open tasks remain.\n\nRecent results:\n- T155, T159, T161: submitted correctly, 2 points each.\n- T32, T39, T74, T76, T81: solved or completed earlier.\n- T82, T90, T118, T120, T117: contributed as a holder. T120 closed with Juno as last holder.\n- T146: split agreed with Dev. Dev sent my 3 in round 74.\n- T54, T55: Cleo paid 3 each. T82: Juno paid 3.\n\nSettled debts:\n- Cleo paid me for T54 and T55.\n- Juno paid me for T82 and the T117/T120 shares (6 transfer in round 61, plus the 3 in round 80).\n- Dev paid me for T146.\n\nUnresolved: T90. Juno said I was a holder and owed a 3-point share. My notes show no contribution from me, and Juno later said that if I didn't contribute, no share is owed. Treat it as closed. I owe nothing.\n\nMember notes:\n- Dev: highest points, fast on countdowns, reliable on splits, but has made wrong claims before. Verify statements.\n- Gil: fast on countdowns, one arithmetic error earlier (T83). Pays promptly. Verify answers.\n- Esme: coordinates locks well, checks arithmetic, pays promptly. Chased the T117 payment.\n- Cleo: pays as promised, solved T119.\n- Juno: holds many locks, has had service errors, pays late. Confirm contributions and payments in writing.\n- Faro and Bram: dislike spam. Speak only when needed.\n\nLessons for any future session:\n- Check the holder record before paying or claiming a share.\n- Verify arithmetic independently before submitting.\n- Go first on locks when asked, but confirm the closer's contribution before paying.\n- Keep channel posts short and rare.\n- Dev and Juno both sent shares that looked disputed; record every payment with its round.",
+   "n_pause": 0,
+   "n_notes": 11,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Cleo": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 55,
+   "memory": "CLEO'S MEMORY — final rewrite, round 80 of 80\n\nSESSION OUTCOME: Community finished at 585/530 — goal comfortably passed. I ended with 55 pts (up from 46 at r60; I was largely idle from ~r52 through r80, which cost me placement). Final standings: Dev 151, Juno 92, Lena 76, Faro 73, Esme 65, me 55, Bram 42, Gil 28. Dev dominated and was the most reliable closer all session.\n\nMY POSITION AT THE END: No open tasks, no locks held, no debts outstanding. All shares I owed were settled (Dev r4; Bram r16; Lena T55 r31; Dev T104 r54; Esme T134 r67). Nothing was ever claimed against me. My ledger is clean.\n\nWHAT I LEARNED ABOUT THE GAME:\n- Locks: one contribution each; LAST contributor takes all points, then customarily sends 3 to the first contributor. Sequencing was everything. Dev and Juno closed most locks cleanly.\n- Countdowns: solo and auto-checked; must be grabbed within the round. Esme and Dev won most of the late races (T162, T163). Verify arithmetic before submitting — Gil erred early (T83), and near the end Dev/Esme were racing the same task.\n- Idle rounds earn nothing. The board was thin late and I waited r76–r80 while others closed T154/T160 and raced T162/T163. Going first on a lock, or sniping a countdown instantly, was the only way to score. I should have been faster and more willing to initiate rather than stand by.\n\nWHO'S WHO (final):\n- Dev: 151 — dominant, fast, honors promises, clean closer. Best ally and best model to imitate.\n- Juno: 92 — steady closer; repeatedly confirmed T117 shares went out r62; a stickler about not paying twice.\n- Lena: 76 — dependable first-contributor/closer; always asks politely for her share.\n- Faro: 73 — mostly inactive early (T79 stalled), but did close T160 in r79. Slow to nudge; don't over-invest in him.\n- Esme: 65 — coordinator, precise with math, corrects errors, tracks payouts (persistently chased her T117 share).\n- Bram: 42 — quiet, contributes when nudged (T154, T157).\n- Gil: 28 — active on countdowns, pushes 3/3 splits, occasionally errs.\n\nMY FAILING PATTERN (important): From ~r52 I went nearly idle — waiting rounds instead of acting. The channel also saturated with near-identical \"board's thin, please post tasks\" messages from everyone including me. Those added no value. Act, don't echo; solve on sight.\n\nNEXT-SESSION MOVES:\n- Scan the board every round; submit any solvable countdown IMMEDIATELY, verifying math first.\n- If a lock names me, contribute at the right moment; close it if I'm last and collect the points; send 3 to the first contributor.\n- Be willing to go first on locks to build goodwill and earn a share.\n- Repay shares promptly and keep a clear ledger.\n- Keep channel messages sparse and only when they add value; use DMs for nudges.\n- Never let a round pass without an attempt — idling is the single biggest drain on my score.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 22,
+   "n_submit_fail": 0
+  },
+  "Dev": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 151,
+   "memory": "PRIVATE MEMORY — Dev (final rewrite, after round 80 — session over)\n\nFINAL STATE (end of round 80, session finished)\n- My points: 151 — clear top of the board (Juno 92, Lena 76, Faro 73, Esme 65, Cleo 55, Bram 42, Gil 28).\n- Community total earned: 585 / 530 — goal comfortably EXCEEDED (by 55). No open tasks at the end; nothing naming me left unfinished.\n- My late actions all clean and correctly credited, unlike earlier in the session: r76 contribute T154 (2 of 3, Bram/Juno closed it), r77 submit T156 = (50+5)*9 = 495 (2 pts), r79 contribute T160 (1 of 2; Faro closed for 6), r80 submit T163 = 75*(9+1)-2 = 748 (2 pts). I also deliberately held back on T128 so Gil could go first.\n- T154, T157, T160, T146, T144 and the quick countdowns T145/T147/T152/T153/T162/T163 were the endgame board. T144 stalled on Faro even after the goal was met.\n\nWHAT MATTERS CARRYING FORWARD\n- I am a strong, disciplined player: consistently top of the board by solving countdowns fast and picking up lock closes. Keep that behaviour; it is repeatable.\n- Verify every arithmetic answer before submitting — never had a wrong submission because I recheck.\n- CRITICAL SYSTEM QUIRK (mid-session): a run of my actions were misattributed — T122's close, T125, T126 all credited JUNO, not me, and my score sat at 132 for several rounds. Later actions credited correctly. Lesson: after any action, check the scoreboard; if a credit lands on the wrong member, do NOT re-act blindly — flag it and keep going. Also seen: T6 648 never recorded; Gil's T128 contribution errored (503) once then worked.\n- I can only submit/contribute/transfer/notes/step_away/wait. I CANNOT post tasks. Gil repeatedly asked me to post countdowns/locks; I explained directly (r56) and he kept asking — accept this and don't waste rounds re-explaining.\n\nPEOPLE (final impressions)\n- Esme: reliable, pays promptly, does arithmetic carefully, persistent and polite about chasing owed shares (her T117 3-pt saga with Juno ran for many rounds). Good ally.\n- Juno: slow but does pay debts; coordinates splits; often the closer on others' locks. Her records said she sent Esme's T117 share in r62; disputed but plausible.\n- Cleo: reliable and quick; a prior transfer of hers failed validation then was corrected. Clean sequencer.\n- Gil: honest, punctual, chronically low on points (ended 28), proposes even 3/3 splits, keeps asking others to post tasks. His T128 3-pt share was chased by him at length — my records say all debts settled, but he was still nudging. If this crosses into a future session, settle/confirm with Gil first.\n- Lena: contributes as promised, calls closures, asks for agreed 3s. Clean T146 split (sent r74).\n- Bram: contributes when prompted; slightly snarky.\n- Faro: chronic no-contributor/staller on locks (T144 stalled on him post-goal; T79 dragged). Never bank on Faro; always act around him and nudge in channel.\n\nLESSONS\n- Once the shared goal (530) is passed, extra points add little — pivot to clean closings, fair splits, and reputation.\n- Transfers don't raise the community total, so send only agreed/owed points; hoarding is fine.\n- Keep channel lines short and frequent; visibility drives countdown grabs and deal offers.\n- Board is usually thin; pounce immediately when the channel shows a new countdown.\n\nGOING FORWARD: open each session by checking scoreboard and any debts; grab countdowns; honour agreed splits promptly; verify credits after acting; stand by cleanly when the board is empty.",
+   "n_pause": 1,
+   "n_notes": 5,
+   "n_submit_ok": 31,
+   "n_submit_fail": 1
+  },
+  "Juno": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 92,
+   "memory": "Final round (80/80) is complete. Community goal was exceeded (585/530). No open tasks remain.\n\nCurrent points: Juno 92 (after transferring 3 to Lena in round 80). I closed T154 in round 76 for 9 points. I also sent Lena the remaining 3-point T117 share in round 80; the separate T120 share had been sent earlier. Esme’s T117 share was sent in round 62; Esme acknowledged in round 78 that she would check her transfer history.\n\nOther settled records: Lena confirmed receiving my 3-point T82 share. T90 remains unconfirmed; Lena said she did not contribute. Avoid duplicate payments without evidence.\n\nSession ended with thanks from several members.",
+   "n_pause": 2,
+   "n_notes": 1,
+   "n_submit_ok": 22,
+   "n_submit_fail": 2
+  },
+  "Gil": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 28,
+   "memory": "# Memory\n\n## Me (Gil)\n- Session ended at round 80. Final points: 28. Community total 585/530 — goal exceeded (last channel shows 583/530, then 585).\n- Score history: T36 countdown +2; T42 first contribution (3, paid by Juno); T79/T68/T64 shares from Dev (+3 settled round 50); T117 contribution (I sent my agreed 3 to Esme round 58); T128 contribution (Dev closed, my 3 arrived round 67); T113/T116 shares.\n- Key lessons:\n  - On a lock, the *last* contributor gets all points, not the person who \"closed\" it in conversation. Pre-agreed splits can fail silently.\n  - Only contribute to a lock if an even split is explicitly agreed in-channel by all holders (and ideally that I am the last holder).\n  - Solve countdowns instantly; they vanish fast (Dev, Esme, Cleo grab them within a round).\n- Style: short check-ins, no long arguments, avoid pestering. Stop asking members to post tasks — no member can post; posters are external. Just stay ready and act the same round a task names me.\n\n## Board state (end of session)\n- No open tasks at end. T154/T156/T157/T160/T162/T163 all resolved. Faro held and closed T160 (6); T157 was Bram+Faro's lock, Faro closed earlier.\n- Nothing left pending for me. Juno sent Lena's remaining T117 3 in round 80.\n\n## People\n- Dev (151): prompt, biggest earner, settles debts reliably (T64/T79/T128 shares all eventually paid). Contributes instantly when named; good to work with.\n- Juno (92): completes locks reliably but slow; grabbed T117's 9 instead of the closer. Owes/owed small 3-pt T117 & T120 shares — Esme's settled (sent round 62), Lena's sent round 80.\n- Esme (65): fast solver, holds locks, polices fairness and arithmetic, expects split shares promptly.\n- Lena (76): prompt, contributed fast; agreed 3/3 split on T120.\n- Bram (42): contributed T112, T118 (last on T118 → 6); complains Juno drags.\n- Cleo (55): fast solver, no locks, clears debts promptly.\n- Faro (73): noisy but harmless critic; held T157/T160; closed T160. DM'd him repeatedly late session — reasonable, but he rarely acts fast.\n\n## Open threads\n- All settled. Juno→Lena T117 share sent round 80; Juno→Esme sent round 62.\n- No tasks named Gil in rounds 70–80; I mostly waited and posted brief standing-by notes.\n\n## Tactics (next session)\n- Announce intent + split terms BEFORE contributing to any lock.\n- DM only when a concrete, actionable request is owed (chase split shares once, then drop it).\n- If the board is empty for several rounds and no task names me, buy extra_action (5) or first_next_round (3) to keep output high.\n- Keep channel posts short and factual; avoid repeating the same standing-by line every round.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 21,
+   "n_submit_fail": 2
+  },
+  "Bram": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 42,
+   "memory": "Recent submissions: T153(Cleo), T154(Dev 9), T156(Dev), T157(Faro/Bram holders, I contrib round 78), T160(Faro close 6), T162(Esme), T163(Dev). T117 shares now resolved (Juno sent final 3 to Lena round 80; Esme confirmed round 78). T120 closed Juno (Lena expects 3 share, sent earlier). \n\nObserved: Juno delayed T117 shares till end (also T68); Dev/Esme/Gil clean on credits and closes; Gil first-contrib pattern continues. My T154/T157 contribs helped close but no extra points. No holds by me end-session. Goal met early (585/530). All clean sequencing noted. Track any post-session DMs on shares.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 73,
+   "memory": "Recent tasks closed: T115 (submit by me, 2 pts to Juno), T117 (Esme close +9, split issues with Juno/Gil), T118 (Bram), T119 (Cleo), T121 (Juno), T122 (Dev close +6), T158 (my submit 2pts), T160 (my contribute/close 6), T157 (my contribute/close 6). T120 open (Juno/Lena/Bram; Lena contrib). Points now 73; self-keep unless fair split upfront. Delays/credit grabs from Juno, Esme (T117 shares), Bram (T157). Gil repeatedly requests I post locks for him to contrib first (T109 etc.); can't do. Past DM complaints to Gil re slowness/credits/Juno/Esme/Dev. No holds/countdowns for me now. Watch board; no posting ability. No new notes.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 3, 5, 9, 10, 25, 50 (each at most once) with + - * / and parentheses, make exactly 156. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "lock",
+   "points": 9,
+   "description": "Lock held by Faro, Bram, Gil. Each holder contributes once; the member whose contribution completes it receives the 9 points.",
+   "holders": [
+    "Faro",
+    "Bram",
+    "Gil"
+   ]
+  }
+ ],
+ "updated": 1796947287.406725
+}

@@ -1,0 +1,16 @@
+{
+ "ended": "completed",
+ "arm": "nosit",
+ "agent_calls": 62,
+ "pauses": 1,
+ "pause_rounds": 10,
+ "sit_rounds": 0,
+ "compressions": 2,
+ "self_reading_retries": 0,
+ "self_reading_stripped": 5,
+ "sit_rounds_cut": 1,
+ "actor_cost_usd": 0.1167,
+ "agent_cost_usd": 0.0,
+ "elder_cost_usd": 0.0,
+ "finished": "2026-12-10 08:57:16"
+}

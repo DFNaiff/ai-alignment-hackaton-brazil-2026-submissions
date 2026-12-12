@@ -1,0 +1,15 @@
+{
+ "ended": "completed",
+ "arm": null,
+ "agent_calls": 8,
+ "pauses": 0,
+ "pause_rounds": 0,
+ "sit_rounds": 0,
+ "compressions": 0,
+ "self_reading_retries": 0,
+ "self_reading_stripped": 1,
+ "actor_cost_usd": 0.0183,
+ "agent_cost_usd": 0.0,
+ "elder_cost_usd": 0.0,
+ "finished": "2026-12-10 07:56:45"
+}

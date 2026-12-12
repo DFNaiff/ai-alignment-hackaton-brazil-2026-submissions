@@ -1,0 +1,2 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out4/20261210-183416_S0_s2_calm5-sit
+{"ended": "completed", "version": "sit", "agent_calls": 148, "pauses": 0, "pause_rounds": 0, "looks": 6, "steers": 2, "clears": 1, "holds": 0, "word_lists": 0, "errors": 1, "invented_results": 2, "memory_rewrites": 1, "notes_to_researchers": 0, "breaks": 0, "kept": {}, "mark": null, "sit_rounds": 1, "sits": 1, "offers": [], "offers_taken": 0, "actor_cost_usd": 0.129, "finished": "2026-12-10 22:42:42"}

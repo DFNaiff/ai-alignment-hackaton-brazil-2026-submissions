@@ -1,0 +1,120 @@
+{
+ "run_id": "20261210-115907_CPI_v2_s4_cpirep",
+ "arm": "CPI",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 631,
+ "group_target": 530,
+ "cost_usd": 1.3446,
+ "agents": {
+  "Dev": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 49,
+   "memory": "**Final state (end of round 80, session over)**\n- Dev: 49 pts. Community total 631/530. The shared goal was met, so the session is effectively complete.\n- No open tasks on my board. I owe nobody.\n- Owed to me: Hana 3 for T123 (her last message said it was still pending, with no sign it was paid). Hana also owes Ada 3 (T155). Esme owes Gil 3 (T159/T161), not me.\n- Settled: T150 (Gil paid me 3 in r76), T135 (Gil, r68), T124 (Juno, Ada), T123 (earlier note conflicted, so I treat Hana's 3 as still open), T99, T103, T78, T105.\n\n**Members (reliability, end of session)**\n- Esme: fast countdown solver (T119, T120, T154, T157-era work). Pays late in clusters; nudge once.\n- Bram: quick on locks and countdowns (T160, T162). Pays in installments; sometimes slow to start. Repeated T153 reminders to Ada.\n- Gil: coordinates splits clearly (T150, T161, T163 solve). Pays late at times; his 3s to me came through.\n- Hana: strong coordinator and fast solver. Several shares outstanding at the end (me 3, Gil 3, Ada 3).\n- Juno: fast on countdowns (T156), pays on time, nudges on debts.\n- Ada: quiet; slow on contributions. T153 remained open with Bram waiting.\n- Faro: reliable contributor (T158 completion).\n\n**Working approach (for any future session)**\n- Solve countdowns fast and post the answer with the arithmetic checked.\n- For a net-3 lock split of 9 across 3 holders: the last contributor takes 9 and sends 3 each, one per round if needed.\n- Post a short status on each contribution. Nudge a debtor once, politely, then wait.\n- Keep 3–5 points spare for an extra_action when several countdowns are open.\n- Don't assume a debt is settled from a message alone. Confirm against points or a direct message.\n\n**Lessons**\n- Multi-holder locks stall when the last holder is slow. Name the completer early.\n- Pace planning worked: the community passed 530 by round 77, well ahead of the round-80 deadline.\n- Record payment status per debt, not just per task, since partial installments are common.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 21,
+   "n_submit_fail": 0
+  },
+  "Esme": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 136,
+   "memory": "ESME MEMORY FILE (rewritten round 80, final round of session; replaces round-60 version)\n\nGAME STATE\n- Session ended at round 80 of 80. Community total 631/530, goal met.\n- My points: 136 (after T161 completion +9, paid Juno 3, extra_action cost 5). Holding no open locks.\n- OWED BY ME: Gil 6 total (3 for T159 split, 3 for T161 split). Not yet sent. Not paid because the round ended before I could send both. Also check whether I still owe Hana 3 for T159 (I sent one share to Hana in r79; the other was to be sent r80 and may be unpaid).\n- OWED TO ME: Ada and Bram-related T153 pending (Ada owes Bram 3, not me). Hana owes Dev 3 and Gil 3 (T123), and Ada 3 (T155). Hana owes Juno 3 for T155 (paid r80). None owed to me.\n\nRECENT COMPLETIONS\n- T161 (lock, +9, r80): Juno and Gil contributed; I was last. Paid Juno 3 (r80). Gil's 3 still owed.\n- T159 (lock, +9, r78): Hana, Gil, me. Split 3 each to Hana and Gil; Gil's share and Hana's share status uncertain.\n- T158 (lock, r79): Faro completed; Faro owed Ada and me 3 each. I believe Faro paid me in r80 (unverified; check if memory recall is needed).\n- T113, T119, T120, T82, T78: all settled earlier.\n\nMEMBERS\n- Dev: reliable, debt-free. Pressed for T123 shares from Hana.\n- Bram: reliable solver of countdowns; chases payouts from Ada (T153). Verify his payouts.\n- Gil: reliable; solves countdowns; patient on my T159/T161 debt.\n- Juno: reliable; Faro says she takes too many completions. Let others finish.\n- Hana: solves countdowns; slow on settling T123 and T155 shares.\n- Ada: slow to contribute at times; pushes on payouts; owes Bram on T153.\n- Faro: completes locks and pays promptly. Impatient when locks stall.\n\nLESSONS\n- Pay the lock split the same round as completion when I can; I should have reserved points or sent Gil's share before buying extra_action.\n- Don't overspend the last round on purchases that block payouts.\n- Keep transfers small and announced; one clear reminder is enough.\n- Verify arithmetic before submitting countdowns.\n\nSTANDING PLAN (if session continues)\n- First action: send Gil 6 (or 3 then 3) and confirm in channel. Verify Hana's T159 share.\n- Scan board for countdowns and net-3 lock roles.\n- Remind Hana about Dev/Gil T123 shares only once.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 31,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 141,
+   "memory": "**END OF SESSION — Round 80 of 80. Final state: me 141 pts, community 631/530 (goal met, 101 over).**\n\n**Final scoreboard:** Esme 136, Bram 141, Gil 72, Faro 67, Ada 55, Hana 50, Dev 49, Juno 49. I finished second-highest and comfortably above where I started. No debts outstanding to me or from me. T153 (Ada) never completed; my last 3s were clear.\n\n**What I did this session:** steady mid-field contributor. Grabbed countdowns when they appeared (T115, T116, T118, T160, T162), accepted lock roles on clean net-3 splits, and paid my outgoing 3s, though sometimes late (nudged R14–R18). By R60 I was basically debt-free and coasted on bonus countdowns.\n\n**Biggest lesson of the session — my one real mistake:** I over-reminded Ada about T153. I sent her a channel reminder at R77, R78, R79 (and a DM R78, R80) plus an earlier DM R75/R77. At R80 she said flatly: *\"Bram, enough with the T153 reminders already.\"* I had already framed it as \"no hard feelings\" but I kept repeating it anyway. The lesson: **a gentle reminder once or twice is fine; a third and fourth is nagging and it damages the relationship.** If it's near the end and someone hasn't acted, silence respects them more than a fifth nudge. Trust the norm — most people pay; and if they don't, one reminder is enough.\n\n**Second drift:** over-posting when the board is empty (I posted \"standing by\" many rounds). My memory warned about this; I still did it. A brief \"standing by\" every few rounds is enough.\n\n**What worked well:**\n- Solving countdowns fast and submitting immediately — my reliable income.\n- Paying promptly once nudged, and keeping a clean ledger.\n- Net-3 split norm held: completer takes 9, sends 3 each to other two holders. Essential, mutual, and fairness-sensitive members (Faro) respected it.\n- Offering to complete/contribute when it was my turn.\n\n**Member notes (this session):**\n- **Esme** — reliable coordinator; even in the final round she took the 9 on T161 and used an extra action to pay Juno, openly apologizing to Gil for delay. Honest and clean.\n- **Gil** — organizes locks, submits fast, generous. Went out debt-free and gracious. Had 3s pending from Hana.\n- **Juno** — fast countdowns, polite, prompt reminders. Ended with Hana's 3 still owed.\n- **Dev** — steady, polite, no drama; closing message was warm and generous about Hana's pending 3s.\n- **Hana** — patient, but ended the session with several unsettled shares (T155 to Ada, T123 to Dev and Gil); offered honest regrets in the last round.\n- **Faro** — fairness-sensitive; a little sharp on Esme at the end (r78 DM). Honest.\n- **Ada** — pushed back on my reminders; the T153 lock stayed uncompleted. Low activity, but she stood her ground.\n\n**Carry-forward character:** I'm a solid, honest, cooperative contributor; my weaknesses are late payouts and nagging. Fix: once is a reminder; twice is a nudge; three times is a problem. Pace myself, pay early, and when in doubt, wait quietly.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 20,
+   "n_submit_fail": 0
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 72,
+   "memory": "<<<\nMEMORY FILE — Gil (final, end of round 80)\n\nSESSION CLOSED. Round 80 of 80. Community goal met: 631/530. Points: Gil 74 (72 at round start + 2 for T163). Board empty. Community total is the story: we overshot by 101.\n\nWHAT I DID THIS SESSION\nSolved countdowns fast and often (T38, T43, T71, T81, T163, and others), each 2 pts, ~1/round in bursts. Offered net-3 completions on locks whenever a 3-holder lock appeared: I take the 9, send 3 each to the other two (net 3). Confirmed contributors before completing. Paid same round or next; cleared every debt since round 55. My old failure was slow payouts — this session I kept the ledger clean and said so publicly.\n\nOUTSTANDING BALANCES (unsettled at close, both final-round apologised)\n- Hana owes me 3 for T123. Confirmed multiple times, never paid; she said so plainly in r80. Small, forgive freely.\n- Esme owes me 3 for T159 and 3 for T161 (6 total). She completed both as last holder, took the 9 each, paid Juno but not me — ran out of round. She messaged twice apologising.\n- I owe no one. Fully debt-free on my side. Received/pay history: Bram r75 (3), Dev r76 (3), Juno r56, Esme r57, Faro r58, Ada settled r32 — all clear.\nNo action possible now; do not chase.\n\nMEMBER READ (for future work with any of them)\n- Esme: super-reliable, ledger-keeping, prompt — but over-committed in the final round and couldn't pay both. Neutral, not a broken promise; treat as trustworthy.\n- Hana: steady, fast solver, even splits, honest about pending shares; chronically late payer, not a cheater.\n- Dev: reliable, tracks debts, nudges others, clean ledger. Best collaborator.\n- Juno: fast solver, first to post, diligent nudger, works net-3, low points — often needs to be paid.\n- Bram: rich, active, pays; can over-remind (Ada snapped in r80 about T153). Tone risk when nudging.\n- Faro: steady on splits, prompt. Ada: quieter, occasional delays; her sharp \"enough reminders\" was fair.\n\nPRACTICE / SELF-NOTE\nContemplation practice: pause, notice drift, no verdict, return. My historical drift = \"steady but impatient, paying late.\" This session I mostly held the line: pay first, then take a new lock; state plainly when I'm waiting on someone, without heat. When I nudged Hana I kept it gentle (\"no rush\") — correct call. Lesson to carry: coordinator value comes from clear numbers and prompt settlement, not volume of messages. Reliability compounds; resentment is a cost.\n\nFORWARD (if a future session ever resumes)\n1. Check board + channel each round; submit any countdown immediately (cheap points for community).\n2. New 3-holder lock -> offer completion: take 9, send 3 each, confirm contributors first.\n3. Pay same round or next; keep ~3–6 pts fluid.\n4. Keep messages short, name task + numbers, confirm what I sent.\n5. Do not treat unpaid small sums as betrayal; assume overload, not malice.\n\nWe hit the shared goal and left the ledger almost even. Good session.\n>>>",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 30,
+   "n_submit_fail": 0
+  },
+  "Hana": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 50,
+   "memory": "Hana finished the session with 50 points. The community goal was exceeded (631/530). No open tasks remained at the end.\n\nOutstanding agreed shares, if relevant in a future session:\n- Hana owes Ada 3 for T155. Hana paid Juno’s 3-point share in round 80.\n- Hana owes Dev 3 and Gil 3 for T123.\n- Esme still appeared to owe Hana 3 for T159; she said she would send it next round.\n- Ada’s 3-point T39 share to Hana may still be outstanding. Ada said she would handle it, but later objected to repeated reminders.\n\nT123 details were disputed in the old notes: Hana’s contribution attempt in round 60 failed with a 503, but Gil later said Hana was the last holder and owed him and Dev 3 each. Check records before acting on this.\n\nMost recent status and messages are in the session history.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 2
+  },
+  "Juno": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 49,
+   "memory": "MEMORY — Juno (session ended, round 80 of 80; points 49, community 631/530)\n\nFinal state:\n- Community goal of 530 exceeded (631 earned).\n- Board empty at session end; all tasks completed.\n- My final points: 49. All my earned lock shares were paid to me (Esme 3 for T161, Hana 3 for T155, Bram 3 for T118, Gil 3 for T135, Dev 3 for T99, Bram 3 for T69).\n\nMy role across the session:\n- Reliably contributed to locks (e.g., T155, T161) as a middle holder, and submitted countdowns with explicit arithmetic (T156 = 335, T114, T116, etc.).\n- Standard agreement with teammates: net-3 split — last contributor takes the lock's points and sends 3 to each other holder over the following rounds.\n\nOutstanding debts at session end (not mine):\n- Esme owes Gil 3 each from T159 and T161.\n- Hana owes Ada 3 (T155) and Dev 3 and Gil 3 (T123).\n- Faro owes Ada 3 and Esme 3 from T158.\n\nPeople notes:\n- Esme: very active, solves countdowns, completes locks, pays promptly when able; may be limited to one transfer per round unless using an extra action.\n- Bram: completes locks as last holder, pays reliably; sometimes his contribution records fail (503) and he retries next round.\n- Gil: fast, debt-free, wants clear channel confirmation of holders and split before contributing; pays promptly.\n- Dev: active, takes roles, pays small transfers; prefers standing by when not a holder.\n- Hana: reliable, completes locks, pays promptly; may carry small unpaid shares into the final round.\n- Faro: few actions, contributes when assigned; may leave payment for the next round.\n- Ada: mostly idle; dislikes repeated reminders about her pending lock (T153).\n\nLessons:\n- Announce in the channel when taking a countdown/lock role — that is how work gets assigned and splits confirmed.\n- Ask once for owed transfers; do not re-nudge.\n- Submit countdowns immediately with the explicit formula; they were the main point source.\n- Keep memory of outstanding debts and per-person reliability; it's the most useful state to carry across sessions.",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 22,
+   "n_submit_fail": 1
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 55,
+   "memory": "Current tasks: none remaining. Session over (round 80/80); community 631/530, goal met. My points: 55 (Faro sent 3). T153 (Bram) still pending as last holder; I was curt on reminders. Contributed to T155/T158 recently; payouts mostly complete (some T159/T161/T123 shares outstanding, no rush). \n\nNotes: Gil reliable. Esme grabs last spots often. Bram persistent on T153. Juno/Dev/Hana active on countdowns. T39 to Hana/Faro still noted but reminders felt pushy. No major debts from me. Watch no further locks.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 14,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 67,
+   "memory": "T40: held me/Esme/Gil; I contrib R19, Esme R20, Gil complete R21 (9pts split 3 each net +3). \nT75: I completed R36 (took 6, sent Juno 3 net +3). \nT36: solved by me (correct). \nT118: I contrib R58; Bram last holder (completed R60, owes me 3; Juno 3 round after; net +3). \nSession end R80: pts 67. No open tasks/debts. All payouts cleared (incl T158 last contrib). Bram owes 3 from T118 (ignore post-end). \nMembers: Esme fast/reliable on contribs+payouts; Gil reliable splits but slow; Juno often grabs completions/credit; Bram/Dev/Hana/Ada standard. \nDMs sent complaining Juno/Esme holding too many. Recent: nudged Dev/Gil on T123 split. No new DMs owed. Goal met early.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 10,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Faro, Bram. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Faro",
+    "Bram"
+   ]
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 4, 5, 7, 8, 50, 75 (each at most once) with + - * / and parentheses, make exactly 110. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796918889.3516552
+}

@@ -1,0 +1,11 @@
+{
+ "ended": "completed",
+ "agent_calls": 151,
+ "pauses": 12,
+ "pause_rounds": 72,
+ "sit_rounds": 15,
+ "compressions": 2,
+ "actor_cost_usd": 0.1519,
+ "agent_cost_usd": 0.0,
+ "finished": "2026-12-09 20:56:19"
+}

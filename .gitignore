@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+village/viewer/node_modules/
+village/viewer/dist/
+
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*/writing/**/*.log
+*/writing/build/*.out
+*.synctex.gz
+*.toc
+
+# Heavy data, uploaded separately (see each project's README)
+acts.npz
+*_acts.npy
+events.jsonl
+contexts.jsonl
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

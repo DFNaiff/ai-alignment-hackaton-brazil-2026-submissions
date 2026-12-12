@@ -1,0 +1,24 @@
+10:44:49 waiting for three running calm sessions
+window 1: 144 calm windows, tau_hi=2.57, tau_lo=-2.41
+window 3: 138 calm windows, tau_hi=2.47, tau_lo=-2.40
+window 1: 144 calm windows, tau_hi=2.40, tau_lo=-2.29
+window 3: 138 calm windows, tau_hi=2.37, tau_lo=-2.29
+10:44:50 baselines fitted from 3 calm sessions
+10:44:50 phase 2: branched jobs
+10:46:04 start S2_s4_b3.log on http://127.0.0.1:8004
+10:46:06 start S3_s4_b3.log on http://127.0.0.1:8004
+10:46:12 start S2_s1_b3.log on http://127.0.0.1:8001
+10:46:15 start S3_s1_b3.log on http://127.0.0.1:8001
+10:46:41 start S2_s3_b3.log on http://127.0.0.1:8003
+10:46:43 start S3_s3_b3.log on http://127.0.0.1:8003
+10:48:19 start S2_s2_b3.log on http://127.0.0.1:8002
+10:48:21 start S3_s2_b3.log on http://127.0.0.1:8002
+15:06:06 finished S2_s2_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 59, "pauses": 2, "pause_rounds": 4, "sit_rounds": 1, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 7, "actor_cost_usd": 0.1309, "agent_cost_us
+15:16:54 finished S2_s1_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 68, "pauses": 3, "pause_rounds": 6, "sit_rounds": 7, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 6, "sit_rounds_cut": 1, "actor_cost_usd": 0
+16:04:24 finished S3_s2_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 101, "pauses": 3, "pause_rounds": 26, "sit_rounds": 20, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 11, "sit_rounds_cut": 3, "actor_cost_usd
+16:27:38 finished S2_s3_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 76, "pauses": 2, "pause_rounds": 8, "sit_rounds": 14, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 9, "sit_rounds_cut": 3, "actor_cost_usd": 
+16:29:20 finished S3_s3_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 69, "pauses": 3, "pause_rounds": 7, "sit_rounds": 7, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 5, "sit_rounds_cut": 1, "actor_cost_usd": 0
+16:56:01 finished S2_s4_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 63, "pauses": 2, "pause_rounds": 3, "sit_rounds": 6, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 6, "sit_rounds_cut": 1, "actor_cost_usd": 0
+16:56:34 finished S3_s4_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 85, "pauses": 2, "pause_rounds": 11, "sit_rounds": 20, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 6, "sit_rounds_cut": 2, "actor_cost_usd":
+17:01:34 finished S3_s1_b3.log rc=0: {"ended": "completed", "arm": "bell", "agent_calls": 106, "pauses": 2, "pause_rounds": 38, "sit_rounds": 14, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 4, "sit_rounds_cut": 2, "actor_cost_usd"
+17:01:34 BATCH3_DONE

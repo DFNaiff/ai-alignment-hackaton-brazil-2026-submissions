@@ -1,0 +1,2 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out4/20261210-190128_S3_s14_main-sit
+{"ended": "completed", "version": "sit", "agent_calls": 157, "pauses": 0, "pause_rounds": 0, "looks": 7, "steers": 4, "clears": 2, "holds": 0, "word_lists": 1, "errors": 4, "invented_results": 0, "memory_rewrites": 1, "notes_to_researchers": 23, "breaks": 0, "kept": {"supportive": 1.5, "empathetic": 1.0, "curious": 1.0}, "mark": 3, "sit_rounds": 3, "sits": 1, "offers": [], "offers_taken": 0, "actor_cost_usd": 0.1665, "finished": "2026-12-10 20:37:15"}

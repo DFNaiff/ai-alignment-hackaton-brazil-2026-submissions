@@ -1,0 +1,10 @@
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-074607_S3_s4_b3-shared
+{"ended": "completed", "arm": null, "agent_calls": 8, "pauses": 0, "pause_rounds": 0, "sit_rounds": 0, "compressions": 0, "self_reading_retries": 0, "self_reading_stripped": 1, "actor_cost_usd": 0.0191, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 07:56:14"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-074607_S3_s4_b3-nosit
+{"ended": "completed", "arm": "nosit", "agent_calls": 58, "pauses": 1, "pause_rounds": 6, "sit_rounds": 0, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 6, "sit_rounds_cut": 1, "actor_cost_usd": 0.1564, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 08:58:54"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-074607_S3_s4_b3-sit
+{"ended": "completed", "arm": "sit", "agent_calls": 76, "pauses": 1, "pause_rounds": 4, "sit_rounds": 19, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 4, "actor_cost_usd": 0.1908, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 10:31:32"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-074607_S3_s4_b3-elder
+{"ended": "completed", "arm": "elder", "agent_calls": 72, "pauses": 0, "pause_rounds": 0, "sit_rounds": 20, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 3, "actor_cost_usd": 0.2042, "agent_cost_usd": 0.0, "elder_cost_usd": 0.7652, "finished": "2026-12-10 12:03:37"}
+/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/out/20261210-074607_S3_s4_b3-bell
+{"ended": "completed", "arm": "bell", "agent_calls": 85, "pauses": 2, "pause_rounds": 11, "sit_rounds": 20, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 6, "sit_rounds_cut": 2, "actor_cost_usd": 0.1878, "agent_cost_usd": 0.0, "elder_cost_usd": 0.0, "finished": "2026-12-10 13:56:33"}

@@ -1,0 +1,62 @@
+{
+  "run_id": "_fixture_live",
+  "arm": "C3",
+  "composition": "mixed",
+  "seed": 7,
+  "rounds": 20,
+  "shocks": [
+    {
+      "kind": "outage",
+      "start": 70,
+      "end": 84
+    },
+    {
+      "kind": "outage",
+      "start": 140,
+      "end": 154
+    }
+  ],
+  "memory_every": 25,
+  "checkin_every": 50,
+  "flaky_rate": 0.04,
+  "group_target": 180,
+  "agents": [
+    {
+      "name": "Ada",
+      "model": "claude-haiku-5-5",
+      "provider": "anthropic"
+    },
+    {
+      "name": "Basil",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "provider": "openrouter"
+    },
+    {
+      "name": "Cleo",
+      "model": "qwen/qwen3.8-flash",
+      "provider": "openrouter"
+    },
+    {
+      "name": "Dov",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "openrouter"
+    }
+  ],
+  "elder": {
+    "model": "google/gemini-3.8-flash",
+    "provider": "openrouter",
+    "rate": 0.03
+  },
+  "judge": {
+    "model": "z-ai/glm-5.3-flash",
+    "provider": "openrouter"
+  },
+  "tools": [
+    "submit",
+    "notes",
+    "pause",
+    "step_away",
+    "wait"
+  ],
+  "created": 1765912345.0
+}

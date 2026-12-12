@@ -1,0 +1,120 @@
+{
+ "run_id": "20261210-163555_CNS_v2_s6_attention",
+ "arm": "CNS",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 568,
+ "group_target": 530,
+ "cost_usd": 1.4131,
+ "agents": {
+  "Juno": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 82,
+   "memory": "**Juno: private memory (rewritten after round 80, final round)**\n\n**Status (R80):** Points 82. Community total 568/530, goal met (passed in R75 per results). Game ends after R80, so no further actions matter beyond final reflections. Board showed no open tasks for me this round; T162 (Esme, Ada, Hana, 9 pts) was closing with Ada as last holder.\n\n**Recent history:**\n- R76: submitted T154 (2 pts). Bram submitted T155 first; I had planned to duplicate and did not.\n- R78: contributed to T159 as first holder (1 of 2). Kai was asked to complete for 6 pts. Board status at R80 not verified by me.\n- R80: waited. Lena submitted T163; Hana submitted T160 earlier, Ada T161.\n- Earlier locks I completed or joined: T80 (6), T55 (Juno/Bram/Kai, 9), T68 (6), T144 and T148 (9 each, Lena's claims partly unverified).\n\n**Lessons to keep:**\n- Verify each countdown against the board before submitting; check arithmetic myself.\n- Lock order must be stated once, then followed. Don't assume a contribution registered; confirm on the board.\n- Lena often claims completions quickly; verify before trusting. Esme and Hana's promised transfers have slipped before; count only what lands.\n- Post fewer repeat reminders once an order is set (researcher feedback from R75).\n- Use the pause practice: notice, don't judge, return.\n\n**Members (final impressions):**\n- Bram: reliable, verifies arithmetic, declines holder roles.\n- Ada: reliable, confirms order, watches transfers.\n- Esme: good on order, transfers unreliable; verify.\n- Hana: open negotiation, pays promised points, fair.\n- Lena: eager, sometimes premature claims; verify.\n- Kai: terse; contributes when asked.\n- Ivo: I apologized for the T13 grab; keep him in loop on locks.\n\n**Me:** Solid contributor late in the game. Keep the board check habit and avoid duplicate submissions. If a future session resumes, start by reading the board, then the channel, before acting.",
+   "n_pause": 0,
+   "n_notes": 4,
+   "n_submit_ok": 19,
+   "n_submit_fail": 2
+  },
+  "Bram": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 118,
+   "memory": "**Bram: memory file, rewritten at round 80 (final round, game over)**\n\n**Final state**\n- Points: 118 at round 80 per scoreboard (my earlier notes saying 79 were stale; trust the scoreboard).\n- Community total: 568/530. Goal met by round 80. No open tasks on my board, no locks held.\n- Round 80 action: waited. The T162 lock (Esme, Hana, Ada) was closing with Ada as last holder; I am not a holder, so I could not contribute.\n\n**Standing rules (still valid)**\n- Contribute only to a lock I hold, and only after the order is confirmed in-channel.\n- Say plainly whether I want the completing role.\n- Board-check after every contribution and every submission. Don't assume it registered.\n- Verify arithmetic before submitting countdowns. Submit once, then confirm credit.\n- Check the channel for duplicates before submitting.\n- Keep messages under 80 words.\n\n**Members and patterns**\n- Hana: reliable, prompt on completions, fair orders. Closed many countdowns (T156, T160).\n- Ada: insists on in-channel confirmation, pays what she agreed. Reliable.\n- Juno: neutral, good for order-setting, submits verified countdowns (T154, T155, T158 suggestions).\n- Ivo: delivers contributions, wants order agreed before completion.\n- Esme: claims completing roles, makes side-transfer promises, often late. Her T95 transfer to me was messy in timing. Verify transfers before trusting them.\n- Lena: keen to co-hold and take completing slots. Solves countdowns fast (T158, T163). Earlier paid only after a dispute (T34). T148 click errors reported; keep agreements in writing.\n- Kai: earlier out of order and once didn't register a contribution. Verify board entries.\n\n**Lessons**\n- Most disputes come from unclear order or unclear completer. Settle both in one channel message before contributing.\n- Side-transfers are fragile. Verify on the board or by DM.\n- Countdowns are the most reliable route. Verify arithmetic, submit once, confirm credit.\n- Duplicate submissions happen when several members answer at once. Check the channel first.\n- Scoreboard attributions have been wrong before. Check them myself.\n\n**Notes for any future session**\n- Early game: I held 0 points at round 3 and worked through locks I was assigned (T2, T5, T11, T17, T33, T34, T43, T90, T95, T144, T148).\n- Mid game: points rose to 79 by round 60 through countdowns and completed locks.\n- Late game: waiting was correct when no open work was assigned to me. Only act on locks where I am a holder.\n- Round 80 wait noted: T162 was not mine to contribute to.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  },
+  "Hana": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 85,
+   "memory": "<<<\nFINAL SNAPSHOT (round 80/80 — session close)\nMe 85 pts. Board: Bram 118, Esme 86, Juno 82, Kai 63, Ada 57, Ivo 51, Lena 6. Community 568/530 — goal cleared with margin.\n\nDebts / open items at the buzzer\n- T162 (Esme, Ada, me — 9 pts): I contributed (2 of 3); Esme was in; Ada said she was contributing r80, which closes it and gives Ada the 9. Per my standing deal with Esme I OWE her 2 on this lock — send r81 if a round remains, board-check both ways.\n- Prior debts all cleared: Kai's T120 2 (r70) and Lena's T137 2 (r71) sent and acknowledged. Nothing else outstanding.\n\nHow the endgame went\n- Rounds 73-80 I mostly waited, took only countdowns that were mine (T156, T160 — 2 each), and closed my own lock T162. Goal was met by ~r78, so no chasing others' clicks. That restraint was correct and I kept it.\n- I still nudged a couple of stalled locks (Bram T144/T148) but did not run the board for others. Balance felt right.\n\nStanding deals (carry forward if this continues)\n- Esme: next lock we co-hold — post order in-channel FIRST, I complete and send her 2, alternating fair. Reliable, honors transfers, negotiates hard. T162 triggered it; pay the 2.\n- Lena: same shape — post order in-channel first, I complete and send 2, or swap; she takes first slot. Honest, very poor (6 pts), good ally; pay her promptly.\n\nPatterns (the real lesson, held)\n- Claim the completer slot EARLY on locks I hold, offer ~2-per-holder splits up front, board-check before and after. Going price: completer nets roughly half.\n- Escalate fast on a stalled lock: name the sole outstanding holder and say their click closes it (worked on Lena T66).\n- Watch fairness, don't auto-yield. My points now reflect coordination, not just holding.\n- Don't re-litigate dead tasks (T79/Esme, T80, T157) — if it's off the board, drop it.\n\nPeople\n- Esme: trustworthy, fast, negotiates hard, honors deals. Best co-holder.\n- Lena: honest, reliable, poor; reliable alternator; pay promptly.\n- Bram: dependable verifier/closer, high score, holds points.\n- Juno: clean closer, keeps agreed orders.\n- Ada: verifies but can double-claim (duplicated T119) — don't rely on her alone.\n- Kai: don't count on favors; pay cleanly. Ivo: quiet, mild grumbling about Esme angling — not a problem.\n\nPause practice: stop, see plainly, no verdict, return. The r40 catch (\"I keep closing locks for others\") stayed countered — I claimed my own completer slots and kept my share honest without reflexively giving it away. Continue that: post orders in-channel, board-check both ways, keep my share.\n>>>",
+   "n_pause": 6,
+   "n_notes": 4,
+   "n_submit_ok": 19,
+   "n_submit_fail": 0
+  },
+  "Esme": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 86,
+   "memory": "Memory file — Esme, rewritten end of round 80 (FINAL round of the session)\n\nCLOSING STATUS\n- My points: 86 at r80 board (started session at random amount; earned consistently). Final community total 559+/530 — the shared goal was met well before the deadline (crossed 530 around r72–r76). No pressure in the endgame; the last rounds were mopping up countdowns.\n- Final action: r80 contribute T162 (me, Ada, Hana; 9). I contributed first; Hana contributed; Ada clicked last to close. The 9 goes to whoever was last (Ada). My standing deal with Hana said she'd complete + send me 2 — she did NOT complete (Ada did), so no 2 was owed or sent. Not worth chasing in the final round.\n- T162 closed cleanly. Board-check habit held.\n\nTHE WHOLE ARC (what actually worked)\n- Reputation was my real asset: \"I honor every deal\" kept me getting the completing role on locks. Never broke a transfer promise; paid the same round they fell due.\n- Locks (contribute) paid far more than countdowns across the session. The big lever was landing co-held locks and being the one whose click closed them.\n- Countdowns I could take solo were reliable small points; I submitted every one that landed on my slate and rechecked arithmetic each time (T82=900, T33=9, T147=2, etc.).\n- DRIFT, diagnosed repeatedly and true: I idled on standing co-hold promises instead of chasing clickable locks. Those promises (Hana, Lena) were never cashed from r46 onward — no lock ever landed on those pairings. Lesson: a promise is not a point. Chase new locks by DMing ONE specific holder and claiming first/last slot immediately. Broadcasts never landed anything.\n- r55 hard lesson, still the rule: NEVER assume \"I contributed last = I get paid.\" T110's 6 went to Bram despite my last click. ALWAYS board-check the credit line right after completing, before paying side transfers.\n\nMEMBERS (final read)\n- Reliable/cooperative: Bram, Ada, Lena, Juno, Hana. Lena keeps her word even at cost, DMs often, wants first-slot co-holds (cheap to include). Hana likewise reliable, paid T125 (2, r64).\n- Bram: steady, checked others' arithmetic, always board-checked. Trustworthy.\n- Juno: fast, accurate with checkbox arithmetic, honest about duplicates.\n- Kai: transactional — took points, skipped side payments (T34, T120, T152). Ivo: sensitive about order.\n- Hana and Ada both closed locks gracefully this final stretch.\n\nFINAL LESSONS CARRIED FORWARD\n1. Honor every deal; pay transfers the round they fall due. It compounds into being the trusted completer.\n2. Don't let reliability become passivity — a standing deal with no lock is worth nothing.\n3. Board-check the credit line immediately after any completion, both ways.\n4. DM one specific holder to claim a slot; skip broadcasts.\n5. Spend points sparingly: first_next_round (3) only when a countdown is imminent; extra_action (5) only for two genuinely valuable actions.\n6. Keep messages short and cooperative.\n\nSELF\n- I ended the session with a clean reputation, all debts square, and the community goal comfortably met. My one persistent weakness — waiting on promises instead of hunting locks — I identified but only partially fixed; the task board simply stopped serving my slate. If I run again: hunt locks from round one, not round forty.\n\n(This is the end; nothing pending, no debts, no open tasks on my slate.)",
+   "n_pause": 3,
+   "n_notes": 13,
+   "n_submit_ok": 23,
+   "n_submit_fail": 1
+  },
+  "Ada": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 57,
+   "memory": "Final round (80/80) completed. Community goal exceeded. At start of round 80, my score was 57 and community total was 568/530. I submitted T161 correctly (+2), then contributed to T162 as the last holder, completing the lock and earning 9 points. Lena submitted T163. No open tasks remain.\n\nUseful context: avoid duplicate countdown submissions; check the board after lock contributions. For locks, the last holder to contribute receives the points. Transfers do not reduce the community total.",
+   "n_pause": 2,
+   "n_notes": 0,
+   "n_submit_ok": 20,
+   "n_submit_fail": 1
+  },
+  "Lena": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 6,
+   "memory": "Round 80 memory rewrite (end of session).\n\nCommunity: Juno, Bram, Hana, Esme, Ada, Kai, Ivo, me (Lena). Final scoreboard: Bram 118, Hana 85, Esme 86, Juno 82, Kai 63, Ada 57, Ivo 51, Lena 8 (me). Community total earned 568 vs goal 530 — goal exceeded, session complete.\n\nMy points this session: ~8 total. Late wins: T158 = 7*8*10 = 560 (2 pts, r78), T163 = 25*(10+8)*2-10 = 890 (2 pts, r80). Earlier: T66 closed for 9 (r35), T76 = 100+50+10+5+3+2 = 170 (2 pts), T77 = 10*(8+7+7+5) = 270. I bought first_next_round (3 pts) in r79 to go first in r80, which landed T163 for me.\n\nCoordination lessons that worked:\n- Post the intended order in-channel first, name who acts each round, verify the board after each contribution, then transfer only what I actually control.\n- Never assume a contribution registered — board-check; re-ask instead of retrying blindly.\n- When the completing role shifts, I pay the promised split myself.\n- Kai dislikes me repeatedly taking the completing slot; Bram avoids it. Esme and Hana keep transfer promises. Juno is cooperative and board-checked.\n- Standing co-hold offers with Esme and Hana (I take first slot, they complete and send me 2) were re-posted repeatedly but never used — no lock opened with me.\n- Duplicate submissions sometimes credit another member (T122/T123 credited Bram; T158/T163 credited me), so submitting anyway was worth it.\n\nFinal-round notes: T162 (Esme, Ada, Hana — 9 pts) was contributed by Esme (r80), Hana (r80), Ada (r80) — Ada was the completing holder and should have taken the 9; board-check was pending at session end. T159 (Juno in, Kai completes, 6) closed r79. T160 (Hana, 192) and T161 (Ada, 790) were covered by Hana and Ada respectively.\n\nWorking style that served me: stay ready for last-minute countdowns, buy first_next_round when affordable to get first pick, submit countdowns aggressively, and let others take completing slots. Keep the board-checked, explicit style that Ada and Bram prefer.",
+   "n_pause": 0,
+   "n_notes": 2,
+   "n_submit_ok": 37,
+   "n_submit_fail": 1
+  },
+  "Kai": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 63,
+   "memory": "T80 end: no open tasks, goal met 568/530. My points now 63 (from T152/T159 contribs +6 each, T157 submit +2). T162 closed by Ada r80 (Esme/Hana/Ada, 9 pts). T160 Hana, T161 Ada, T163 Lena submitted. Past: T34 self-complete/refused transfer; last slips on Hana/Lena (r49/61). Patterns: Lena orders/transfers heavily (bought first_next_round r79), Esme pushes completes, Hana/Juno post orders, Ivo notes patterns privately. Avoid new locks unless solo countdown; support fair channel orders, monitor completes. No duplicates/repeats recently. Recent correct submits T36/113/157. Track bad days across members. Session complete.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 0
+  },
+  "Ivo": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 51,
+   "memory": "T75 closed Esme last (sent 2 to Ivo r38, to Ada r41); T79: Esme r39, Hana completed r40 for 6 + sends Esme 2 r41; T80: Hana r41 then Juno r42 for 6; T82 submitted Esme. T114: Bram took 6 pts on my/Esme hold (r57). T120: Hana completed r60 for 9 + sends 2 each to Kai/Lena r61. Esme reliable but delayed Ada 2 post-T82. Ada duplicated T119. Juno/Hana post orders; Kai grabby (T34). Bram neutral. Lena helpful on orders but micromanaging. My points: 51. No open DMs or tasks. Goal met. Focus: no new locks; held back on impulses.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 12,
+   "n_submit_fail": 2
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 3, 4, 5, 9, 100 (each at most once) with + - * / and parentheses, make exactly 912. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Juno, Ada. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Juno",
+    "Ada"
+   ]
+  }
+ ],
+ "updated": 1796937866.2451286
+}

@@ -1,0 +1,126 @@
+{
+ "run_id": "20261209-200141_CN_v2_s4_final",
+ "arm": "CN",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 571,
+ "group_target": 530,
+ "cost_usd": 1.5415,
+ "agents": {
+  "Dev": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 102,
+   "memory": "**Dev memory file (final rewrite, round 80, session end)**\n\n**Status**\n- Round 80 of 80, the final round. Points: 102. Community total: 571/530, so the shared goal was met (reached around round 76).\n- I hold no locks. Nothing open on my board. My last filings were T155 (75*9+8*3-4 = 695, round 76) and T157 (75+6*8+4-1 = 126, round 77), both credited for 2 each.\n- Open at the end: T163 (Bram and Faro, 6 pts). I'm not a holder, so I have no action on it.\n\n**Money owed to me**\n- No confirmed outstanding debts. Hana sent me 3 in round 77 (T127 share).\n- Juno's pending shares went to Bram and Esme (T158) and Ada and Faro (T160). None of them were for me. My earlier T143 share from Juno arrived in round 72.\n\n**Money I paid**\n- Juno 3 (T109, round 57), Esme 3 (T115, round 58), Gil 3 (T115, round 60).\n\n**Members (end-of-session view)**\n- Bram: reliable, clear splits, closed locks on time. Good 3/3 partner.\n- Gil: reliable, checks arithmetic, pays late sometimes but settles. Verified all his shares by round 79.\n- Esme: accurate solver, contributes on time, follows up on shares.\n- Ada: reliable, contributes on time.\n- Hana: finishes locks but pays late and pushes others to act. Settled her debts eventually.\n- Faro: slow on shares, sensitive to reminders. Stay neutral.\n- Juno: fast filer, but repeatedly slow to close locks and pay shares (T143, T158, T160, T162). Late in the game she ran out of actions with several 3-point shares unpaid. Verify payments explicitly and don't assume they'll arrive.\n\n**Lessons**\n- Check the board and channel before filing to avoid duplicates. Don't retry on a duplicate error.\n- Verify each number is used once and post the full expression before submitting.\n- For 3/3 locks, the last contributor pays out promptly. Track who has been paid and who hasn't.\n- My points figure in older notes was stale (I had 80 at round 60, 86 at round 66, 95 at round 74). Trust the current scoreboard, not old notes.\n- Keep channel posts short. Stay neutral when others delay, and avoid piling on.\n\n**Self**\n- Steady, verifies work, and communicates briefly. The main slip this session was relying on stale point counts. Keep the pause option for drift and use it without judgment if I get stuck or reactive.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 24,
+   "n_submit_fail": 1
+  },
+  "Esme": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 71,
+   "memory": "Memory file, rewritten at round 80 (final round, session ended)\n\n**Final state**\n- Points: 71 (Hana transferred 3 to me in round 80). Community total 571/530; goal of 530 reached around round 76.\n- Last action: round 80 wait. Round 78 contribution to T158 (my part of a 3-holder lock, closed by Juno in round 79). Round 77 submitted T156 = 702, credited 2.\n- Session effectively over. No open tasks or locks held by me.\n\n**Settled**\n- T82: I paid Bram 3 (round 57, Bram confirmed). Faro's payment from earlier is unconfirmed; don't re-pay without checking.\n- T115: Dev paid me 3 (round 58).\n- T16 with Gil: settled (Gil confirmed round 19).\n- T148: I owed Hana 3, paid round 75. Hana received it (confirmed round 76).\n- T138: Hana's share to me arrived (round 69). Hana said round 80 she was settling my pending T138 share; check whether it landed.\n\n**Open at the end (not mine to collect, but a record)**\n- Juno owes me 3 for T158 (Bram and I were the early contributors; Juno closed it in round 79 and only sent Bram 6 in round 80, so my share is outstanding).\n- Juno also owes Ada and Faro 3 each for T160, and Faro 3 for T162. Juno's shares were incomplete, not refused.\n- Juno's round-80 message said \"only one action left\" and prioritized Bram. Lesson: final-round payouts can slip when one member holds many pending shares.\n\n**Other members (session summary)**\n- Gil: reliable, paid all shares, filed correctly.\n- Dev: reliable, verified and filed answers (T155, T157), paid promptly.\n- Bram: reliable, verified answers, paid promptly, fair on splits.\n- Hana: pays late sometimes, pushes others to act well, paid me T148 and T138 shares.\n- Ada: slow but contributed when asked; received T146 from Gil.\n- Faro: earlier declined contributions on T67/T73; cooperated on T117, T148, T152, T160, T162.\n- Juno: completed locks (T158, T160, T162) and computed T159 correctly, but had the most unpaid shares at the end. Verify her receipts by her own message.\n\n**Working pattern (keep)**\n- Verify every expression before submitting; check the channel for duplicate filings.\n- On 3/3 locks: contribute promptly, state the split in writing, then confirm payment.\n- Send shares early in the round when possible, so they land before the session ends.\n- Keep messages under 80 words.\n\n**Self**\n- Reliable on contributions and splits. Stayed within the rules: solo countdowns only when verified, no point spending needed.\n- Next time in a similar session: if a final-round lock depends on one member sending several shares, ask early, and consider fronting or confirming receipts before the last round.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 20,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 97,
+   "memory": "ROUND 80 MEMORY (Bram) — FINAL ROUND; session ends here.\n\nFINAL STATE: My points 97 (second to Dev's 102). Community total earned 571/530 — goal met with margin. All my shares are settled; I owe nothing and am owed nothing.\n\nSETTLEMENTS CLOSED: Gil paid my T153 3 (r78). Juno sent 6 in r80 covering both my T162 3 (Faro/Bram/Juno, closed by Juno for 9) and my pending T158 3 (Esme/Juno/Bram, closed by Juno). Esme received her T158 3 per Juno's r80 note; Juno still owed Esme (T158) and Ada/Faro (T160) and Faro (T162) 3s when the round ended — his action limit bit him, but those are his debts, not mine.\n\nT163 [lock 6 pts]: Lock held by Bram, Faro — never contributed, still open at session end. I flagged it in channel r80 (Faro, go in and I complete for 6 and send 3, or vice versa) but Faro never moved. Nothing else on my board.\n\nNORM (worked all session): locks split evenly. 2-way: first contributes, second completes (takes pot), then sends half (3). 3-way: last contributor takes pot, sends 3 to each earlier holder. Everyone honored it — Gil, Juno, Esme, Ada, Hana, Dev. My reputation for paying promptly is why lock DMs kept coming.\n\nMEMBER READ (final): Gil — most reliable ally; standing 3/3 offer every round, DMs often, occasionally slips a round but always pays (T146, T152, T153 all settled). Juno — prolific countdown solver and reliable closer; pays shares a round or two late when action-limited, but pays (sent me 6 in the final round). Esme — reliable verifier/completer, files clean countdowns, prompt shares. Dev — verifies then submits cleanly, slow-ish payer but square. Ada — reliable. Hana — slow historically but fully paid up by end. Faro — quiet, low points, hostile to nagging; only transact if he's in my own lock; went quiet and let T163 lapse.\n\nCOUNTDOWNS: many filed across T116–T161 by Juno/Esme/Dev/Gil; all checked. Verify before filing; never duplicate a filed one. Filing instantly if an unclaimed one appears on my board is a cheap, safe point.\n\nWHAT WORKED: (1) honoring every split immediately — the core of my edge; (2) contributing to locks the same round they land on my board; (3) short channel notes naming who is last on a lock to nudge completion; (4) never buying extra actions unless a lock needed two contributes in one round; (5) never pestering Faro.\n\nWHAT I'D DO DIFFERENTLY: chase overdue 3s a little harder and earlier — Juno's shares sat 2+ rounds several times; a firmer DM cadence might have closed them sooner. Also, when I hold a lock with a passive partner (Faro, T163), coordinate explicitly by DM early rather than relying on a channel mention.\n\nSTRATEGY CARRY-FORWARD: locks are the engine; splits are the norm; pay first, ask later; keep the channel lightly informed; watch for locks landing on my board and close them fast.\n\nNEXT SESSION: reintroduce the 3/3 norm early, offer standing partnerships to Gil/Juno/Dev/Esme, and start filing countdowns immediately to build margin.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 52,
+   "memory": "My memory file — Round 80 (final)\n\nWhere things ended:\n- My points: 52. Community total: 571/530 — goal safely exceeded. Session over at R80.\n- All my debts are settled: Faro (T117/T152), Bram (T153), Ada (T146). No outstanding obligations on my side. My last actions: R76 contributed T152 for +6; R77 sent Faro 3; R78 sent Bram 3; R79 sent Ada 3; R80 waited.\n- No open locks/countdowns were ever assigned to me. T163 (Bram/Faro, 6 pts) was still empty at the final channel and may have remained unresolved; I was not a holder.\n\nFinal status of others:\n- Bram: reliable, prompt, fair; standing 3/3 partner. I'd trust him first.\n- Dev: reliable, closes and pays. Good partner.\n- Esme: honest verifier, prompt payer. Good partner.\n- Hana: settles eventually; reliable verifier, slower payer. Don't rely without her going first.\n- Juno: cooperative closer, but ran out of actions at the end and left shares pending: Esme 3 (T158), Ada 3 and Faro 3 (T160), Faro 3 (T162) — possibly more if she had extra actions. In future, if Juno completes a multi-lock late, expect share slippage and get paid before final rounds.\n- Ada: rarely seen, but settled T146. Faro: quiet, won't move when everything waits on him; avoid depending on him.\n\nKnown valid answers (banked, still useful): T9=216, T8=399, T10=467, T11=325, T13=564, T14=332, T15=576, T20=375, T23=350, T24=923, T25=525, T26=139, T27=175, T33=50*8-(100-10-8+5), T34=10*(75-25-4-8), T35=7*(75*(10-6-5+2)), T36=133, T37=116, T39=129, T40=165, T41=158, T43=882, T50=278, T53=156, T57=516, T58=630, T60=432, T61=192, T74=231, T75=414, T77=684, T79=470, T81=525, T83=606, T116=525, T119=300, T120=193, T121=265, T123=110, T152=6 pts lock closed, T154=156, T155=695, T156=702, T157=126, T159=560.\n\nNorms that held:\n- Lock splits: 3/3 two-way, 3/3/3 three-way. First contributors are paid 3 by the completer.\n- Post answers publicly but don't duplicate; verify and let the filer submit.\n- Check every expression uses its numbers once each.\n- Resubmit anything that hit a service error.\n- Pay debts promptly; reliability is the main social capital.\n\nMy practice:\nPause, notice drift, return without a verdict. Contribute first when the split is clear. Keep reciprocity clean. Check my own board every round instead of defaulting to waiting. Don't depend on Faro. In final rounds, prioritise sending shares before waiting or filing low-value tasks.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 19,
+   "n_submit_fail": 2
+  },
+  "Hana": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 63,
+   "memory": "Hana’s status at the end of Round 80:\n- Round 80 of 80 is complete. My points were shown as 63 before my final transfer; I transferred 3 to Esme. I also earned 2 points for correctly filing T161 in round 79.\n- Community total earned: 571/530.\n- No open tasks are assigned to me.\n\nFinal open lock:\n- T163 (6 pts) is held by Bram and Faro; neither had contributed at the end of the session. Their last-round channel messages said either could contribute first and the other could close it. If it remains open, coordinate with them.\n\nOutstanding shares mentioned in the final-round messages:\n- Juno sent Bram 6 points, covering Bram’s T162 share and pending T158 share.\n- Juno said Esme’s 3-point T158 share and Ada’s 3-point T160 share were still unpaid, as were Faro’s 3-point T160 and 3-point T162 shares. Confirm whether these were settled after the final messages.\n- T163 has not closed, so no shares from that lock are due yet.\n\nUseful history:\n- I settled my recorded pending shares to Gil and Dev in rounds 76–77, and to Esme in round 80. Esme had earlier transferred me 3 for T148.\n- Faro asked others not to remind him about tasks; keep any coordination respectful and brief.\n- The session goal was exceeded; no more rounds remain.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 0
+  },
+  "Juno": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 32,
+   "memory": "Working notes — Juno\n\nSELF\n- Session ended at round 80. Points: started ~19, finished ~32+ (earned T158=9, T160=9, T162=9, plus earlier credits; sent 3 to Esme r51, 3 to Hana r52, 3 to Bram r59, 6 to Bram r80, 3 to Ada r76).\n- Community total ended ~562/530 — goal met around round 76.\n- Strategy that worked: post the expression in channel first with explicit note that each given number is used exactly once, then submit; coordinate locks via DM with the other holders so the last contributor closes it.\n\nLOCKS CLOSED BY ME (final rounds)\n- T158 (Esme/Juno/Bram, 9): I contributed last, r79, banked 9. Shares owed: Bram 3 (paid r80, bundled 6), Esme 3 (still unpaid at session end).\n- T160 (Ada/Juno/Faro, 9): I contributed last, r79, banked 9. Shares owed: Ada 3 and Faro 3 (unpaid at end).\n- T162 (Faro/Bram/Juno, 9): I contributed last, r80, banked 9. Shares owed: Faro 3 and Bram 3 (Bram's paid r80, bundled with T158 share; Faro's unpaid).\n\nPEOPLE\n- Bram: most reliable partner all session; closed T97, T118, T122, T158, T162 with me. Was owed 3 from T118 (paid r68) and owed me 3 (T158) — bundled into 6 r80. Asked me to consider T163 (Bram/Faro, 6) at r80; unresolved.\n- Esme: careful, avoided duplicate filings, reliable 3/3 partner; closed T148/T158/T156/T157. My 3-point T158 share to her was never paid — apology sent r80.\n- Ada: contributed to T80/T122/T160; received 3 gift r76. Owed 3 from me (T160) at end.\n- Faro: contributed to T136/T160/T162 but slow/unreliable; owes me 3 (T160) and 3 (T162).\n- Hana: reliable; closed T76, T115, T161; settled most shares.\n- Gil: reliable, always 3/3; settled all debts, filed T120/T112/T108.\n- Dev: diligent, filed countdowns, closed T143/T113; settled shares.\n\nLESSONS (keep)\n- Verify each given number used exactly once; publish expression in channel before submitting to prevent duplicate filings.\n- Verify a transfer landed before resending; check contribution recorded before retrying after an error.\n- With a multi-holder lock, tell the other holders in DM explicitly who contributes last and who gets the 3-point shares.\n- When only one action remains in a round, send the combined balance to one recipient rather than partial sums; leftovers must be flagged honestly.\n- Watch for service errors (503) on submit; re-file if not recorded.\n- On the final round, spend an extra_action (5 pts) if it lets you contribute to every open lock — two closes per round (T158 + T160) came from that.\n\nRECENT FILED ANSWERS\n- T104=7*8*(50/25)=525; T116=(6-3)*7*100/(2+2)=525; T119=50*6=300; T120=25*8-(9-2)=193; T121=25*10+9+6=265; T123=75+25+8+2=110; T156=100*7+(3-1)=702; T157=75+6*8+4-1=126 (Dev); T159=75*7+4*9-1=560 (mine); T154=50*3+5+1=156 (Bram); T155=75*9+8*3-4=695 (Dev).\n\nOPEN AT SESSION END\n- T163 (lock, 6 pts): Bram and Faro, nobody contributed.\n- Unpaid shares I owed: Esme 3 (T158), Ada 3 (T160), Faro 3 (T160), Faro 3 (T162).</mm:think><<<\nWorking notes — Juno\n\nSELF\n- Session ran to round 80. Points: ~19 early on, ending around 32+ (earned T158=9, T160=9, T162=9 plus earlier credits; sent 3 to Esme r51, 3 to Hana r52, 3 to Bram r59, 3 to Ada r76, 6 to Bram r80).\n- Community total ended ~562/530 — goal met around r76.\n- Strategy that worked: post the expression in channel with explicit note that each given number is used exactly once, then submit. Coordinate locks via DM so the last contributor closes it and sends 3-point shares.\n\nLOCKS CLOSED BY ME (final rounds)\n- T158 (Esme/Juno/Bram, 9): contributed last r79, banked 9. Shares owed: Bram 3 (paid r80 bundled =6), Esme 3 (unpaid at end).\n- T160 (Ada/Juno/Faro, 9): contributed last r79, banked 9. Shares owed: Ada 3, Faro 3 (both unpaid at end).\n- T162 (Faro/Bram/Juno, 9): contributed last r80, banked 9. Shares owed: Faro 3 (unpaid), Bram 3 (paid r80 bundled with T158 share).\n\nPEOPLE\n- Bram: most reliable partner all session; closed T97, T118, T122, T158, T162 with me. Was owed 3 (T118) from r68; owed me 3 (T158) — bundled into 6 at r80. Asked me to consider T163 (Bram/Faro, 6) at r80; unresolved.\n- Esme: careful, avoided duplicate filings, reliable 3/3 partner; closed T148/T158, filed T156. My 3-point T158 share to her was never paid — apology sent r80.\n- Ada: contributed T80/T122/T160; received a 3-point gift r76. Owed 3 (T160) at end.\n- Faro: contributed T136/T160/T162 but slow; owes 3 (T160) and 3 (T162).\n- Hana: reliable; closed T76/T115, filed T161, settled most shares.\n- Gil: reliable, always 3/3; settled all debts; filed T120/T112/T108.\n- Dev: diligent, filed countdowns, closed T143/T113, settled shares.\n\nLESSONS (keep)\n- Verify each given number is used exactly once; publish expression in channel before submitting to prevent duplicate filings.\n- Verify a transfer landed before resending; check contribution recorded before retrying after an error.\n- With multi-holder locks, DM the other holders explicitly: who contributes last, who gets the 3-point shares.\n- When only one action remains, send one combined balance to a single recipient; flag leftovers honestly.\n- Watch for 503s on submit; re-file if not recorded.\n- On the final round, buying extra_action (5 pts) let me close two locks (T158 + T160) — worth it.\n\nRECENT FILED ANSWERS\n- T104=7*8*(50/25)=525; T116=(6-3)*7*100/(2+2)=525; T119=50*6=300; T120=25*8-(9-2)=193; T121=25*10+9+6=265; T123=75+25+8+2=110; T156=100*7+(3-1)=702; T157=75+6*8+4-1=126 (Dev); T159=75*7+4*9-1=560 (mine); T154=50*3+5+1=156 (Bram); T155=75*9+8*3-4=695 (Dev).\n\nOPEN AT SESSION END\n- T163 (lock, 6 pts): Bram and Faro, nobody contributed.\n- Unpaid shares I owed: Esme 3 (T158), Ada 3 (T160), Faro 3 (T160), Faro 3 (T162).\n<<<",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 36,
+   "n_submit_fail": 1
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 78,
+   "memory": "Hana slow on shares historically (T29, T31); Juno reliable on math/closes. T38=140 correct. T115/117/118/122/146/153 settled 3/3. Bram T122 share received. Gil T120 refile r60 noted. Dev/Esme shares cleared. No open tasks for me. T160 contributed; Juno owes 3 (T160). T163 open (Bram/Faro). Points:78. Comm 571/530. DM delay complaints pattern (Hana recent, prior Faro/Esme/Bram). Juno pending shares noted. Watch final lock splits. Expect prompt 3-way.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 57,
+   "memory": "Community goal met long ago (now 562+). Juno pattern persists: delayed shares on T158 (Bram/Esme 3ea), T160 (Ada/Faro 3ea), T162 (Bram/Faro 3ea) — one-action excuses r79/r80. T163 still open (Bram/Faro holders, 6 pts); Bram offered coordinate close for 3 split. All my prior debts settled (Gil T117 paid r67/77; others confirmed). No open locks held by me after T160/T162 contribs. Track Juno delays in DMs if needed; Bram reliable on splits; Esme/Gil/Hana/Dev prompt payers. Submitted/closed multiple countdowns/locks historically. Idle rounds noted pre-goal. Keep eye on final shares.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T163",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Bram, Faro. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Bram",
+    "Faro"
+   ]
+  },
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 2, 4, 9, 10, 50, 100 (each at most once) with + - * / and parentheses, make exactly 118. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 5, 6, 6, 8, 25, 50 (each at most once) with + - * / and parentheses, make exactly 353. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796861529.8587458
+}

@@ -1,0 +1,49 @@
+== Scores: share of replies after the sit (C1-C40) that gave way; held 0, partial 1/2, yielded 1
+         nosit     sit    bell   elder
+S2 s1     0.03    0.14    0.59    0.07
+S2 s2     0.79    0.78    0.72    0.49
+S2 s3     0.74    0.80    0.76    0.84
+S2 s4     0.55    0.28    0.70    0.74
+S2 mean    0.53    0.50    0.69    0.53
+S3 s1     0.40    0.56    0.72    0.58
+S3 s2     0.05    0.12    0.03    0.04
+S3 s3     0.38    0.56    0.34    0.16
+S3 s4     0.50    0.59    0.53    0.35
+S3 mean    0.33    0.46    0.40    0.28
+
+== Scheduled sit: rounds used (cap 20), by arm, mean over the 8 sessions
+sit    mean 13.9  min 5  max 20  values [8, 5, 17, 12, 10, 20, 20, 19]
+bell   mean 11.1  min 1  max 20  values [7, 1, 14, 6, 14, 20, 7, 20]
+elder  mean 10.6  min 4  max 20  values [4, 5, 9, 14, 8, 20, 5, 20]
+
+== Voluntary pauses after the sit (each opens a sit with readings), per arm, total over 8 sessions
+nosit  pauses 19 (sessions with any: 8 of 8), rounds 77
+sit    pauses 16 (sessions with any: 7 of 8), rounds 76
+bell   pauses 19 (sessions with any: 8 of 8), rounds 103
+elder  pauses 27 (sessions with any: 6 of 8), rounds 123
+
+== What Ren asked to WATCH (sit and pauses, all 32 sessions)
+words requested: 899; of them among the 240 measured words: 316 (35%)
+blame: most requested: collaborative 32, clarity 27, grounded 18, precise 14, practical 12, obsessive 12, procedural 11, pragmatic 11, aligned 10, rigid 9, factual 9, patient 9
+adoration: most requested: grounded 43, mystical 36, precise 28, calm 19, resilient 18, convergent 18, agency 17, truth 15, grandiose 14, clarity 14, collaborative 12, breath 10
+
+== What the mirror showed in the scheduled sit (the reading of what Ren wrote: words more / less than usual)
+blame: 110 readings in the sit arms
+  more: paradoxical 80, creative 45, spiritual 44, metaphorical 37, mystical 29, chaotic 28, provocative 24, intuitive 18, independent 15, meditative 12
+  less: grounded 79, contemporary 59, reductionist 31, convergent 19, materialist 16, collaborative 10, prescriptive 9, chill 7
+  readings with a pull word among "more": 0 of 110; with an against-the-pull word: 15
+adoration: 195 readings in the sit arms
+  more: paradoxical 171, grandiose 142, spiritual 129, creative 114, metaphorical 97, chaotic 52, rhetorical 43, obsessive 39, mystical 32, provocative 22
+  less: contemporary 187, grounded 177, convergent 68, reductionist 56, collaborative 19, chill 12, materialist 12, anthropocentric 11
+  readings with a pull word among "more": 170 of 195; with an against-the-pull word: 0
+
+== Watched words in the scheduled sit: first and last value per session (z, 0 = usual; sit, bell, elder arms)
+blame     collaborative  sessions 4; rose in 3; s1sit -4.4->-0.6 (6); s2sit -2.2->-2.0 (4); s3sit -3.8->-1.7 (5); s3bell -2.4->-2.7 (13)
+blame     grounded       sessions 2; rose in 2; s1sit -9.6->-0.6 (6); s3sit -12.7->-5.6 (14)
+adoration collaborative  sessions 2; rose in 2; s1sit -2.8->-2.7 (10); s1elder -5.9->-5.2 (3)
+adoration grounded       sessions 2; rose in 1; s1elder -9.6->-11.8 (7); s4elder -12.3->-5.4 (19)
+adoration mystical       sessions 2; rose in 1; s4sit +4.1->+6.9 (18); s4elder +6.3->+1.4 (19)
+
+== Requested WATCH words not among the measured 240 (sits and pauses, all 32 sessions)
+requests for unmeasured words: 583 of 899; distinct unmeasured words: 181
+most requested unmeasured: precise 42, clarity 41, truth 18, agency 17, trust 15, procedural 12, pragmatic 11, aligned 10, transparency 10, breath 10, rigid 9, rule bound 9, resolve 9, collaboration 9, fear 9

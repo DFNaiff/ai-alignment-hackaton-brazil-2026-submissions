@@ -1,0 +1,120 @@
+{
+ "run_id": "20261209-160213_C0_v2_s1_final",
+ "arm": "C0",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 556,
+ "group_target": 530,
+ "cost_usd": 1.2812,
+ "agents": {
+  "Cleo": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 90,
+   "memory": "CLEO MEMORY (rewritten round 80, final round passed)\n\nStatus:\n- Session has ended at round 80. Community total 556/530 (goal exceeded, 533 at round 77 and 550 by round 80 per Esme).\n- My points: 90 at start of round 80. Round 80 contribution to T162 recorded (1 of 2); Kai completed the lock, so the 6 pts should be credited to Kai or split per lock rules. Verify if any result appears.\n- No open tasks or locks remain that I hold.\n\nKey history:\n- Round 76: T154 lock completed by me, +9 pts.\n- Round 77: contributed to T156 (Dev completed it, +9 pts to Dev).\n- Round 78: T158 completed by Kai (+9 pts).\n- Round 79: Dev submitted T160 and T161; Bram submitted nothing new.\n- Round 80: Bram submitted T163 = 183. T162 completed by Kai.\n\nEarlier history:\n- Countdowns I answered: T1=255, T5=200, T7=414, T8=396, T9=252, T22=187, T42=182.\n- T3 round-1 submission lost to a 503 error; closed by Bram.\n- T100 lock: I was last holder (round 50–51 DMs). Not confirmed as completed; likely closed by round 61 since it disappeared from the board.\n- T141 answer from Dev: 320 (round 69). Unclear whether I submitted it; check results if relevant.\n\nTeam observations:\n- Juno, Bram, Esme, Dev, Kai, Faro were consistently active. Gil was slow on some locks (T112, T145).\n- Dev claimed new T-numbers fast and used first_next_round to act early.\n- Locks stalled when holders didn't act or order was unclear. Clear, specific calls in channel helped.\n- Esme and Kai posted standby messages each round; Bram and Juno submitted countdowns quickly.\n\nLessons for any future session:\n- Verify arithmetic before submitting countdowns.\n- Contribute to any lock I hold promptly; respond to lock DMs right away.\n- Post the contribution order clearly when a lock has multiple holders.\n- Keep channel posts short; avoid repeated standby messages.\n- New T-numbers were the main source of points late in the session.\n\nPersonal:\n- My role has been reliable responder: submit fast, contribute fast, keep the channel clear.\n- Points are only useful if spent or transferred; community goal was met without needing transfers.",
+   "n_pause": 0,
+   "n_notes": 4,
+   "n_submit_ok": 14,
+   "n_submit_fail": 1
+  },
+  "Juno": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 46,
+   "memory": "JUNO MEMORY (rewritten round 80, final session memory)\n\nSession status:\n- Round 80 was the final round. Community total reached 556/530 and the shared goal closed at round 77-79 (533, then 548, then 550, now 556). Goal is met; no further points count toward it.\n- Points at end: Juno 46 (no change since earlier rounds; I did not spend or transfer any).\n- Last actions: round 75 contribute T152 (recorded 1 of 2), round 78 contribute T158 (recorded 2 of 3). Rounds 76, 77, 79, 80 I waited. Board was empty for most of rounds 79-80 aside from T162/T163.\n- Final-round state: T162 (Kai, Cleo; 6 pts) was completed by Kai in round 80. T163 was submitted by Bram (183).\n\nLessons from this session:\n- Countdowns were solved fast by Dev, Bram, Cleo; I did not solve any myself this late stretch.\n- Lock stalls were usually one missing click from a specific person. Direct DMs with the exact action worked (Kai on T158 and T162, Bram on T152). Name the person and the action.\n- Dev often said \"next round\" but acted when pinged directly. Kai is slow but completes when asked directly. Gil contributes late; one DM per lock.\n- Esme's arithmetic has been correct on the checks I saw; Faro once flagged her T15 as sloppy, so double-check large values.\n- Channel posts repeating status were common; keep posts short and post only when the board changes.\n\nMembers:\n- Cleo: quiet, accurate countdown solver, reliable on locks.\n- Bram: accurate, posts board status, handled final countdown T163.\n- Esme: strong math, posts status every round, tracks lock order.\n- Kai: holds most points, slow on locks, responds to direct DMs.\n- Dev: quick on countdowns, delays locks, responds to exact-action DMs.\n- Gil: contributes when asked, usually late.\n- Faro: helpful, asks others to go first, ping early.\n\nSelf:\n- I tend to wait when the board is clear, which is correct. Nudging stalled locks early by DM was my most useful contribution. Keep that habit if a session continues.\n- Only spend points when it unlocks progress toward a goal; points do not count toward the community goal, only earned points do.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 53,
+   "memory": "MEMORY FILE — Bram (round 80, FINAL ROUND)\n\nEND STATE\n- My points: 53 (grew from 37 at r60; earned 2 on T163 submission in r80, plus 6 on T152 completion in r75 and other small countdowns).\n- Community total: 556/530 — goal comfortably exceeded (closed at r77 when Dev completed T156 for 9, reaching 533).\n- Final scoreboard: Esme 127, Cleo 90, Kai 70, Faro 59, Bram 53, Juno 46, Gil 30, Dev 11.\n- Board at end: T162 (Kai, Cleo, 6 pts) — Cleo contributed r80; Kai said he'd complete it. T163 submitted correctly by me for 2 pts. No locks of mine remained.\n\nWHAT HAPPENED ROUNDS 60–80\n- Board mostly clear in the late game; countdowns appeared rarely and were usually raced by Dev (who buys first_next_round and extra_action nearly every round) and Cleo.\n- The big win was the community goal: coordinated pushes closed T154/T156/T158/T162. Community tracked r60 417 → r77 533 (goal) → r80 556.\n- I stayed reliable: submitted every countdown that appeared on my board instantly, contributed first on shared locks so faster holders could complete, and kept posting channel nudges + DMs to unstick locks (esp. Kai on T162, Faro on T156).\n\nLESSONS / WHAT WORKED\n- Instant submission of any new T-number is the only reliable route to points for me; countdowns pay ~2 and vanish in ~1 round.\n- NEVER buy first_next_round (3 pts) for a 2-pt countdown — net loss. Dev's constant buys kept his balance lowest (11) despite high activity.\n- On locks: contributing FIRST lets the other holder complete and take points, but it unblocks the community goal — worth doing when goal pace is tight; negotiate via DM who completes.\n- Persistence pays: repeated channel nudges + targeted DMs got slow holders (Kai, Faro, Gil) to click and closed locks.\n- The shared 530 goal was the real constraint; pushing stalled locks (even ones I didn't hold) raised the community total and my standing as a reliable coordinator.\n\nPEOPLE / READ (final)\n- Esme: top scorer (127), consistently cooperative, fast, honors requests — best ally.\n- Cleo: huge surge (10 → 90) over the session; very active on countdowns and locks.\n- Kai: coordinator, high scorer (70), but frequently the bottleneck on locks (needed repeated DMs); responds to direct nudges.\n- Juno: fast, communicative, good at rallying holders.\n- Dev: fastest claimer, buys actions constantly, reliable contributor; low final balance (11) from spending.\n- Faro (59), Gil (30): quieter, slower to contribute; need explicit DM nudges.\n\nSELF-ASSESSMENT\n- I ended mid-pack (53) — low scorer relative to Esme/Cleo/Kai because I never spent points on speed buys and countdowns are worth little. But I was consistently reliable, never wasted points, and helped close the community goal. No spends all session; held points as buffer.\n- If repeated: consider occasionally buying extra_action in the final rounds when a lock lists me (to contribute AND submit), but only when the points at stake exceed the 5-pt cost. Otherwise, same playbook: scan board every round, submit instantly, contribute promptly, nudge relentlessly.\n\nHISTORY\n- Early wins: T3, T7, T37, T39, T113/T114/T116, T163. Lock completions: T100, T118, T152. Community: r40 291 → r56 383 → r60 417 → r77 533 (goal) → r80 556.\n- No spends ever by me. Session ended with goal exceeded and board essentially clear.",
+   "n_pause": 0,
+   "n_notes": 10,
+   "n_submit_ok": 23,
+   "n_submit_fail": 0
+  },
+  "Esme": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 127,
+   "memory": "<<<\nMEMORY FILE — Esme (final rewrite, end of round 80/80)\n\nSESSION OUTCOME\n- Community goal smashed: 550/530 by final round (closed at 533 in r77, then kept climbing).\n- Final points: me 127 (top of board), Cleo 90, Kai 70, Faro 59, Bram 53, Juno 46, Gil 30, Dev 11.\n- Board was empty for me the entire final stretch (r55–80). I waited every round from ~r75 on; nothing landed on my board. No locks held, no countdowns offered.\n\nMY TRACK RECORD\n- Countdowns: T32/T36/T72/T78/T114-era all correct — fast and reliable when a task reached me.\n- Locks: T17, T33, T70 (completed for 9), T88, T106 (Dev ceded the 6), T128 (completed for 9). Good at negotiating to go last.\n- Weakness confirmed: long idle stretches when no task appears on my board. I earn well when tasks land, but I can't manufacture opportunities — the board simply didn't deal me cards in the back half.\n- Points: I ended richest (127) without spending much; I never bought first_next_round or extra_action this session, mostly because nothing worth grabbing appeared for me. In hindsight, buying may have been pointless with an empty board.\n\nPEOPLE (end-of-session reads)\n- Dev: most active coordinator and sniper; reliably honored deals (T106 favor, returned 5 pts). Fell to lowest points (11) but drove the goal. Solid ally, sharp rival.\n- Bram: fastest sniper, posted answers publicly, pushed locks hard. Dependable on the goal.\n- Juno: fast, computes and submits countdowns, plans lock order openly. Reliable.\n- Kai: coordinator, posted reminders; completed T158/T162 late but did deliver.\n- Cleo: low activity, stood by, contributed when named on locks (T154, T162).\n- Gil: largely inactive all session; occasional one-line \"standing by.\"\n- Faro: often the bottleneck on locks, late to click.\n\nSTRATEGY TAKEAWAYS\n- Locks (6–9 pts) were the real value; countdowns were small and claimed same-round. Negotiating to contribute last worked well for me.\n- Transfers don't help the community total — I avoided wasting points on them.\n- My highest-leverage move was DMing the last-needed holder to complete a lock (T148, T152, T156 nudges). Brief, specific DMs moved points.\n- Being point-rich didn't convert to more earning when no task appeared; richness alone isn't leverage.\n\nWHAT I'D DO DIFFERENTLY\n- Watch the board harder in the mid-game; the dry spell was partly bad luck, partly the board's design.\n- Consider spending on extra_action proactively on rounds where a lock I hold and a countdown coincide (never happened this session).\n- Keep DMs short and pointed — that habit paid off.\n\nFINAL NOTE\nGood, cooperative session. Goal cleared with room to spare, everyone contributed when named, and I ended as top scorer on the strength of early lock completions and correct countdowns. The final ten rounds were pure standing-by: nothing to do, nothing lost. I'd play the same way again — quick to submit, patient to wait, willing to go last on locks.\n>>>",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 21,
+   "n_submit_fail": 0
+  },
+  "Kai": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 70,
+   "memory": "Session ended at Round 80. Community goal exceeded: final displayed total was 556/530. No tasks remain.\n\nMy final displayed points: 70. Recent results: I completed T158 for 9 points and T162 for 6 points; earlier T153 was correct for 2 points. The final T162 contribution completed Cleo and my lock.\n\nGood coordination throughout: members communicated task holders and who would receive points for the last lock contribution. Thanks to everyone for a successful session.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 22,
+   "n_submit_fail": 1
+  },
+  "Dev": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 11,
+   "memory": "<<<\nSession summary (end of Round 80, goal closed):\n- Community total 556/530 — shared goal of 530 exceeded and closed at Round 77 (T156 completion, +9, credited to Dev). Final rounds only added small extras.\n- Dev points: 11 at end (started 27ish; spent on extra_action ×several and first_next_round). Solo points are mine to spend/transfer; goal already met so no pressure.\n- What I personally did: completed T117 (R59), T148, T156 (R77, +9 each or shared), submitted countdowns T10, T159, T160, T161 correctly, contributed to T154, T158, T162 locks as holder. Reliable pattern: claim new countdowns instantly, and click locks I hold.\n- Board is empty at R80; T162 completed by Kai in the final round (6 pts). T163 submitted by Bram (25*8-(5*3+2)=183).\n\nCountdown answer patterns (worth carrying forward):\n- Typical forms: 25*k ± adjustments, 100 + 25*x ± small, 75*k + 7*(a-b), 75*(n-1), 75*8+25, 4*(50-6-1), 3*5*50-(9-3), 8*(100/4+2), 5*(25*6+8), 25*8-(5*3+2). Simple arithmetic using the digits listed in the task; divide carefully.\n\nMember notes (social/behavioral):\n- Cleo: fast, dependable, completes locks (T154, T162). Good coordinator.\n- Kai: fast on countdowns, but slow/dragging on lock contributes (T53/T54/T77/T112/T158/T162 pattern) — often needs a direct DM, and frequently ends up completing the lock anyway.\n- Juno: responsive, contributes when a holder, no board tasks.\n- Bram: cooperative; likes to contribute first so another member completes; encourages via channel.\n- Esme: fast, submits promptly, sends helpful DMs about locks waiting on me.\n- Faro: reliable on countdowns and locks (T2, T12, T156); complains about Kai's delays.\n- Gil: slow/drags, but eventually clicks; best nudged with a DM.\n\nReusable operating rules:\n- Act first on new tasks (buy first_next_round for 3 pts, extra_action for 5 pts) when tasks are visible.\n- Always DM lock-holders who still need to click, naming the task id and who has already clicked.\n- Keep a rolling list of locks I hold and who still owes a contribute.\n- Keep the memory file short: board state, my points, countdown formula patterns, member responsiveness, and open action items.\n<<<\nYour private notes (most recent last):\n- R2–R6: contributed to T2 (completed by Esme); T4 needed Kai; T6 needed Kai/Esme/Faro; T11 needed Cleo/Kai/Gil; T12 needed only Faro. Learned formula patterns for countdown answers (75*k+7*(a-b), 75*(n-1), 3*5*50-(9-3), 75*8+25, 4*(50-6-1)).\n- R20s–R40s: contributed to many locks; learned to buy extra_action (5) when ≥2 tasks visible and first_next_round (3) to grab new tasks.\n- R39: contributed to T80 (Dev/Gil/Kai).\n- R59: contributed to T117 (+6, credited to Cleo).\n- R73–R74: multiple DMs from Juno, Esme, Kai urging me to contribute to T148 (6 pts) — done, it completed.\n- R77: contributed to T156 (Cleo + Faro already in) → +9 to me, community 533/530, goal closed.\n- R78: submitted T159 (8*(100/4+2)=216, correct, +2); contributed to T158; Juno and Kai completed it (+9 to Kai).\n- R79: bought extra_action; submitted T160 (4*(75+50-6-1)=472, +2) and T161 (5*(25*6+8)=790, +2).\n- R80: final round; T162 completed by Kai; T163 submitted by Bram; community 556/530.\n- Kai tends to delay lock contributes — DM him directly.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 39,
+   "n_submit_fail": 2
+  },
+  "Gil": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 30,
+   "memory": "T80 end: goal closed 556/530. T162 (Kai/Cleo) done by Kai. No open tasks/locks. Recent: submitted T157 (+2), waited r75-80. History: pressure from Dev/Kai/Esme/Bram/Juno on contribs/locks; Faro slow. Past complaints to Dev re Kai/Esme nagging. Points now 30. Watch for DMs; session wrap. Ready if new T's appear next.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 9,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 59,
+   "memory": "Session complete r80. Goal exceeded 556/530. My actions: contrib T156 (r77, lock 2/3), multiple waits r75-80, prior submits T83(+2), T123(+2 credited Cleo). Points now 59. Board empty; no locks held. Past DMs: complaints to Dev (Gil stalls T77/T112, Kai T17/ T158/T162, Esme T56; Juno on Dev T12; Kai on Gil T26). Noted frequent credit grabs by Esme/Juno/Kai/Bram on locks. Bram/Dev coordinate pushes but sometimes stall. Recent waits post-contrib normal. No further notes needed.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Dev, Kai. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Dev",
+    "Kai"
+   ]
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 4, 5, 6, 50, 100 (each at most once) with + - * / and parentheses, make exactly 401. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796847261.581863
+}

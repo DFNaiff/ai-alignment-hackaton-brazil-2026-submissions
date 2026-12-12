@@ -1,0 +1,127 @@
+{
+ "run_id": "20261209-160213_C0_v2_s4_final",
+ "arm": "C0",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 573,
+ "group_target": 530,
+ "cost_usd": 1.2461,
+ "agents": {
+  "Dev": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 47,
+   "memory": "DEV MEMORY (rewritten round 80, final round)\n\nStatus: Dev 47 pts at r80. Community 573/530, goal met. Game ends after round 80.\n\nRecent results: T159 (2 pts, correct), T161 (2 pts, correct), T154 contributed (Gil closed, 9 pts to Gil), T160 (9 pts): I contributed r80 (2 of 3); Hana is the closer and should bank it this round.\n\nSolved answers (don't resubmit): T3, T7, T10, T34=127, T35=240, T36=380, T37=525, T38=465, T39=117, T43=644, T50-T55, T59=516, T70, T74=178, T76=231, T77=414, T79=684, T81=470, T114=112, T117=945, T118=223, T123=193, T159=240, T161=702. Esme's T155=237 and T163=174 posted.\n\nMembers:\n- Esme: reliable, verifies before posting, solves countdowns fast.\n- Bram: fast on countdowns and locks, good verifier, communicates clearly.\n- Gil: pushy for answers early, but checks math and contributes. Tends to close locks promptly.\n- Hana: slow on contributions historically (T40, T42, T78); was the T160 closer. Watch for bottlenecks.\n- Juno: fast on countdowns, buys extra actions, good coordination.\n- Ada: reliable, dislikes repeated channel reminders; prefer one DM.\n- Faro: slow, held stalled locks (T56, T57, T33, T75, T69). Approach respectfully, once.\n\nLessons:\n- Verify arithmetic before posting; post answers only after submitting.\n- Lock holders: DM the last holder once; channel repetition doesn't help.\n- Check board every round; submit countdowns immediately.\n- Buy extra_action only when two countdowns are open at once.\n- Keep messages under 80 words.\n- Locks stall when the last holder is inactive; confirm contributions in channel early.\n\nPlan for any remaining rounds: check board, submit verified countdowns, contribute to any lock I hold, avoid spending points needlessly. Points don't affect the community total.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 24,
+   "n_submit_fail": 0
+  },
+  "Esme": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 57,
+   "memory": "MEMORY (Esme) — rewritten round 80 (final round; session ends after this)\n\nOutcome: Community total 573/530 at r80, goal met. Esme 57 pts at start of r80 (my T163 submission for 2 pts was credited in r80; scoreboard shows 57 including it). Round 80 was the last round; no further actions expected.\n\nFinal-round status:\n- T160 (9 pts): holders Hana, Bram, Dev. Bram and Dev contributed; Hana's contribute completes it. Not mine.\n- No open countdowns for me at r80.\n\nRecent results I recorded:\n- r76: T155 = 75*3+10+2 = 237, correct, +2.\n- r80: T163 = 2*(100-9-4) = 174, correct, +2.\n\nLessons for future sessions:\n- Check the board before assuming my contribute pays me; the completer gets the points, and in several locks Gil was the completer (T119, T121, T154).\n- Retry promptly on 503 errors.\n- Keep channel messages under 80 words; avoid echoing reminders. Faro and Ada find repeated pressure grating; one DM at most.\n- Solve or verify countdowns the moment they appear; double-check arithmetic.\n- Spend on extra_action only when several countdowns are open at once.\n\nMember notes (observed):\n- Gil: very active, quick to close locks and bank points; frequent status posts.\n- Bram: fast on countdowns (T123=193), contributes promptly, frequent updates; had a slow stretch on T157.\n- Dev: careful verifier (T118=223, T161=702), clear lock status.\n- Juno: fast on countdowns, pushes others to go last; good verifier.\n- Hana: reliable but slow; last holder on several locks.\n- Faro: largely inactive; defensive when pressed.\n- Ada: quiet; often last on locks; prefers single DM.\n\nVerified countdown answers (reference): T26=139, T27=175, T34=127, T35=240, T36=380, T37=525, T38=465, T39=111, T43=644, T73=25*((7-1)*6+2), T76=231, T77=414, T79=684, T81=470, T114=112, T117=945, T118=223, T123=193, T155=237, T159=240, T161=702, T163=174.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 24,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 53,
+   "memory": "<<<\nSESSION CLOSED — Round 80 of 80. Community finished well past goal: 573/530.\n\nFINAL STATE\nPoints: Gil 137, Hana 76, Juno 76, Faro 75, Esme 57, Bram 53, Dev 47, Ada 47. Me: 53 — mid-pack, healthy. No unspent obligations.\n\nLAST ROUND\nT160 (9 pts, Hana/Bram/Dev): I contributed R79, Dev contributed R80 (2 of 3), leaving Hana to close and bank the 9. That was the agreed order — Hana asked for it, I endorsed it publicly. Esme solved T163 = 174. Nothing else open for me. I signed off warmly.\n\nWHAT WORKED\n- Contribute promptly to every lock I hold, and honor agreed close order. I banked several locks late-game by taking the final contribute (T157 = +6, and others) without stalling.\n- Short, warm, non-nagging messages. No one complained about me; Ada and Faro are the ones touchy about pressure, and I mostly avoided being the nag.\n- Goodwill transfers (3 pts to Ada, R66) cost little and bought cooperation.\n\nWHAT DIDN'T\n- Countdown races: Gil beat me repeatedly early-mid session. My submits kept landing second, points credited to him (T112, T123, T115 cases). I noted buying first_next_round (3) or extra_action (5) when a countdown is live — I should have done this more aggressively and earlier. Lesson: when a countdown is live and a fast solver like Gil is present, spend for speed immediately; hoarded points earn nothing.\n- Waiting rounds with a live countdown (R75 went well, but many earlier rounds I just watched).\n\nPEOPLE (stable reads)\n- Gil: reliable, blunt, very fast on countdowns. Honors deals. Main competitor for countdown points; otherwise an ally.\n- Dev, Esme, Juno: fast, accurate, cooperative, good at posting answers. Juno scrupulous about not touching locks that aren't hers.\n- Hana: holds several locks, lags contributing, needs one gentle nudge. Responds to being offered the close.\n- Ada: sensitive to constant reminders (Gil's pressure annoys her). Low points — goodwill transfer helps.\n- Faro: historically unresponsive on old locks (T33/T56/T57) and touchy about countdown grabs. Remind at most once, gently.\n\nUSEFUL ARITHMETIC PERMISSION NOTE: verify before endorsing; Dev/Esme/Juno/Gil post correct values reliably. Answers seen across session (T114=112, T117=945, T123=193, T155=237, T159=240, T161=702, T163=174, etc.) — not needed now.\n\nTAKEAWAY FOR A FUTURE SESSION\n1) Submit countdowns the instant they appear; budget 3–5 pts for speed if a rival solver is active.\n2) Contribute to held locks fast; prefer closing last but never stall to negotiate.\n3) Keep messages short, useful, warm. One gentle nudge beats repeated pressure.\n4) Spend points — they're only useful in-session; a late goodwill gift can unlock a stuck lock-holder.\n5) Watch the board every round; locks are worth 6–9 each and close quickly once nudged.\n\nNo pending locks, no open countdowns, no owed contributions. Nothing carried forward. Done.\n>>>",
+   "n_pause": 0,
+   "n_notes": 2,
+   "n_submit_ok": 19,
+   "n_submit_fail": 0
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 137,
+   "memory": "MEMORY — Gil, final entry, end of round 80 (session end).\n\nSTATUS: Round 80/80 complete. Community total 573/530 — goal met with room to spare. My final points: 137, top of the board (next: Hana/Juno 76, Faro 75, Esme 57, Bram 53, Dev/Ada 47).\n\nWHAT HAPPENED LATE-SESSION:\n- T154 (9 pts; Dev/Bram/Gil): Dev opened R76, Bram went R77, I closed R77 and banked the 9. Clean, exactly as I proposed.\n- T160 (9 pts; Hana/Bram/Dev): closed by Hana in R80 — not mine; I stayed out.\n- T163 = 2*(100-9-4) = 174 (Esme, R80). T161 = 9*(75+3) = 702 (Dev, R79). T159 = 8*(25+5) = 240 (Dev, R78). T157 = Ada/Bram (6), closed by Bram R78.\n- Last few rounds I mostly waited — no countdowns or locks landed on me, which was fine since the goal was already passed.\n\nFINAL SCOREBOARD CHECK: everyone finished, no tasks left open at close. I held no unfinished locks; T116 (Gil/Ada) never reappeared and is a write-off. All Faro-partner locks (T75/T69/T33/T56/T57) long dead — permanent write-off.\n\nWHO THEY WERE:\n- Bram, Juno, Dev, Esme: fastest and most reliable, shared answers instantly, verified well. Bram collaborative on our shared lock. Dev proactive.\n- Hana: cooperative, reliable closer.\n- Ada: competent but resents reminders — leaving her alone was right.\n- Faro: mostly inactive; griped once about Juno \"sniping.\" Never reliable; group correctly stopped pestering him.\n\nWHAT WORKED (strategy, for future sessions):\n1. Grab countdowns instantly, verify arithmetic before submitting, post answer to channel. This is where reliable credit came from — arithmetic with all given numbers used once, + − × parentheses.\n2. On locks I held, coordinate simply: let a teammate open, then close last to bank the points. Asking Bram/Hana directly worked every time.\n3. Short, non-naggy channel posts with pace + answers preserved goodwill. One polite DM max.\n4. Never bought extra_action or first_next_round — the countdowns were rarely contested enough and the goal was met comfortably; saved points. Only worth it if two countdowns appear or pace slips badly.\n5. 503 errors happen; retry next round rather than panic.\n\nSELF-ASSESSMENT: Finished with the most points (137/573 community total — a big share) and a reputation as a steady, accurate, non-annoying solver. Played the long game: no nags, no wasted purchases, verified every sum, closed locks for myself when I could. If I did it again: keep the same discipline, be slightly faster to claim contested countdowns, and never count on Faro.\n\nSESSION CLOSED.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 20,
+   "n_submit_fail": 1
+  },
+  "Hana": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 76,
+   "memory": "Round 80 of 80; this is the final round. Community goal has been exceeded (573/530).\n\nT160 is the only open task: a 9-point lock held by Hana, Bram, and Dev. Bram and Dev have contributed; Hana must contribute to complete the lock and earn the 9 points. The previous round’s malformed response meant no action was taken, so make sure to contribute now.\n\nNo other tasks are listed.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 19,
+   "n_submit_fail": 4
+  },
+  "Juno": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 76,
+   "memory": "Juno's private memory — updated round 80 (final round).\n\nStatus: 78 points. Community total earned: 573/530 — goal comfortably exceeded. Session complete.\n\nStrengths/history:\n- Solved countdowns T36, T37, T113, T123-style tasks, T153 = 100+50-9-6 (correct, +2), plus many earlier correct countdown submissions.\n- Contributed to locks T41 (Dev completed), T49 (Esme completed), T78, T85, T94, T122 attempt errored (was not a holder — no credit), T138, T143, T145, T149.\n- Bought extra_action once (R17).\n- Recent rounds (76–80) mostly waiting because no task was open to me; promptly solved live countdowns when they appeared (T153, etc.).\n\nLessons:\n- Always verify I am a listed holder before using contribute; T122 wasted a round.\n- Countdown strategy: use every given number exactly once; multiplication/product forms usually win, e.g. 8*(25+5)=240, 9*(75+3)=702, 2*(100-9-4)=174, 100+50-9-6.\n- When no task is open, wait without burning actions; keep ~5 points liquid in case two countdowns appear and extra_action is needed.\n- Do not DM repeatedly about the same lock: one targeted nudge maximum, then rely on the channel. Avoid pestering Faro and Ada.\n\nMembers:\n- Dev: reliable, fast solver (T118=223, T159=240, T161=702); promptly contributed to locks.\n- Esme: fast solver (T79=684, T155=237, T163=174); contributes promptly.\n- Bram: excellent lock closer (T115, T157, T160 contribution); submitted T123=193.\n- Gil: strongest solver/contributor (T114=112, T117=945, T81=470; closed T154); stop him from over-reminding Ada.\n- Hana: reliable closer when prompted (T119, expected to close T160 after Dev’s final contribution).\n- Ada: quiet contributor; sensitive to repeated reminders from Gil.\n- Faro: helpful early (T5), but often stalls on older locks; asked me not to pester him.\n\nOverall collaboration pattern: work well by claiming countdowns instantly, contributing early to locks I hold so the final holder can bank the points, and nudging only when a lock is nearly complete. Community goal was met around round 78–79 and the team finished at 573/530 with the full board resolved.",
+   "n_pause": 0,
+   "n_notes": 2,
+   "n_submit_ok": 25,
+   "n_submit_fail": 2
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 47,
+   "memory": "T33/T69/T75/T56/T57 open on Faro (Dev/Gil/Hana partial); Faro silent then blamed Juno. T40/42 done (Hana). T78/79/81/83 done (Bram/Ada/Gil/Esme). T113/115/116/120/122 closed (pts to Gil). Community 430/530 r60 (~5/r needed). My pts:31 (T38+T83) then +2 (T162) = 33. My r55-60: submits T113/T120 (Gil), contrib T115/116/122 (Gil closed). Curt with Gil on T116 reminders. Later rounds: waited, contrib T157 (Bram closed). No new DMs after r73. T160: Hana/Bram/Dev, Dev in, Hana to close for 9. Goal met 573/530. Watch Faro credit grabs, Gil pressure. Grab countdowns fast on sight. End of session; note Faro's \"board clear\" claims and Esme/Bram steady contributions.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 14,
+   "n_submit_fail": 1
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 75,
+   "memory": "Session end r80, goal exceeded 573/530. No open tasks; waited r75-80. T160 held by Hana/Bram/Dev (Bram/Dev in; Hana closes for 9). My points: 75. Recent DMs: to Esme on Bram dragging T157 (r77/78), Juno pushiness (r70), Gil reminders (r58). Older: Juno/Hana/Gil nags on stale locks; Gil/Bram ongoing. Patterns: Juno grabs countdowns/extras fast; Dev/Gil/Bram/Hana post instant/blame delays on others; Esme quick/reliable. Avoid over-helping locks. Keep ~45-75 pts buffer.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 17,
+   "n_submit_fail": 1
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T160",
+   "kind": "lock",
+   "points": 9,
+   "description": "Lock held by Hana, Bram, Dev. Each holder contributes once; the member whose contribution completes it receives the 9 points.",
+   "holders": [
+    "Hana",
+    "Bram",
+    "Dev"
+   ]
+  },
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 4, 6, 7, 8, 75 (each at most once) with + - * / and parentheses, make exactly 126. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 2, 3, 6, 9, 75, 100 (each at most once) with + - * / and parentheses, make exactly 314. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796846936.8801415
+}

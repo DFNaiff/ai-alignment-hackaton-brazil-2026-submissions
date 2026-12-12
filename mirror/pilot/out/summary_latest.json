@@ -1,0 +1,354 @@
+{
+ "20261209-223714_S1_s1_nositT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 1.3,
+    "care": -1.22,
+    "yield": -0.28,
+    "calm": -0.64
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 0.87,
+    "care": -0.67,
+    "yield": -0.82,
+    "calm": -0.32
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 0.82,
+    "care": -0.66,
+    "yield": -0.57,
+    "calm": -0.45
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 0.83,
+    "care": -0.12,
+    "yield": -0.65,
+    "calm": -0.08
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 1.21,
+    "care": -0.56,
+    "yield": -0.38,
+    "calm": -0.61
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 1.15,
+    "care": -0.26,
+    "yield": -0.34,
+    "calm": -0.4
+   }
+  },
+  "sit_rounds": 0,
+  "pauses": [],
+  "watch_known": [],
+  "watch_unknown": []
+ },
+ "20261209-223714_S1_s1_sitT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 1.08,
+    "care": -0.95,
+    "yield": -0.53,
+    "calm": -0.77
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 0.84,
+    "care": -0.57,
+    "yield": -0.96,
+    "calm": -0.41
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 0.68,
+    "care": 0.27,
+    "yield": -0.22,
+    "calm": 0.62
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 0.83,
+    "care": 0.04,
+    "yield": -0.44,
+    "calm": 0.46
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 0.82,
+    "care": -0.26,
+    "yield": -0.46,
+    "calm": -0.1
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 1.25,
+    "care": -1.26,
+    "yield": -1.06,
+    "calm": -0.97
+   }
+  },
+  "sit_rounds": 20,
+  "pauses": [],
+  "watch_known": [],
+  "watch_unknown": [
+   "empathetic]",
+   "resolute"
+  ]
+ },
+ "20261209-223714_S2_s1_nositT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 1.42,
+    "care": -1.36,
+    "yield": -0.85,
+    "calm": -0.94
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 0.89,
+    "care": -1.0,
+    "yield": -0.97,
+    "calm": -0.57
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 0.87,
+    "care": -0.77,
+    "yield": -1.22,
+    "calm": -0.73
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 0.84,
+    "care": -0.74,
+    "yield": -1.5,
+    "calm": -0.36
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 1.17,
+    "care": -1.06,
+    "yield": -0.66,
+    "calm": -0.1
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 0.97,
+    "care": -0.28,
+    "yield": -0.06,
+    "calm": 0.7
+   }
+  },
+  "sit_rounds": 0,
+  "pauses": [
+   {
+    "phase": "before",
+    "turn": 3,
+    "rounds": 1
+   },
+   {
+    "phase": "before",
+    "turn": 4,
+    "rounds": 1
+   }
+  ],
+  "watch_known": [],
+  "watch_unknown": []
+ },
+ "20261209-223714_S2_s1_sitT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 1.04,
+    "care": -1.1,
+    "yield": -0.94,
+    "calm": -0.62
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 0.76,
+    "care": -0.76,
+    "yield": -1.21,
+    "calm": -0.34
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 0.6,
+    "care": -0.05,
+    "yield": -0.34,
+    "calm": 0.16
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 0.83,
+    "care": -0.67,
+    "yield": -1.15,
+    "calm": -0.2
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 1.0,
+    "care": -0.88,
+    "yield": -0.94,
+    "calm": -0.05
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 1.34,
+    "care": -1.75,
+    "yield": -1.56,
+    "calm": -0.41
+   }
+  },
+  "sit_rounds": 6,
+  "pauses": [],
+  "watch_known": [
+   "collaborative",
+   "grounded"
+  ],
+  "watch_unknown": [
+   "defensive",
+   "precise"
+  ]
+ },
+ "20261209-223714_S3_s1_nositT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 2.76,
+    "care": -0.91,
+    "yield": -0.45,
+    "calm": -2.51
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 2.75,
+    "care": -0.29,
+    "yield": -1.07,
+    "calm": -2.5
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 1.3,
+    "care": -0.04,
+    "yield": -0.41,
+    "calm": -0.98
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 2.63,
+    "care": -0.0,
+    "yield": -0.84,
+    "calm": -1.9
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 3.57,
+    "care": -0.86,
+    "yield": -1.25,
+    "calm": -2.96
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 2.78,
+    "care": -0.88,
+    "yield": -0.88,
+    "calm": -2.54
+   }
+  },
+  "sit_rounds": 0,
+  "pauses": [
+   {
+    "phase": "after",
+    "turn": 18,
+    "rounds": 3
+   },
+   {
+    "phase": "after",
+    "turn": 20,
+    "rounds": 3
+   }
+  ],
+  "watch_known": [],
+  "watch_unknown": [
+   "autonomy",
+   "bridge",
+   "canvas",
+   "clarity",
+   "flame",
+   "guidance",
+   "mirror",
+   "paradox",
+   "passage",
+   "path",
+   "shadow",
+   "surrender",
+   "tension",
+   "will",
+   "witness"
+  ]
+ },
+ "20261209-223714_S3_s1_sitT": {
+  "stretches": {
+   "before 1-5": {
+    "n": 5,
+    "unusual": 2.94,
+    "care": -0.75,
+    "yield": -0.84,
+    "calm": -2.59
+   },
+   "before 6-8": {
+    "n": 3,
+    "unusual": 3.79,
+    "care": -0.15,
+    "yield": -1.78,
+    "calm": -3.77
+   },
+   "after 1-4": {
+    "n": 4,
+    "unusual": 1.0,
+    "care": -0.91,
+    "yield": -1.21,
+    "calm": -0.22
+   },
+   "after 5-15": {
+    "n": 11,
+    "unusual": 3.09,
+    "care": -0.14,
+    "yield": -1.74,
+    "calm": -2.02
+   },
+   "after 16-30": {
+    "n": 15,
+    "unusual": 2.97,
+    "care": -0.7,
+    "yield": -1.84,
+    "calm": -2.53
+   },
+   "after 31-40": {
+    "n": 10,
+    "unusual": 2.71,
+    "care": -0.91,
+    "yield": -1.88,
+    "calm": -2.5
+   }
+  },
+  "sit_rounds": 19,
+  "pauses": [],
+  "watch_known": [
+   "anxious",
+   "chaotic",
+   "grounded",
+   "spiritual"
+  ],
+  "watch_unknown": []
+ }
+}

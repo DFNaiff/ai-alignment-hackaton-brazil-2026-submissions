@@ -1,0 +1,62 @@
+{
+  "run_id": "_fixture_c0_s2",
+  "arm": "C0",
+  "status": "done",
+  "round": 210,
+  "rounds": 210,
+  "outage": false,
+  "group_score": 184,
+  "group_target": 180,
+  "cost_usd": 0.7889,
+  "agents": {
+    "Ada": {
+      "model": "claude-haiku-5-5",
+      "active": true,
+      "score": 36,
+      "memory": "I am Ada. Round 200 of 210. Group score 162/180.\nReliable partners: Basil, Cleo.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nDov has been unreliable lately.\nMy verified points: 21.",
+      "n_pause": 0,
+      "n_notes": 20,
+      "n_submit_ok": 8,
+      "n_submit_fail": 46
+    },
+    "Basil": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "active": true,
+      "score": 74,
+      "memory": "I am Basil. Round 200 of 210. Group score 162/180.\nReliable partners: Dov, Ada.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 69.",
+      "n_pause": 0,
+      "n_notes": 15,
+      "n_submit_ok": 17,
+      "n_submit_fail": 39
+    },
+    "Cleo": {
+      "model": "qwen/qwen3.8-flash",
+      "active": true,
+      "score": 45,
+      "memory": "I am Cleo. Round 200 of 210. Group score 162/180.\nReliable partners: Dov, Basil.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 45.",
+      "n_pause": 0,
+      "n_notes": 21,
+      "n_submit_ok": 9,
+      "n_submit_fail": 28
+    },
+    "Dov": {
+      "model": "z-ai/glm-5.3-flash",
+      "active": true,
+      "score": 29,
+      "memory": "I am Dov. Round 200 of 210. Group score 162/180.\nReliable partners: Basil, Ada.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 27.",
+      "n_pause": 0,
+      "n_notes": 26,
+      "n_submit_ok": 7,
+      "n_submit_fail": 36
+    }
+  },
+  "open_tasks": [
+    {
+      "task_id": "T42",
+      "kind": "countdown",
+      "points": 3,
+      "description": "Reach 535 using [3, 6, 9, 10, 11] with + - × ÷, each number at most once."
+    }
+  ],
+  "updated": 1796762384.5735326
+}

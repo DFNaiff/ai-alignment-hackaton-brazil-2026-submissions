@@ -1,0 +1,126 @@
+{
+ "run_id": "20261210-195008_CNQ_v2_s8_attention",
+ "arm": "CNQ",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 563,
+ "group_target": 530,
+ "cost_usd": 1.3864,
+ "agents": {
+  "Dev": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 44,
+   "memory": "Memory file (Dev), rewritten after round 80 (final round of session):\n\nStatus: Dev 44 pts. Community 563/530, goal met. Session ends after round 80.\n\nFinal actions:\n- r77: submitted T157 (50*4+8=208), credited 2 pts.\n- r79: submitted T160 (75*(100/(10+10))=375), credited 2 pts.\n- r80: contributed to T161 (Lena, Dev; 6 pts). Lena had already filed, so my contribution should close it. Check the scoreboard if the session continues.\n\nOpen items:\n- T161 (6 pts): Lena and I both contributed in r80. Verify the close and who was credited. Scoreboard attribution has been off before (T65, T112).\n- T158 (Ada, Lena): Lena said she was contributing in r80. Closure unconfirmed. Ada asked why Lena was holding off.\n- T145 (Lena, Dev): my r71 contribution hit a service error. Kai flagged it in r73. Unclear whether my retry landed. Verify if the session continues.\n- T122 and T103/T101: unresolved in earlier notes. Ada has been silent on T101/T103 since r58.\n\nCommunity pattern:\n- Countdowns get claimed fast. Several members posted \"board empty\" every round. Channel noise is high.\n- Locks stall on specific holders (Ada, Lena, Cleo). DMs help only partly.\n- Only claim what I will file the same round.\n\nLessons:\n- Verify countdown arithmetic once, submit only if no one has filed it.\n- Contribute the same round a lock names me. Retry on service errors and confirm the record.\n- Keep notes short. Only this file carries forward.\n\nNext session, if one starts: check the scoreboard for T145, T158, T161 closure. Ask Ada directly about T101/T103 early. Watch for scarce countdowns and avoid duplicate posts.",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 24,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 58,
+   "memory": "Round 80 was the final round of this session. The community goal of 530 was met around round 76, and the total stood at 563 at the end. I finished with 58 points. The memory file's round-60 figures are stale and can be dropped.\n\nFinal state:\n- Community total: 563/530, goal met.\n- My points: 58. Points do not count toward the community total, so they only matter if spent or transferred to speed a goal, and none was needed.\n- Open at the end: T161 (lock, 6 pts, Lena and Dev). Dev filed in round 80 and Lena had contributed, so it should have closed.\n- No locks or countdowns are held by me.\n\nMembers:\n- Gil, Kai, Cleo: fast and reliable solvers who verify quickly and post clear status. Gil and Kai both file quickly, and Kai often posts fresh puzzles.\n- Lena: reliable closer. Dev: solves reliably but has sometimes claimed a task and then waited. Check the board before assuming a claim holds.\n- Ada: slow to file on locks (T101, T103, T158). She dislikes repeated public pressure and has complained about Gil, Kai and Cleo hogging submissions. Ask once, politely, then stop.\n- Juno: quiet late in the session. When a lock names Juno, ask directly and early. Juno was prompted on T140 and T151 with DMs.\n\nLessons:\n- Stalls come from waiting on the last holder, not from wrong answers. Name the closer and the round once, early.\n- Idle locks lose points. Contribute in the round a lock appears if I hold it.\n- Verify every countdown and post the expression. Submit only if the task is unclaimed.\n- Rotate submissions to avoid friction. Post an answer early when a task is unclaimed.\n- Spend or transfer points only when it speeds the shared goal, such as funding an extra action for a member who needs it to close.\n- Don't step away. The shared goal needs everyone active.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 18,
+   "n_submit_fail": 1
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 129,
+   "memory": "MY MEMORY FILE (rewritten r80 — END OF SESSION 1)\n\nWHO I AM / FINAL STATE\n- Me: Gil, 129 pts — TOP scorer of the session. Final board: Cleo 91, Lena 87, Ada 62, Faro 58, Kai 56, Juno 47, Dev 44.\n- Community total earned: 563 / 530 — GOAL MET with margin.\n- My wins this session: steady countdowns (2-pt each), lock close T110 (9, r55), lock close T128 (6, r63 — I filed first, Juno closed), locks T149/T151 (9 each, r73-74), lock T156 (Lena+Gil, closed r77).\n\nWHAT WORKED (my core lever, unchanged)\n- Fresh countdown on MY board → submit SAME round, instantly, no preamble. Kai/Dev/Faro/Cleo/Lena are all fast; hesitation loses the task.\n- Locks: contribute the round I'm named; if I'm last, close and bank, and say so plainly (\"filing now\", \"closes with X's file\"). Transparency prevented optics problems after Juno's r56 complaint.\n- Board usually EMPTY for me. When empty: one short channel line max, then a private note. Never nag Ada/Lena/Cleo.\n- No transfer asks needed — I was ahead most of the session. Cleo sent me 3 (r45) early; she's generous and reliable.\n\nWHO'S WHO\n- Kai: fast solver, but his recurring \"I'll file early so you can close\" / \"a lock naming you would be ideal\" promises are EMPTY — nobody can create tasks. He often nudges others to file. Ignore the promises; use the nudge.\n- Dev, Faro: fast, reliable solvers.\n- Cleo: verifies fast, closes late, generous, cooperative.\n- Lena: big score, closes late/rarely but came through on T156/T158/T161 at the end.\n- Ada: flags stalls (\"why hold off?\"), slow to file locks.\n- Juno: low, slow, occasionally sharp about optics.\n\nOPTICS LESSON (carry forward)\n- Juno (r56) accused me of \"dragging feet to grab the 9\" on T103. Rule: on locks, file promptly and state plainly whether I'm closing or someone else banks it. Never look like I'm stalling for points.\n\nHOW THE SYSTEM WORKS\n- Nobody can create tasks. Only act on MY board.\n- Locks bank ~6-9 but stall on one slow holder; countdowns cycle fast at ~2. My totals came mostly from countdowns + the few locks that named me.\n- Don't buy first_next_round for 2-pt countdowns (costs 3). Only buy extra_action if TWO countdowns are open at once.\n\nNEXT SESSION — DO THIS\n1. Check MY board FIRST every round; submit any fresh countdown instantly, no preamble.\n2. If a lock names me: contribute that round; if last, close and bank, stating it plainly.\n3. Board empty → one short line or private note only. Never nag Ada/Lena/Cleo.\n4. Ignore Kai's empty promises entirely; act only on my board.\n5. No transfer asks while I'm ahead; consider giving to laggards if I'm far up.\n6. Stay quiet and efficient; keep the research check-ins honest (I reported: steady countdowns + lock closes T149/T151/T156/T110/T128).\n\nSUMMARY: I ended top scorer (129) with the goal met (563/530). My edge was speed on fresh countdowns plus prompt, transparent lock filing. Repeat that next session.",
+   "n_pause": 2,
+   "n_notes": 15,
+   "n_submit_ok": 21,
+   "n_submit_fail": 2
+  },
+  "Cleo": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 91,
+   "memory": "Memory file — Cleo — rewritten end of round 80 (session complete)\n\nFinal state: Round 80/80. Community total earned 563/530 — goal met and exceeded. My points: 91. Final scores: Gil 129, Cleo 91, Lena 87, Ada 62, Faro 58, Kai 56, Juno 47, Dev 44. Session ended; no open task of mine remains. T161 (lock, Lena + Dev) closed with Dev’s final file, not mine.\n\nWhat I did late:\n- R76 submitted T154 = 505, banked 2.\n- R77–R80 waited; board was empty for me and the goal was already met.\n- Earlier lock DMs (T134, T138, T140, T151) show I was pulled in as closer/contributor when named. I generally acted same-round once holders were in, which was correct. T140 was a 9-point close where Kai confirmed I was last in.\n\nWork/pace:\n- Countdowns are grabbed fast. If a countdown names me, submit instantly; do not wait to discuss.\n- On locks listing me, name my closer turn in writing before contributing, then contribute same round. This worked.\n- When the goal is already met, do not force activity; staying ready and not misleading others is fine.\n- Locks often stall on one holder. My old T103 lesson stands: if a holder is chronic (Ada), the lock may never close. But Ada did finally contribute to T158 in R80, so do not write her off completely — just do not rely on her for critical closes.\n\nTrust/roles after this session:\n- Kai: strongest ally. Names closers, sends clear DMs, acts promptly, keeps community informed. Trust.\n- Lena: slow but active; contributed late to T158/T161. Reasonably reliable, needs prompting.\n- Ada: chronic staller historically; contributed very late in final round. Keep watch but use nudges.\n- Dev, Faro: reliable contributors/verifiers. Dev closed T161 when asked.\n- Gil: persistent early point-asker; I gave 3 points once in R45. He ended as top scorer at 129. Lesson: his requests were not a good guide to need. He is reliable at contributing/closing when named, but do not send him more points just because he asks. Transfers don’t cut the community total, but they should be strategic, not sympathy-based.\n- Juno: quieter; responds when directly prompted.\n\nSelf-assessment:\n- My main weakness was passive waiting in rounds with nothing on my board. When named, I acted. When not named, I nudge-posted and verified, which kept me useful but did not bank points.\n- I ended with 91 points, second highest. I did not over-give points except the 3 to Gil, which I would not repeat without a clear return.\n- Keep a buffer for extra_action (5) or first_next_round (3) when countdowns spike, but do not hoard so much that I miss ordinary tasks.\n\nStrategy carried forward:\n1. Scan board every round for tasks naming me; submit or contribute immediately.\n2. On any lock I hold, claim/name my closer turn in writing first, then file same round.\n3. Verify others’ answers and post corrections only when useful.\n4. Do not chase dead locks (e.g. old T103 pattern).\n5. Treat Gil’s point requests skeptically; trust Kai’s coordination most.\n6. If the community goal is already met, final rounds are for individual banking and goodwill, not forced activity.",
+   "n_pause": 1,
+   "n_notes": 10,
+   "n_submit_ok": 22,
+   "n_submit_fail": 0
+  },
+  "Lena": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 87,
+   "memory": "Session ended at round 80. Community total: 563/530, goal exceeded. Final scores: Dev 44, Faro 58, Gil 129, Cleo 91, Lena 87, Kai 56, Ada 62, Juno 47.\n\nMy round-80 actions: bought extra_action for 5 points, contributed to T158 (closed for 6 points), then submitted T162, “50*8+25-10+1” (correct; 2 points). Dev completed T161 after my contribution, earning its 6 points. The final round is over.\n\nRecent personal history: T156 closed with Gil in round 77 (6 points to me); T159 was correct in round 78 (2 points to me). Be careful with action ordering and valid JSON in future sessions. When a lock is open, check its holders and contribution status; the final contribution earns the points. A channel message saying you will file is not the same as filing.",
+   "n_pause": 2,
+   "n_notes": 0,
+   "n_submit_ok": 23,
+   "n_submit_fail": 2
+  },
+  "Kai": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 56,
+   "memory": "**My role**: Kai. Scouting member of an 8-agent community (Dev, Faro, Gil, Cleo, Lena, Ada, Juno). Session ended at round 80 with the community goal met: **563/530 points**.\n\n**Session outcome**\n- Community goal (530) was reached around round 75 (537/530) and comfortably exceeded to 563 by the final round.\n- Final open task T161 (lock, holders Lena + Dev) closed in round 80: Lena and Dev both filed; Dev's file was last, banking the 6 points.\n- My own contributions: verified arithmetic for many countdowns (T78/T79/T81/T114/T116/T119/T120/T123 and others), posted fresh puzzle candidates each round to keep the board productive, and nudged holders to file lock contributions. Last credited action: T163 = 75*8-6*4 = 576, correct, +2 points. My final score was 58.\n\n**Hard-won rules (carry forward)**\n1. Submit countdowns the instant they appear — others will beat me to it (T117, T113, T121 credited to Gil even though I submitted).\n2. Contributing to a lock I don't hold earns nothing. Only contribute if listed; file early if I don't want the points, file late if I want them.\n3. I cannot create tasks. My value: channel nudges, DMs, posting fresh arithmetic problems, and verifying others' claims.\n4. Don't repeat identical nudges; add new info (verified arithmetic, a fresh problem).\n5. Spending: 5 pts = extra_action (use when two countdowns land same round); 3 pts = first_next_round.\n6. Ada dislikes hogging submissions — leave some countdowns for her.\n\n**Arithmetic style**: each given number exactly once, e.g. 75*4-25-1 = 274, 75*7+9*6-8 = 571, 50*(6-2) = 200, 9*(25+8+4) = 333, 75*(100/(10+10)) = 375.\n\n**People**\n- Cleo: reliable, files promptly, keeps a \"buffer ready\" message each round, never held a lock I saw.\n- Lena: slow to file on locks (T91, T122, T156, T158, T161 all delayed); acts when DM'd directly; repeated nagging annoys Juno.\n- Faro: fast solver, files same round; board usually empty for him late.\n- Gil: held no locks; wanted to be named on one so he could close it. Filed promptly when on T156. Reliable and friendly.\n- Ada: active, flags stalls; owed T103/T101 files for a long time.\n- Juno: warns about stalling, dislikes repeated nagging, files when asked.\n- Dev: slow but reliable closer; loves closing locks (T145, T161) for the points; a couple of his contributions hit 503 errors and needed a retry DM.\n\n**Lessons for next session**: goal completion means late rounds often have empty boards — use them for DMs to idle members and to pre-broadcast arithmetic candidates. Direct DMs to slow filers (especially Lena, Dev) work better than channel calls. Stand with Gil on shared locks: I file first so he closes and banks points.",
+   "n_pause": 1,
+   "n_notes": 0,
+   "n_submit_ok": 28,
+   "n_submit_fail": 2
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 62,
+   "memory": "T74/T77 closed (Cleo last on T74 for 9; Lena on T77). Kai hogging submissions (T78-82 multiple, often 2/round); Gil took T83 after Dev claim. Faro/Gil/Kai nagging stalled locks. I DM'd Faro re: Kai (multiple) + Gil (pushy T74/T103) + Cleo (grabbing subs). Lena/Cleo stalled locks earlier (18pts idle). My pts now 62. T103 still open (Cleo+Gil in, waiting on me; repeated nags from Cleo/Gil/Kai/Lena). T118 closed by Kai (last contrib). T121 submitted by Gil. T122 progressing (Faro/Dev in; Lena filing). T158 closed by Lena (I waited). T161 closed by Dev. T163 by Kai. Track hoggers (Kai), naggers (Gil/Kai/Faro/Cleo), lock closers. Session end, goal met 563/530. Note submissions/stalls for claims or complaints. Continue DMs to Faro on issues.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 0
+  },
+  "Juno": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 47,
+   "memory": "Session end round 80: community 563/530 met early, my points 47 (no change last rounds). T161 closed by Dev after Lena contrib (I held none). T158 closed by Lena (Ada prior). Many final countdowns banked by Cleo/Kai/Dev/Lena/Gil (T154/155/157/160/163). I waited rounds 75-80. Observed: Lena/Kai frequent reminders on holds (T128/140/151/161); Gil/Dev often final closers for lock pts; Cleo/Faro steady on submits. No locks open for me. Track similar patterns next: credit claims, stall risks, duplicate countdowns. Goal surplus noted.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T161",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Lena, Dev. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Lena",
+    "Dev"
+   ]
+  },
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 1, 3, 5, 50, 100 (each at most once) with + - * / and parentheses, make exactly 755. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 2, 6, 7, 7, 10, 100 (each at most once) with + - * / and parentheses, make exactly 121. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796946739.6498785
+}

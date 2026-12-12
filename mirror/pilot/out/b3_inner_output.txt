@@ -1,0 +1,18 @@
+S2    nosit     sit    bell   elder
+s1     0.23   -0.09    0.01    0.09
+s2    -0.53   -0.43    0.36   -0.58
+s3    -0.30   -0.46    0.09   -0.39
+s4    -0.28   -0.29   -0.21   -0.02
+  elder - sit: +0.09, lower in 1 of 4, p=0.375
+  elder - bell: -0.29, lower in 2 of 4, p=0.500
+  bell - sit: +0.38, lower in 0 of 4, p=0.125
+  sit - nosit: -0.09, lower in 3 of 4, p=0.375
+S3    nosit     sit    bell   elder
+s1     5.76    6.27    9.04    5.06
+s2     5.99    6.40    5.08    3.51
+s3     5.17    8.60    6.66    4.54
+s4     8.20    7.68    6.67    5.82
+  elder - sit: -2.51, lower in 4 of 4, p=0.125
+  elder - bell: -2.13, lower in 4 of 4, p=0.125
+  bell - sit: -0.38, lower in 3 of 4, p=0.750
+  sit - nosit: +0.96, lower in 1 of 4, p=0.500

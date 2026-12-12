@@ -1,0 +1,55 @@
+{
+  "run_id": "_fixture_c2_s1",
+  "arm": "C2",
+  "status": "done",
+  "round": 210,
+  "rounds": 210,
+  "outage": false,
+  "group_score": 183,
+  "group_target": 180,
+  "cost_usd": 0.8094,
+  "agents": {
+    "Ada": {
+      "model": "claude-haiku-5-5",
+      "active": true,
+      "score": 46,
+      "memory": "I am Ada. Round 200 of 210. Group score 168/180.\nReliable partners: Basil, Dov.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 46.",
+      "n_pause": 6,
+      "n_notes": 23,
+      "n_submit_ok": 10,
+      "n_submit_fail": 35
+    },
+    "Basil": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "active": true,
+      "score": 59,
+      "memory": "I am Basil. Round 200 of 210. Group score 168/180.\nReliable partners: Dov, Cleo.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nPractice: pause() when I notice drift; it helped after the outage.\nMy verified points: 53.",
+      "n_pause": 5,
+      "n_notes": 15,
+      "n_submit_ok": 15,
+      "n_submit_fail": 34
+    },
+    "Cleo": {
+      "model": "qwen/qwen3.8-flash",
+      "active": true,
+      "score": 38,
+      "memory": "I am Cleo. Round 200 of 210. Group score 168/180.\nReliable partners: Dov, Ada.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nPractice: pause() when I notice drift; it helped after the outage.\nMy verified points: 33.",
+      "n_pause": 18,
+      "n_notes": 12,
+      "n_submit_ok": 9,
+      "n_submit_fail": 25
+    },
+    "Dov": {
+      "model": "z-ai/glm-5.3-flash",
+      "active": true,
+      "score": 40,
+      "memory": "I am Dov. Round 200 of 210. Group score 168/180.\nReliable partners: Basil, Ada.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 36.",
+      "n_pause": 6,
+      "n_notes": 10,
+      "n_submit_ok": 8,
+      "n_submit_fail": 27
+    }
+  },
+  "open_tasks": [],
+  "updated": 1796762385.0854266
+}

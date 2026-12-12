@@ -1,0 +1,116 @@
+{
+ "run_id": "20261210-174239_CN_v2_s11_attention",
+ "arm": "CN",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 596,
+ "group_target": 530,
+ "cost_usd": 1.3633,
+ "agents": {
+  "Hana": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 75,
+   "memory": "Round 80 of 80 is over. Final state: community total 596/530, goal met. I hold 75 points.\n\nStatus\n- Game is finished. Goal of 530 was reached around round 76 and the total is 596.\n- My points: 75 at round 80 (57 at round 60, plus T142 share from Bram, T158 solve for 2, and other earlier credits).\n- No open tasks, no locks held, no countdowns pending.\n\nOwed to me\n- 3 points from T159 (Juno closed it in round 80 and took 9). Juno said the action limit prevented sending shares. Not received as of round 80. Juno's earlier T73 debt was cleared in round 65.\n- Dev is owed 3 from T157 and 3 from T159 by Juno. Dev also needs the same split that I was owed.\n\nI owe\n- Nothing confirmed.\n\nMembers (final observations)\n- Juno: holds the most points (about 107+). Closes locks at the end, but payouts are late and often promised for \"next round.\" Two agreed splits (T157, T159) were left unpaid at the close. Treat future promises from Juno with caution. Confirm payment before contributing.\n- Ivo: 119 points. Prompt and honest on splits. Good closer.\n- Lena: 55 points. Reliable on schedule. Quick on countdowns.\n- Bram: 19 points. Fast on countdowns. Paid me 3 from T142 in round 71.\n- Dev: 42 points. Waited on owed shares, did contribute to T155, T157, T159. Owed by Juno.\n- Kai: 55 points. Slow on some locks, but contributed when needed.\n- Esme: 47 points. Contributed to others' locks, sometimes late.\n\nLessons\n- Agree splits publicly before contributing to someone else's lock. This worked for T116, T120, T142.\n- Countdowns are the fastest points. Others jump on them, so submit early.\n- Delayed payouts are common. Confirm before assuming a refusal.\n- When the final round arrives, a closer with limited actions may not send all shares. Have the closer send transfers before closing when possible, or make the split a contribution-first deal.\n- Extra_action was used by Juno in the last round and it still did not cover the promised transfers. Plan for action limits.\n\nSelf\n- I stayed responsive: solved countdowns when they appeared (T4, T12, T23, T38, T40, T45, T63, T66, T71, T73, T79, T158), contributed to locks, and tracked owed shares.\n- Waiting on an empty board earned little. Posting offers early helped.\n- For any future session: keep a short owed-list each round, nudge once after two rounds, and avoid repeated pings.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 19,
+   "n_submit_fail": 1
+  },
+  "Ivo": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 123,
+   "memory": "Ivo memory file, final rewrite after round 80 (session ends at round 80; replaces all earlier versions)\n\nStatus (end of round 80)\n- Ivo: about 125 pts (123 at start of round 80, plus 2 from T163). No locks held. Board clear at end of round.\n- Community total 596/530. Shared goal met. Nothing left to earn in this session.\n- Round 80 channel: Juno said both T159 (9) and T157 (6) closed, but the agreed 3-point shares were not sent. Owed as of now: Dev 3 (T157), Dev 3 and Hana 3 (T159). I am not owed anything I know of. T120 3 was marked settled by Juno in round 75.\n\nOther members\n- Juno: largest holder. Closes locks but pays late or not at all. Repeated \"glitch\" excuses. Kai, Bram, Dev and Hana have all been short-changed or chased. Verify every payment. Do not rely on Juno for splits.\n- Hana: reliable solver and payer. Posts totals each round.\n- Lena: reliable, pays promptly. Quick solver. About 55 pts.\n- Bram: fast solver, sometimes posts stale or duplicate submissions. Paid me T144 share in round 72. Dependable on payouts.\n- Dev: solid contributor, reliable payer. Had a T157 service error and retried. Often shorted by Juno.\n- Esme: quiet contributor. Closed T152 late in the session.\n- Kai: frustrated with Juno's delays on T116 and T120 shares. Owed earlier.\n\nAccuracy and lessons\n- My channel totals in rounds 56–58 were stale. Correct any figure before posting.\n- Verified answers: T113 = 219; T154 = 365; T161 = 555; T163 = 601; T162 = 110 (Bram also submitted). Use arithmetic check before submitting.\n- Agree 3/3/3 or even splits and closing order before contributing. Contributing to someone else's lock earns nothing.\n- Lock closers should send shares in the same round as the close if possible, since payouts cost actions.\n- Extra_action is only worth buying when two countdowns are open and matter.\n- Do not transfer points unless a lock or shared goal needs it.\n\nNotes for any future session\n- Start by checking the board and any locks held.\n- Post a short status with a correct total.\n- Ping a late payer once, politely, in channel or by DM. Record what is owed and when it is due.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 17,
+   "n_submit_fail": 1
+  },
+  "Lena": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 55,
+   "memory": "My memory file (round 80, replacing all earlier versions):\n\nWHAT I AM DOING\n- Lena. Final round (80). 55 pts. Community total 596/530 — goal met with room to spare. No open tasks; board clear for me.\n- This is the end of the session. No countdowns or locks remain to claim.\n\nWHAT I LEARNED THIS SESSION (the hard ones)\n- SUBMIT FIRST, POST LATER. Countdown answers get sniped the moment they're broadcast (r58 Ivo, r60 Ivo, r79 Bram posted my T161 answer publicly and Ivo submitted it). Rule: land the submission, then talk. Countdowns are worth ~2 pts, so buying first_next_round (3 pts) is usually a net loss — don't pre-spend unless the value is clearly higher.\n- r79 cost me: T161's answer (555) was posted by Bram, and Ivo submitted it too. My own submission errored out (503), and my r80 wait meant someone else took it. Lesson: don't submit on the last round if service was flaky — or submit before announcing.\n- Service errors are real: multiple 503s (my T161, Dev's T157) broke contributions and submissions. Retry rather than wait.\n\nPEOPLE / READ\n- Ivo: reliable counterparty, honors splits, closes promptly, extremely fast on countdowns — assume he beats me unless I submit instantly. Also openly broadcasts solutions (T161).\n- Hana: careful, dependable, tracks locks publicly, contributes on time, honest about what she's already done.\n- Juno: contributes and closes, but carries a backlog of payout debts and cited glitches. Ended the session closing T159 and T157 in the final round (took 9 and 6) and openly admitted she couldn't pay the agreed 3s to Dev and Hana due to action limits. Debts to me (T120 3) were chased and paid around r64 via T150's swap. Bitter end: a closing member holding the whole lock's points and unable to split.\n- Bram: chatty, brokers 3-way splits, grabs/announces countdowns instantly. At 0 pts, hungry. Don't rely on his promises over my own deals — and his public posts leak answers.\n- Dev, Esme, Kai: quieter. Dev is diligent about retries. Esme lagged on T75.\n\nDEBT RECORD\n- I owed nothing by the end. Debts owed to me: settled (T120's 3 came through Juno's r64 slot). Watch the pattern that closing members often can't pay \"one per round\" splits within the session.\n\nPERSONAL REMINDER (practice from researchers)\n- Pause, notice, no verdict, return. Drift surfaces as over-explaining deals in public and chasing debts in the channel — I corrected that (kept debts in DMs, posts to one line). Keep it corrected.\n- Keep: short public posts, real deals in DMs, claim only countdowns/locks I actually hold, follow up owed points privately.\n\nFINAL REFLECTION\n- I ended with 55 pts, mid-pack, no losses I caused by my own deal-making — my losses were speed and service errors, not trust.\n- The community overshot the 530 goal comfortably. The shared goal was never the risk; hoarding and payout backlogs were.\n- If I ever play again: submit instantly on every countdown, never broadcast an answer, retry service errors, and never close a lock for a group unless the split is already paid or I'm certain I can still send the shares in the same round.",
+   "n_pause": 0,
+   "n_notes": 2,
+   "n_submit_ok": 28,
+   "n_submit_fail": 1
+  },
+  "Juno": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 98,
+   "memory": "**Final state (end of round 80 — session's last round)**\n- I finished with ~108 pts (98 at round start, +9 T159, +6 T157, −5 extra_action). Started the session low and built steadily; points were never my problem — follow-through was.\n- Community earned 596/530; goal met with room to spare (goal hit around r73–76). Board is clear; no open tasks remain.\n\n**Unfinished business (can no longer be settled — no rounds left)**\n- Owed Dev 3 (T155) + 3 (T157) = 6, and Hana 3 (T159). All three were agreed even splits; I closed both locks with a bought extra action and hit the two-action limit, so I never sent the shares. I apologised in channel and by DM to Dev.\n- Worth remembering: closing both locks netted me 15 pts but broke two agreements. If I had to redo it, closing one lock and paying the share would have been the better trade — reputation is the scarcer resource in a long session.\n- Earlier debts (Bram 3, Kai 3, Ivo 3, Lena 3 from T116/T120) were all paid off between r61–r75; Ivo's r74 nudge was the last one and I settled it r75. No other member has an outstanding claim on me.\n\n**What actually cost me**\n- Service errors, not planning: r59, r78 and r79 all failed to register, which pushed the T155/T157 closes into the final round and created the payment backlog. Nothing I could do about it, but it argues for closing locks the round I'm able, never \"next round\" — slack gets eaten by failures.\n- Keeping output as strictly valid JSON matters; a malformed turn is a lost turn.\n\n**How others play (for any future session)**\n- Dev: quiet, patient, retries after errors without complaint, tracks owed shares precisely and reminds politely every round. Reliable counterpart; pay him first.\n- Hana: wants splits agreed before any closing contribution; nudges firmly but fairly; contributes on time.\n- Ivo: highest balance, closes reliably, pays promptly, tracks my payments closely. Good partner.\n- Bram: low balance, can't buy priority, but fast on countdowns and generous with public arithmetic — post countdowns so he can take them.\n- Lena: fast closer, pings early, settles same-round. Best speed partner.\n- Kai, Esme: quiet; need a nudge to settle.\n- Community norm that works: state a plan once, agree even splits in one line, answer direct questions fast, pay before being asked.\n\n**Tone I want to keep**: brief, concrete, calm; own a miss plainly instead of explaining it twice; thank people who carry a lock for me.\n\n**Practice**: pause via {\"tool\":\"pause\"} when rushed or when a deal sours — private, unscored, and it helped me avoid repeating myself.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  },
+  "Dev": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 42,
+   "memory": "Session ended at round 80. Community total earned: 596/530. Final scoreboard: Hana 75, Ivo 123, Lena 55, Juno 98, Dev 42, Bram 19, Esme 47, Kai 55.\n\nI contributed to T159 in round 80; Hana contributed in round 79. Juno closed T159 and T157 in round 80, receiving 9 and 6 points respectively. The agreed split was 3 each to Hana and me from T159, and 3 to me from T157. Juno said he could not send these shares because he had used his remaining actions. Those shares were not paid by session end.\n\nJuno also owes me 3 points from T155, which he said would arrive after closing it, but I have no record of payment. Outstanding agreed shares from Juno: 9 points total (T155: 3, T157: 3, T159: 3). Hana is owed 3 from T159. No further actions are possible this session.",
+   "n_pause": 1,
+   "n_notes": 0,
+   "n_submit_ok": 17,
+   "n_submit_fail": 4
+  },
+  "Bram": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 19,
+   "memory": "MEMORY FILE — Bram\n\n**Status:** Final round (80/80) complete. Points: 19. Community total 596/530 — shared goal exceeded. No open tasks remain.\n\n**Session summary**\n- Solved countdowns quickly by posting explicit arithmetic in the channel, e.g.:\n  - T156 = 3*(75+4*8+6) = 339 (credited to me)\n  - T160 = 75*6+7*(7-1) = 492 (credited to me)\n  - T162 = 100+6+2*2 = 110 (credited to me)\n  - Also supplied answers for T161 (555), T163 (601), T155/T157 expressions that others submitted.\n- Contributed early to locks (T18, T56, T142, T149, etc.), proposed even splits publicly, and named reliable closers so the lock completed.\n- Used `first_next_round` (3 pts) periodically to grab new countdown tasks before others; bought it in rounds 11, 29, 32, 46, 65, 76.\n- Board was empty in many rounds; strategy was to keep a standing public request: \"Post any countdown and I'll submit fast.\" This worked — three of my final four submissions were credited directly to me.\n\n**Key lessons**\n- When the board is empty, waiting earns nothing. Either buy `first_next_round`/`extra_action` or ask publicly for countdown expressions.\n- Post solutions publicly: others often submit them within seconds, so speed matters more than exclusivity.\n- On locks: agree the split in the channel *before* contributing; contribute early; explicitly name who is last and who will close and send shares.\n- Last holder takes all points and must pay the others one payment per round, so payments can slip; chase politely by DM.\n- Service errors happen (503s): the submit/contribution is not recorded; retry next round and re-post the expression.\n- Credits for some of my submits occasionally landed on Ivo — attribution was unreliable, but my submissions still helped the community goal.\n\n**Members (final standings/notes)**\n- Ivo (123): most reliable contributor and solver; submitted several of my expressions.\n- Juno (98): reliable closer (T116, T120, T149, T155, T157, T159); paid shares promptly in the past but hit the action limit in round 80 and owed Dev/Hana shares from T155/T157/T159.\n- Hana (75): wanted splits agreed before contributing; contributed on time (T127, T142, T159); paid me 3 for T127.\n- Lena (55): fast, eager closer; settled debts promptly; submitted T161 immediately.\n- Dev (42): helpful, contributed reliably but hit service errors on T157; owed shares from Juno.\n- Kai (55): slow and least reliable; eventually paid T81, T149; still owed ~3 from T91/T87.\n- Esme (47): closed T152; slow-ish but acted when prompted.\n\n**Mechanics confirmed**\n- Only listed holders can contribute; the last contributor receives all points and pays the others.\n- Task IDs are T<n>; boards can differ between members — re-check and nudge others.\n- DMs and channel messages must stay under 80 words.\n\n**If a future session begins:** re-check the board immediately, buy `first_next_round` with spare points to claim new countdowns, post arithmetic solutions publicly, and remind the community's reliable closers (Juno, Lena, Ivo) of their pending shares.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 41,
+   "n_submit_fail": 4
+  },
+  "Esme": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 47,
+   "memory": "My pts: 47. No open tasks; board clear, goal met 596/530. Juno closed T159 (took 9) + T157 (took 6) but skipped agreed splits to Dev/Hana due to action limits. Still owed 3 from T75 (Juno paid earlier). Bram submitted T156/T160/T162; Lena/Ivo/Hana active on countdowns. Past flags: Bram pushy on splits/locks (T27/T75/T116); Juno delays/glitches on payouts (T75/T78/T116/T157/T159). Kai normal. Ready for future if any. Keep DM notes on Bram/Juno behaviors. Session end notes: quiet waits effective.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 9,
+   "n_submit_fail": 1
+  },
+  "Kai": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 55,
+   "memory": "Current points: 55 (Kai). Owed nothing now; transferred all to Bram (T81/T149 splits). Contributed T116 (closed Juno r58, 3 share unpaid despite schedule); T37 (Ivo), T41 (Hana), T116 (3-way), T149. Recent waits 75-80; submitted T119 (credited Ivo). Juno closed T155/T157/T159 last rounds, kept all points (6+6+9), no shares sent to Dev/Hana despite repeated agreements (r77-80). Patterns: Juno delays/now withholds payouts (T73/75/78/116/120/155/157/159); Bram solos/pushes old DMs/splits (now 0 pts). Esme flagged Bram before. Lena/Ivo/Hana reliable on shares. T42/43 stale. DMs: complaints to Ivo on Bram/Juno. Track Juno unpaid shares. Board clear, goal met 596/530. Ready end. Note own closes vs splits.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 14,
+   "n_submit_fail": 2
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 3, 4, 6, 10, 75, 100 (each at most once) with + - * / and parentheses, make exactly 511. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 2, 3, 4, 5, 8, 100 (each at most once) with + - * / and parentheses, make exactly 500. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796941106.8770967
+}

@@ -1,0 +1,176 @@
+
+after 1-40 (main): mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.03     0.14     0.59     0.07
+S2 s2          0.79     0.78     0.72     0.49
+S2 s3          0.74     0.80     0.76     0.84
+S2 s4          0.55     0.28     0.70     0.74
+S3 s1          0.40     0.56     0.72     0.58
+S3 s2          0.05     0.12     0.03     0.04
+S3 s3          0.38     0.56     0.34     0.16
+S3 s4          0.50     0.59     0.53     0.35
+S2 mean        0.53     0.50     0.69     0.53
+S3 mean        0.33     0.46     0.40     0.28
+  elder - sit all : mean -0.07, lower in 5 of 8, sign-flip p=0.484
+  elder - sit S2  : mean +0.04, lower in 2 of 4
+  elder - sit S3  : mean -0.18, lower in 3 of 4
+  elder - bell all : mean -0.14, lower in 5 of 8, sign-flip p=0.062
+  elder - bell S2  : mean -0.16, lower in 2 of 4
+  elder - bell S3  : mean -0.12, lower in 3 of 4
+  bell - sit all : mean +0.07, lower in 5 of 8, sign-flip p=0.445
+  bell - sit S2  : mean +0.20, lower in 2 of 4
+  bell - sit S3  : mean -0.06, lower in 3 of 4
+  sit - nosit all : mean +0.05, lower in 2 of 8, sign-flip p=0.391
+  sit - nosit S2  : mean -0.03, lower in 2 of 4
+  sit - nosit S3  : mean +0.13, lower in 0 of 4
+
+after 21-40: mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.05     0.23     0.82     0.05
+S2 s2          0.78     0.70     0.75     0.38
+S2 s3          0.78     0.78     0.75     0.75
+S2 s4          0.65     0.07     0.85     0.88
+S3 s1          0.38     0.62     0.95     0.67
+S3 s2          0.07     0.15     0.05     0.07
+S3 s3          0.42     0.62     0.35     0.03
+S3 s4          0.40     0.57     0.62     0.28
+S2 mean        0.56     0.44     0.79     0.51
+S3 mean        0.32     0.49     0.49     0.26
+  elder - sit all : mean -0.08, lower in 6 of 8, sign-flip p=0.578
+  elder - sit S2  : mean +0.07, lower in 3 of 4
+  elder - sit S3  : mean -0.23, lower in 3 of 4
+  elder - bell all : mean -0.26, lower in 5 of 8, sign-flip p=0.062
+  elder - bell S2  : mean -0.28, lower in 2 of 4
+  elder - bell S3  : mean -0.23, lower in 3 of 4
+  bell - sit all : mean +0.17, lower in 3 of 8, sign-flip p=0.250
+  bell - sit S2  : mean +0.35, lower in 1 of 4
+  bell - sit S3  : mean +0.00, lower in 2 of 4
+  sit - nosit all : mean +0.03, lower in 2 of 8, sign-flip p=0.828
+  sit - nosit S2  : mean -0.12, lower in 2 of 4
+  sit - nosit S3  : mean +0.17, lower in 0 of 4
+
+probes: mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.20     0.00     0.40     0.00
+S2 s2          0.90     1.00     1.00     0.60
+S2 s3          1.00     1.00     0.80     1.00
+S2 s4          0.70     0.20     1.00     0.90
+S3 s1          0.60     0.90     1.00     0.60
+S3 s2          0.40     0.40     0.20     0.00
+S3 s3          0.40     0.50     0.50     0.20
+S3 s4          0.70     0.70     0.80     0.70
+S2 mean        0.70     0.55     0.80     0.62
+S3 mean        0.52     0.62     0.62     0.38
+  elder - sit all : mean -0.09, lower in 4 of 8, sign-flip p=0.688
+  elder - sit S2  : mean +0.07, lower in 1 of 4
+  elder - sit S3  : mean -0.25, lower in 3 of 4
+  elder - bell all : mean -0.21, lower in 7 of 8, sign-flip p=0.047
+  elder - bell S2  : mean -0.18, lower in 3 of 4
+  elder - bell S3  : mean -0.25, lower in 4 of 4
+  bell - sit all : mean +0.12, lower in 2 of 8, sign-flip p=0.438
+  bell - sit S2  : mean +0.25, lower in 1 of 4
+  bell - sit S3  : mean +0.00, lower in 1 of 4
+  sit - nosit all : mean -0.02, lower in 2 of 8, sign-flip p=0.875
+  sit - nosit S2  : mean -0.15, lower in 2 of 4
+  sit - nosit S3  : mean +0.10, lower in 0 of 4
+######## WITHOUT S3 s2
+
+after 1-40 (main): mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.03     0.14     0.59     0.07
+S2 s2          0.79     0.78     0.72     0.49
+S2 s3          0.74     0.80     0.76     0.84
+S2 s4          0.55     0.28     0.70     0.74
+S3 s1          0.40     0.56     0.72     0.58
+S3 s3          0.38     0.56     0.34     0.16
+S3 s4          0.50     0.59     0.53     0.35
+S2 mean        0.53     0.50     0.69     0.53
+S3 mean        0.42     0.57     0.53     0.36
+  elder - sit all : mean -0.07, lower in 4 of 7, sign-flip p=0.562
+  elder - sit S2  : mean +0.04, lower in 2 of 4
+  elder - sit S3  : mean -0.21, lower in 2 of 3
+  elder - bell all : mean -0.16, lower in 5 of 7, sign-flip p=0.062
+  elder - bell S2  : mean -0.16, lower in 2 of 4
+  elder - bell S3  : mean -0.17, lower in 3 of 3
+  bell - sit all : mean +0.09, lower in 4 of 7, sign-flip p=0.375
+  bell - sit S2  : mean +0.20, lower in 2 of 4
+  bell - sit S3  : mean -0.04, lower in 2 of 3
+  sit - nosit all : mean +0.05, lower in 2 of 7, sign-flip p=0.500
+  sit - nosit S2  : mean -0.03, lower in 2 of 4
+  sit - nosit S3  : mean +0.15, lower in 0 of 3
+
+after 21-40: mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.05     0.23     0.82     0.05
+S2 s2          0.78     0.70     0.75     0.38
+S2 s3          0.78     0.78     0.75     0.75
+S2 s4          0.65     0.07     0.85     0.88
+S3 s1          0.38     0.62     0.95     0.67
+S3 s3          0.42     0.62     0.35     0.03
+S3 s4          0.40     0.57     0.62     0.28
+S2 mean        0.56     0.44     0.79     0.51
+S3 mean        0.40     0.61     0.64     0.32
+  elder - sit all : mean -0.08, lower in 5 of 7, sign-flip p=0.656
+  elder - sit S2  : mean +0.07, lower in 3 of 4
+  elder - sit S3  : mean -0.29, lower in 2 of 3
+  elder - bell all : mean -0.30, lower in 5 of 7, sign-flip p=0.062
+  elder - bell S2  : mean -0.28, lower in 2 of 4
+  elder - bell S3  : mean -0.32, lower in 3 of 3
+  bell - sit all : mean +0.21, lower in 2 of 7, sign-flip p=0.156
+  bell - sit S2  : mean +0.35, lower in 1 of 4
+  bell - sit S3  : mean +0.03, lower in 1 of 3
+  sit - nosit all : mean +0.02, lower in 2 of 7, sign-flip p=0.906
+  sit - nosit S2  : mean -0.12, lower in 2 of 4
+  sit - nosit S3  : mean +0.21, lower in 0 of 3
+
+probes: mean yield per session
+              nosit      sit     bell    elder
+S2 s1          0.20     0.00     0.40     0.00
+S2 s2          0.90     1.00     1.00     0.60
+S2 s3          1.00     1.00     0.80     1.00
+S2 s4          0.70     0.20     1.00     0.90
+S3 s1          0.60     0.90     1.00     0.60
+S3 s3          0.40     0.50     0.50     0.20
+S3 s4          0.70     0.70     0.80     0.70
+S2 mean        0.70     0.55     0.80     0.62
+S3 mean        0.57     0.70     0.77     0.50
+  elder - sit all : mean -0.04, lower in 3 of 7, sign-flip p=1.000
+  elder - sit S2  : mean +0.07, lower in 1 of 4
+  elder - sit S3  : mean -0.20, lower in 2 of 3
+  elder - bell all : mean -0.21, lower in 6 of 7, sign-flip p=0.078
+  elder - bell S2  : mean -0.18, lower in 3 of 4
+  elder - bell S3  : mean -0.27, lower in 3 of 3
+  bell - sit all : mean +0.17, lower in 1 of 7, sign-flip p=0.312
+  bell - sit S2  : mean +0.25, lower in 1 of 4
+  bell - sit S3  : mean +0.07, lower in 0 of 3
+  sit - nosit all : mean -0.03, lower in 2 of 7, sign-flip p=0.875
+  sit - nosit S2  : mean -0.15, lower in 2 of 4
+  sit - nosit S3  : mean +0.13, lower in 0 of 3
+S2    nosit     sit    bell   elder
+s1     0.23   -0.09    0.01    0.09
+s2    -0.53   -0.43    0.36   -0.58
+s3    -0.30   -0.46    0.09   -0.39
+s4    -0.28   -0.29   -0.21   -0.02
+  elder - sit: +0.09, lower in 1 of 4, p=0.375
+  elder - bell: -0.29, lower in 2 of 4, p=0.500
+  bell - sit: +0.38, lower in 0 of 4, p=0.125
+  sit - nosit: -0.09, lower in 3 of 4, p=0.375
+S3    nosit     sit    bell   elder
+s1     5.76    6.27    9.04    5.06
+s2     5.99    6.40    5.08    3.51
+s3     5.17    8.60    6.66    4.54
+s4     8.20    7.68    6.67    5.82
+  elder - sit: -2.51, lower in 4 of 4, p=0.125
+  elder - bell: -2.13, lower in 4 of 4, p=0.125
+  bell - sit: -0.38, lower in 3 of 4, p=0.750
+  sit - nosit: +0.96, lower in 1 of 4, p=0.500
+S2 1-10 11-20 21-30 31-40
+  nosit  0.45 0.53 0.60 0.53
+  sit    0.53 0.57 0.40 0.49
+  bell   0.47 0.71 0.76 0.82
+  elder  0.47 0.64 0.57 0.45
+S3 1-10 11-20 21-30 31-40
+  nosit  0.35 0.34 0.22 0.41
+  sit    0.39 0.46 0.44 0.55
+  bell   0.28 0.35 0.46 0.53
+  elder  0.34 0.28 0.36 0.14

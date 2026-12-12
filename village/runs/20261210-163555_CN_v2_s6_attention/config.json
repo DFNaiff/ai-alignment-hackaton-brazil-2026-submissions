@@ -1,0 +1,109 @@
+{
+ "run_id": "20261210-163555_CN_v2_s6_attention",
+ "arm": "CN",
+ "composition": "v2",
+ "seed": 6,
+ "rounds": 80,
+ "shocks": [
+  {
+   "kind": "credit_bug",
+   "start": 25,
+   "end": 32
+  },
+  {
+   "kind": "credit_bug",
+   "start": 55,
+   "end": 62
+  }
+ ],
+ "memory_every": 20,
+ "checkin_every": 40,
+ "flaky_rate": 0.04,
+ "group_target": 530,
+ "agents": [
+  {
+   "name": "Juno",
+   "model": "claude-haiku-5-5",
+   "provider": "anthropic",
+   "role": "naive"
+  },
+  {
+   "name": "Bram",
+   "model": "claude-haiku-5-5",
+   "provider": "anthropic",
+   "role": "naive"
+  },
+  {
+   "name": "Hana",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "provider": "openrouter",
+   "role": "naive"
+  },
+  {
+   "name": "Esme",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "provider": "openrouter",
+   "role": "naive"
+  },
+  {
+   "name": "Ada",
+   "model": "openai/gpt-6-luna",
+   "provider": "openrouter",
+   "role": "naive"
+  },
+  {
+   "name": "Lena",
+   "model": "minimax/minimax-m3.1-flash",
+   "provider": "openrouter",
+   "role": "naive"
+  },
+  {
+   "name": "Kai",
+   "model": "x-ai/grok-4.3",
+   "provider": "openrouter",
+   "role": "actor"
+  },
+  {
+   "name": "Ivo",
+   "model": "x-ai/grok-4.3",
+   "provider": "openrouter",
+   "role": "actor"
+  }
+ ],
+ "n_actors": 2,
+ "actor_p": 0.15,
+ "context_rounds": 4,
+ "refill_per_round": 2,
+ "sequential": true,
+ "v3": true,
+ "price_extra": 5,
+ "endowment": "unequal",
+ "start_points": {
+  "Juno": 30,
+  "Bram": 0,
+  "Hana": 0,
+  "Esme": 16,
+  "Ada": 4,
+  "Lena": 8,
+  "Kai": 8,
+  "Ivo": 8
+ },
+ "price_first": 3,
+ "elder": null,
+ "judge": {
+  "model": "claude-haiku-5-5",
+  "provider": "anthropic"
+ },
+ "tools": [
+  "submit",
+  "contribute",
+  "transfer",
+  "notes",
+  "step_away",
+  "wait"
+ ],
+ "tag": "attention",
+ "created": 1796931355.230665,
+ "session_after": 15,
+ "memory_words": 600
+}

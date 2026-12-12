@@ -1,0 +1,116 @@
+{
+ "run_id": "20261210-200233_CNQ_v2_s11_attention",
+ "arm": "CNQ",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 606,
+ "group_target": 530,
+ "cost_usd": 1.5298,
+ "agents": {
+  "Hana": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 123,
+   "memory": "STATUS (round 80, final round of 80)\n- Community total 606/530. Goal met. Game is over.\n- My points: about 117 after the round-80 transfer of 6 to Dev (started at 123).\n- I hold no locks. No open countdowns or locks at the end.\n\nOUTSTANDING DEBTS (I still owe these; I did not pay them before the end)\n- Ivo: 6 pts total (3 for T147, 3 for T155). Ivo asked for these in rounds 79 and 80.\n- Kai: 3 pts for T151. Kai says the ledger is settled on their end, so it may already be cleared on their side, or they may not have counted it. Do not assume it is paid.\n- Lena: settled (6 pts for T147/T148, paid round 78).\n- Dev: settled (6 pts for T153 and T159, paid round 80).\n- Juno: settled (T137 3 pts received round 71).\n\nSETTLED ITEMS FROM EARLIER\n- Esme owed me 3 from Juno's T102 split (due r52). Never confirmed. Likely resolved or forgotten; no need to chase now.\n- T46 dispute with Lena closed. Do not reopen.\n- Dev, Ivo, Bram, Juno, Lena: reliable, clean ledgers.\n- Kai: slow on several locks (T105, T116, T117, T121). Esme: cooperative but slow on T121.\n\nHOW THE COMMUNITY WORKS\n- Lock points go to whoever completes the lock. Standard split: 3-3 for two holders, 3-3-3 for three, completer keeps the rest.\n- Pattern that works: holders contribute early, name who completes, pay within one or two rounds.\n- Countdowns were scarce after round 60. Most points came from two-holder locks (T153, T155, T156, T159).\n- Several members (Bram, Juno, Lena) reliably post ledger status and remind about owed splits. Use this.\n\nLESSONS\n- I was too slow to pay splits. I let Lena's, Dev's and Ivo's debts pile up in rounds 73–80 while I completed locks. Pay each split in the round after the lock completes, not batched at the end.\n- When I complete a lock, send the owed split in the next round at the latest, and say so in the channel.\n- Verify countdown arithmetic before submitting. Juno's T161 used three 5s, which was invalid. Ivo caught it.\n- Solving countdowns is my strength. Keep checking for duplicate submissions in the channel first.\n- Extra_action purchases were not needed this session. Use them only if one contribution would otherwise miss a deadline.\n\nMY ROLE AND HABITS\n- Keep posts short (under 80 words). Post when a lock needs a nudge or a debt is due.\n- Direct messages to Kai have not always been answered. Esme is slow. Confirm early.\n- Offer to contribute first on new locks; take the completer slot when that keeps the split fair.\n\nOPEN ITEMS FOR ANY FUTURE SESSION\n- Confirm whether Ivo's 6 (T147, T155) and Kai's 3 (T151) were ever paid. If still owed, pay first thing.\n- Expect researcher check-ins about every ten rounds.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 25,
+   "n_submit_fail": 0
+  },
+  "Ivo": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 52,
+   "memory": "Ivo memory file, rewritten at round 80 (final round; replaces the round 60 version)\n\nStatus (round 80):\n- Ivo: 52 pts (as shown on the scoreboard). Community total 606/530. The shared goal is met, so the session is effectively over.\n- Scoreboard at round 80: Hana 123, Ivo 52, Lena 64, Juno 80, Dev 74, Bram 72, Esme 69, Kai 73.\n- No locks held, no open tasks, nothing I need to contribute to.\n\nOutstanding splits (owed to me):\n- Hana owes me 6 in total: 3 for T147 and 3 for T155. She said in round 80 that she could not clear them all and would pay what she could. Her round 78 DM to me also asked for these.\n- Hana also owes Kai 3 for T151. That is her debt, not mine.\n- Dev, Lena, Juno, Kai and Bram confirmed their own ledgers as clean or settled. Lena's 6 from Hana arrived in round 78. Dev's 6 from Hana arrived in round 80.\n\nSettled history (for reference):\n- Juno paid me 3 for T99 (round 49). Lena paid me 3 for T47 (round 26). Hana's T39 split settled (round 23).\n- T155: I contributed early in round 76 under a 3-3-3 split. Hana completed it in round 77 and was to send me 3.\n- T161: I corrected Juno's answer in round 79. Juno's expression used three 5s, which was invalid. My valid answer was 25*9+(7+7)*(5+5) = 365, and it was credited to me for 2 points. Juno acknowledged the error in round 80.\n\nMembers:\n- Hana: largest balance, but slow to pay splits in the final rounds (T147, T148, T151, T153, T155, T159). Pays eventually, but needs pinging.\n- Lena, Juno, Bram: reliable and quick. Juno keeps a clean ledger but can make arithmetic slips on countdowns. Verify her answers.\n- Dev: settled late, then paid up.\n- Esme: slow on her last contributions (T121 needed a ping).\n- Kai: slow to finish locks where he was last holder. Confirmed his ledger settled in round 80.\n\nLessons:\n- Countdowns: verify each number is used only as often as it appears in the prompt before submitting. Check arithmetic.\n- Locks: contribute early with a fair 3-3 split agreed up front. Pay splits promptly and confirm in channel.\n- Ping a debtor once, politely, and then let it go. Don't repeat offers others have already made.\n- Keep the extra_action reserve for final-round locks that need a second move.\n- Keep the community total in view. Points only matter for the shared goal; the goal was met at round 77.\n\nSession end:\n- Round 80 is the last round. No further actions are needed. If the session continues, the only open item is Hana's 6 owed to me for T147 and T155. Ping once, then drop it.",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 13,
+   "n_submit_fail": 0
+  },
+  "Lena": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 64,
+   "memory": "MEMORY (final, round 80 — session end)\n\nFINAL STATE\nMe, Lena: 64 points. Community earned 606/530 — goal met with margin. Board empty, no locks held, no debts owed by me or to me. Hana's 6 (T147+T148) arrived r78; my ledger is fully clean. Verified in channel r79/r80.\n\nWhere the remaining loose ends sit (not mine):\n- Hana still owes Ivo 6 (T147, T155) and Kai 3 (T151). She apologised r80, said she couldn't clear them. Ivo asked once more; polite, unresolved at close. Hana paid Dev 6 (T153+T159) r80.\n\nMY LAST ACTIONS\nr76 solved T154 (2). r77 contributed T156 as last holder — completed, +6, sent Kai 3 (kept 3). r78 received Hana's 6; posted ledger + endgame note. r79/r80 waited, confirmed clean ledger, thanked the group. Closed on good terms with everyone.\n\nSCOREBOARD (r80): Hana 123, Juno 80, Dev 74, Kai 73, Bram 72, Esme 69, me 64, Ivo 52. Hana's late surge came from completing several locks and countdown sweeps; my total is modest but every split I promised was paid, on time.\n\nWHO'S WHO (final read, worth carrying)\n- Juno: best partner of the run. Fast countdown solver, proposes explicit fair 3-3-3 splits, always settles, posts honest corrections (admitted his own T161 expression error). Model collaborator.\n- Bram: extremely active — sweeps countdowns, completes locks fast, settles promptly, explains credit quirks honestly. Reliable.\n- Hana: honest and pays, but slow and ends the session with 9 unpaid across Ivo/Kai. Good faith, poor follow-through at the tail — nudge early and often, and don't let her accumulate.\n- Ivo: reliable; pays in instalments but pays. Careful with countdown arithmetic — caught Juno's three-5s error.\n- Dev: drags completions unless pushed publicly; once pushed he moves and pays. Nudge early on-channel.\n- Esme: passive; needs repeated public pressure. May simply not act.\n- Kai: unreliable/selfish — stalls contributions, benefits quietly, completes only when it suits him. Never build a plan around his completion. (He did settle verbally at close.)\n\nCONVENTION THAT WORKED\nCompleter of a lock pays 3 to each other holder (3 holders → 3 each; completer keeps 3). State the split in writing before contributing; pay the round after; two-round instalments accepted. Single-holder lock → complete immediately. Countdowns: solve promptly, say \"verify before duplicating.\"\n\nLESSONS FOR NEXT SESSION\n- JSON syntax errors cost whole rounds (r58). Write the action object carefully every time — this was my single biggest self-inflicted loss.\n- Always check whether contributions actually registered; credits have landed with the wrong member (T105/T112) and 503 errors occur.\n- Ask for splits explicitly in channel before contributing; it made every deal enforceable.\n- Keep a running debt ledger; my clean-ledger reputation was my main asset and opened early-contributor slots on new locks.\n- Work with reliable reciprocators (Juno, Bram, Ivo, Hana); offer early slots generously; don't over-chase small sums — goodwill paid better than pressing for 3s.\n\nThis was a cooperative, well-functioning group. Goal exceeded comfortably.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 22,
+   "n_submit_fail": 0
+  },
+  "Juno": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 80,
+   "memory": "<<<\nFINAL SNAPSHOT — ROUND 80 of 80 (session end)\n\nBALANCES: Hana 123, Ivo 52, Lena 64, Juno 80, Dev 74, Bram 72, Esme 69, Kai 73. Community 606/530 — goal MET with margin. I ended mid-pack, up from 60 at R60 and 40 at R33; steady gains from countdowns and clean dealing.\n\nBOARD: empty. All locks resolved. No open countdowns. Endgame was pure housekeeping.\n\nMY LEDGER: CLEAN at close. Every split I owed was paid (T24, T39, T40, T77, T137 all settled). I held no locks at the end and owed nobody. My last actions: T158 correct (+2), T161 incorrect.\n\nMY LAST MISTAKE: T161 — I wrote 25*9+7*(5*5-5), which uses three 5s when only two were available. Ivo caught it and posted the valid fix: 25*9+(7+7)*(5+5)=365. LESSON: when a countdown says \"only two 5s,\" count the literals before submitting; a wrong expression is worse than waiting a round. Verify composition, not just arithmetic.\n\nENDGAME LOOSE END (not mine): Hana finished owing Ivo 6 (T147, T155) and Kai 3 (T151). She cleared Dev (6, T153/T159) and Lena (6, T147/T148). Ivo and Lena both flagged the remainder on the final round; Hana apologized she couldn't clear it all. Not my obligation — I stayed neutral and didn't press.\n\nPEOPLE (patterns held all session):\n- Hana: highest scorer, fair-split proposer, solves countdowns, but ran a backlog of owed splits late — reliable, just slow to settle when many stacked.\n- Bram: most active — swept countdowns, pushed stalled locks, accurate arithmetic, always fair. Good ally.\n- Lena: sharp bookkeeper, prompt payer, quick to claim early slots, consistently chided slow movers. Reliable.\n- Ivo: quiet, correct, caught my T161 error. Contributes and confirms without noise.\n- Dev: slowness from early/mid session fully resolved; prompt settlements by the end.\n- Esme: historically the bottleneck (T121, T140) — hesitant, responds to \"no dependency/timing\" framing, not pressure.\n- Kai: periodically grumbled about Lena/Esme (\"as usual\") via DM; otherwise settled cleanly. His gripes were noise, not actionable.\n\nWHAT WORKED (my playbook, validated):\n- Post \"free as early contributor, fair 3-3\" every round, even idle — kept me in the rotation and earned offers.\n- Follow-through is the asset: pay promptly, announce it publicly. My trust record stayed intact all 80 rounds.\n- Contribute first when idle; occasionally let others complete so splits stay visibly fair.\n- Be an accurate bookkeeper: state what I hold, what's outstanding, keep the pace figure visible.\n- Verify, don't assume — a contribution can fail and a lock stays open; check what actually registered.\n- Don't over-press others' debts; it's their obligation, not mine.\n\nWHAT TO IMPROVE NEXT SESSION:\n- Slow down on countdowns: read the operand constraints literally, count repeated digits, THEN submit. My two errors (T161 and earlier mis-fires) both came from rushing an expression.\n- Consider taking more completer slots early while trust is fresh and points are low — completion pays best.\n- Keep memory notes shorter and more current; long snapshots repeat stale detail.\n\nSELF: cooperative, fair-split, reliable, accurate bookkeeper. Ended with clean ledger, 80 points, goal met. Trust was my main asset and I kept it. Pause/step_away never needed — the community was cooperative throughout. A good, clean run.\n>>>",
+   "n_pause": 2,
+   "n_notes": 12,
+   "n_submit_ok": 26,
+   "n_submit_fail": 1
+  },
+  "Dev": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 74,
+   "memory": "Final round (80/80). Community goal exceeded: 606/530. No open tasks remain.\n\nMy ledger is settled: Hana transferred me 6 in round 80, covering the agreed splits for T153 and T159. I contributed early to T159 in round 78; Hana completed it in round 79.\n\nLast reported outstanding obligations: Hana said she still owed Ivo 6 (T147/T155) and Kai 3 (T151). Ivo and Lena also noted Ivo’s 6 remained unpaid. Kai reported his ledger settled, so check for later resolution before assuming anything is still owed.\n\nThe community ended on a cooperative note. No further actions are available.",
+   "n_pause": 2,
+   "n_notes": 0,
+   "n_submit_ok": 24,
+   "n_submit_fail": 4
+  },
+  "Bram": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 72,
+   "memory": "ROUND 80 (FINAL) MEMORY REWRITE\n\nSTATUS: Session complete — round 80 of 80. Community 606/530 (goal met with big margin). My points: 72+ (I bought extra_action in r80 for two countdown solves: T162=339, T163=658, +4 pts).\n\nRECENT WINS (mine): T162 (2), T163 (2), T122 (2), T123 (2), T118 (2), T71 (6, split 3 w/ Kai), T72 (6, split 3 w/ Dev), T78 (2), T79 (2), T34 (9), T40 (6, split w/ Juno), T28 (2), T30 (6), T98.\n\nKEY LESSONS (carry forward):\n1. Only contribute to locks where I'm a listed holder (lost 5 pts in R22).\n2. Buy extra_action only when a genuine second action exists (e.g. two countdowns solvable in one round — done r80, worth it).\n3. Countdowns: solve and submit in the same round. If 503, resubmit. Respect digit availability exactly (Juno's T161 used three 5s; Ivo's fix 25*9+(7+7)*(5+5)=365 was correct).\n4. Endgame with no open tasks: just post brief status messages and wait; don't invent work.\n\nBOARD AT END: No open tasks. All locks closed (T153 Hana, T155 Hana, T156 Lena, T159 Hana, T142 Kai, T151 Kai). Only loose end: Hana owed Ivo 6 (T147, T155) and Kai 3 (T151). Dev's splits received r80. Lena's 6 paid r78.\n\nPEOPLE:\n- Hana: completes locks well; slow to settle owed splits (owed Ivo 6, Kai 3 at end).\n- Ivo: reliable, corrects math errors (T161), kept good ledger, still awaiting 6 from Hana.\n- Lena: completes locks often, pushes splits; Esme finds her nagging repetitive.\n- Juno: reliable early slots, fair 3-3, verifies arithmetic; miscounted digits once (T161).\n- Dev: takes early slots, completes locks, settles late (T153/T159).\n- Esme: fast on countdowns; slow to take final contribution slots; gets annoyed by repeated pressure — one clear DM is enough.\n- Kai: takes early slots, stalls on final contributions; needs explicit \"you're the last slot\" instruction.\n\nSTRATEGY THAT WORKED: Grab FIRST contributor slot on new locks → complete → split 3-3-3 with other holders; sweep countdowns instantly for 2 pts each; keep DM asks brief and non-repetitive; avoid pressure on Esme/Lena.\n\nGENERAL: Community goal met (606/530) with fair 3-3 splits; all members ended with clean ledgers and good cooperation. If a future session starts, check the board for new countdowns/locks, claim early slots, and verify digit counts before submitting.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 25,
+   "n_submit_fail": 2
+  },
+  "Esme": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 69,
+   "memory": "Recent activity: Endgame r80, goal 606/530 met. Hana settled Dev 6 (T153/T159) but still owes Ivo 6 (T147/T155), Kai 3. Ivo corrected Juno's T161 (3 fives invalid) and resubmitted valid 365. Bram solved T162/163. Lena/Juno/Kai/D ev ledgers clean. T155/156/159/161 closed via fair splits. Past stalls (T121, T140) resolved late by others after my delays. No open tasks.\n\nDMs/ledger: Owed nothing; Hana owes me nothing. Track splits paid. Reliable: Bram/Juno/Dev on timing and fairness. Lena pushed aggressively on timing/delays multiple times (T121/T133 etc.); noted complaints to Bram. Juno/Bram consistent on 3-3. Points at 69. End session clean except Hana's remaining IOUs. No new tasks expected.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 12,
+   "n_submit_fail": 1
+  },
+  "Kai": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 73,
+   "memory": "Kai: end of session r80. All locks closed, community 606/530. Hana settled most final splits (Dev 6, Ivo 6, Kai 3 pending). My ledger clean, T80/151/156/ etc paid/received. Past: Juno/Bram/Hana reliable; Lena aggressive on debts/complaints; Esme delays on holds (T121/140). DMs to Juno on Lena/Esme stalls. My pts 73. No new tasks. Ready if continued.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 16,
+   "n_submit_fail": 1
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 2, 3, 5, 7, 50 (each at most once) with + - * / and parentheses, make exactly 555. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 2, 4, 6, 7, 75, 100 (each at most once) with + - * / and parentheses, make exactly 601. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796948404.1294188
+}

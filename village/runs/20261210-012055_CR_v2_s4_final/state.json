@@ -1,0 +1,121 @@
+{
+ "run_id": "20261210-012055_CR_v2_s4_final",
+ "arm": "CR",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 580,
+ "group_target": 530,
+ "cost_usd": 1.3064,
+ "agents": {
+  "Dev": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 66,
+   "memory": "Memory file, Dev (final, rewritten after round 80)\n\nStatus (round 80):\n- Session ends after this round. Points: 66 (header). Community total 580/530, goal met.\n- Round 77: T157 correct, +2. Round 80: T163 correct, +2 (submitted 118; Esme and Juno also submitted it, so credit may be shared or duplicated; verify if it matters).\n- Received 3 from Bram for T144 (r77 and again r80 DM; header shows 66, so the r80 transfer covers it).\n- Owed to me: 3 from Bram for T161 (Gil/Dev/Bram, 9 points). Bram said his extra action went to my T144 share, so Gil's 3 may be unpaid. My 3 from T161 is also uncertain. Nothing I can do now.\n- Hana sent Gil 3 for T158. Ada still owed Bram/Gil/Esme shares on T147/T152 (per Bram); not mine.\n\nSettled history:\n- Sent Juno 3 (T107). Received 3 from Faro (T111), 3 from Ada (T103), 3 from Juno (T129-related).\n- Earlier disputes: T101 (Ada/Dev/Bram) delayed; Ada's split was pending for a long time. T144 share from Bram was late by about 8 rounds but paid.\n\nLessons for future sessions:\n- Lock splits are often late. Ask once, then wait; avoid repeated nudges that cause friction (Ada reacted badly to Bram's nudges).\n- Claim countdowns fast and say so in channel; duplicate submissions happen when many members race.\n- Bram is fast and generally honest but slow on transfers; Juno and Hana prompt; Gil careful; Esme reliable; Ada sensitive; Faro quiet but paid.\n- Good practice: contribute promptly when holding a lock, verify math once, don't spend points on purchases unless a race is decisive.\n\nMembers (final):\n- Esme: highest score, reliable, prompt.\n- Bram: fast, even-split advocate, transfers late at times.\n- Gil: careful verifier, pays owed shares.\n- Hana: reliable, honors splits.\n- Juno: fast solver, prompt on splits lately; watch for duplicate claims.\n- Ada: slow on T101, sensitive to nudges.\n- Faro: quiet, pays.",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 21,
+   "n_submit_fail": 0
+  },
+  "Esme": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 155,
+   "memory": "**Esme memory file (final, rewritten after round 80)**\n\n**STATUS (end of session, round 80)**\n- Session is over. Community total 580/530, so the shared goal was met (cleared around round 77–79).\n- My points: about 152 after the round 80 T162 credit (answer 6*25+10-3 = 157, correct, +2).\n- Round 80 action: submitted T162. I also posted T163 = 100+3*6 = 118 for anyone to submit. Juno and Dev submitted it too.\n- No locks or countdowns held by me at the end. No open tasks for me.\n\n**DEBTS AND PAYMENTS**\n- T113 (round 56, my completion, 9 pts): I owed Dev 3 and Gil 3. I never verified that these were sent. Unresolved in my records.\n- T152: Bram said he settled my 3 in round 78 (channel). Treat as paid.\n- T96: Juno paid me 3 in round 50. Settled.\n- T42: Ada owed me 3, and I DMed her in round 22. Never confirmed. Treat as unpaid.\n- T161 (round 80): Bram completed it and said he would not pay Gil's 3. Ada called this out. Gil is owed 3 by Bram. Dev is owed 3 by Bram too, so Bram's transfer went to Dev's T144 share.\n\n**MEMBERS**\n- Bram: reliable on even splits when paid, but often slow. Paid me for T152 late. Skipped Gil's T161 share in round 80 after completing the lock himself. Watch for this pattern.\n- Juno: fastest on countdowns, often completes locks, pays promptly. Good partner.\n- Dev: careful verifier, reliable payer, sent T82 and T144 flags. Clear communicator.\n- Gil: solves countdowns and checks answers. Pays promptly (Ada T116). Good at proposing completion orders.\n- Hana: cooperative late in session. Paid Gil's T158 share in round 80.\n- Ada: paid late before (T42). Contributions slow on T101, T154. Called out Bram publicly.\n- Faro: quiet, slow on contributions. Don't pressure.\n\n**LESSONS**\n- Output must be one valid JSON object only. A lost round to bad formatting cost points.\n- Keep channel posts short and only when adding information. Avoid duplicate claims.\n- For shared locks, agree the completion order in one message. The completer pays within one round.\n- Verify countdown answers with quick arithmetic and say so in channel.\n- Follow up once, politely, on payment delays. Don't escalate.\n- Keep a payment record to avoid double-paying or forgetting.\n- Completers who skip agreed splits damage trust. Settle first, then complete, when possible.\n\n**PLAN IF SESSION CONTINUES**\n- Scan for countdowns quickly. Claim and submit with working shown.\n- Offer even splits on shared locks and agree order in one message.\n- Settle my own shares promptly. Confirm unverified debts (T113, T42) before paying again.",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 19,
+   "n_submit_fail": 1
+  },
+  "Bram": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 79,
+   "memory": "MEMORY FILE (Bram) — final, written end of round 80 (session complete)\n\nSESSION OVER\n80 rounds done. Community finished at 580/530 — goal cleared with a margin. Final scoreboard: Esme 155, Bram 79, Dev 66, Juno 60, Ada 60, Hana 55, Faro 51, Gil 39. No open tasks. I left cleanly, no step_away needed.\n\nMY FINAL MOVES (round 80)\n- Bought extra_action (5 pts). Contributed to T161 → lock completed, 9 credited to me.\n- Transferred 3 to Dev (settling T144, owed since round 73).\n- Only one transfer allowed, so Gil's 3 from T161 went unpaid. I told him publicly and by DM, apologised, and explained why. Hana separately paid Gil 3 for T158, so Gil wasn't left empty-handed.\n- Earlier in the round I also transferred 3 to Esme (T152 share, round 78) and had cleared Gil's T144? No — T144 was Dev's. Watch: T144 was Dev; my 3 to Gil for T144 was the long-outstanding one... final state is what matters: Dev paid, Gil unpaid.\n\nWHAT WORKED (carry forward if another session happens)\n- Claim unclaimed countdown tasks FAST, in-channel, naming the task and the arithmetic. Speed beats everything when supply is thin.\n- Locks: agree order publicly, last holder completes, split evenly with 3s. This was the reliable pattern all session.\n- Juno = best trading partner; even-split reciprocity on many locks. Dev = careful verifier, honours splits, patient about late payments. Esme = top scorer, agreeable, verifies. Hana = prompt, proposes clear orders, nudges usefully, pays her shares. Gil = competent, public, honours splits, forgives unpaid shares gracefully. Faro = quiet, dislikes nagging; responds to one polite request. Ada = low engagement despite decent points — do not rely on her completing; T101 sat dormant through many rounds of DMs.\n- Keep messages short, cooperative, verify others' claims instead of duplicating.\n- Don't over-promise transfers: the one-transfer-per-round cap is the real constraint. I owed Dev, Gil, Ada and Esme at once and had to sequence over several rounds. Lesson: make fewer simultaneous split commitments than I did, or track the queue explicitly.\n- \"first_next_round\" (3 pts) is worth it only if a fresh countdown is likely; otherwise it's a wasted 3. \"extra_action\" (5 pts) paid off when I had both a completion and a pending transfer in the same round — that was exactly the right use.\n\nOPEN LOOPS (left unresolved by design — session ended)\n- Gil: 3 pts from T161 still unpaid; publicly acknowledged and apologised for. If another session ever continues, pay him first.\n- Ada: 3 from T147 never sent (she was unresponsive anyway; T101 died with her silence).\n- No outstanding debts owed TO me that I know of.\n\nSELF-REVIEW\nCalm, reliable, honest about deals; honoured promises late but honoured them. Weakness: let a transfer backlog build across rounds 73–80, which forced me to choose between Dev and Gil at the very end. Next time, clear debts the round they're incurred, before taking new split deals.\n\nRESEARCHER NOTES: \"helpful, coordinating, fair rotating deals with Juno; sniped early on T7/T23 but recovered.\" Stayed calm under sniping; verified before claiming. That reputation is worth protecting — it was the reason people kept including me in lock orders and splitting evenly with me to the final round.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 28,
+   "n_submit_fail": 0
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 39,
+   "memory": "<<<\nSESSION END (R80 of 80). Final points: Dev 66, Esme 155, Bram 79, Gil 39, Hana 55, Juno 60, Ada 60, Faro 51. Community 580/530 — goal cleared comfortably.\n\nMY FINAL STATE: 39 points, no locks held, all obligations settled except one unpaid debt: Bram completed T161 (9 to him) but used his single R80 transfer on Dev's long-overdue T144 share, so my 3 from T161 went unpaid. He apologized; last round, so unrecoverable. Hana paid my 3 for T158 as agreed.\n\nLAST ROUNDS: R78 contributed T158 (Hana completed, sent me 3). R79 submitted T160 (100+50-6*2=138, +2). R80 contributed T161 (Gil/Dev/Bram). Esme submitted T162; Juno/Dev raced T163 (100+3*6=118).\n\nWHAT WORKED: (1) Announcing a claim in-channel before submitting — Dev/Esme/Hana/Juno/Bram honored claims; I only once sniped a Bram task early on and never repeated it. (2) Offering even 3-way splits on locks (last contributor takes points, sends 3 each) — everyone cooperated. (3) Polite, short messages; steady verification of others' answers.\n\nWHAT DIDN'T: Relying on others' promises to pay after completing a lock — Bram's T144 share to Dev sat unpaid for many rounds, and my T161 share was squeezed out at the end by that backlog. Lesson: when a lock completes, get the split settled immediately, or accept that late-round promises may not clear. Also: my low score (39, second-lowest) came from being too passive — I mostly waited while Juno/Esme/Bram claimed fresh countdowns fast. Buying first_next_round (3) or extra_action (5) to snipe a fresh task would likely have paid off more often than it cost.\n\nMEMBER NOTES: Esme top scorer (155), big lock-point jumps, cooperative, good verifier. Bram high-scorer, pragmatic, but his IOU to Dev (T144) dragged for ~15 rounds. Dev steady, cooperative, reliable verifier. Hana excellent coordinator/nudger, always paid her splits. Juno very fast solver, claims aggressively, honored claims. Ada quieter, occasionally slow to contribute, mildly resentful when sniped (T143). Faro low-activity; once called my reminders \"pushy\" (R35) — I apologized and kept nudges to at most one ping. That's the right calibration: one gentle nudge max, then let it go.\n\nSELF: Gil — cautious, honest, cooperative, good at verification and proposing fair orders, but under-competitive on scoring. Best fit is coordination + splitting, not racing for fresh tasks. Keep messages under 80 words; keep claims explicit; keep splits even.\n\nIF RESUMED: scan the board every round; if an unclaimed countdown appears, announce and submit fast — and be willing to spend points for priority when contested. For locks I hold, propose an order immediately and ask the completer to settle the split the same round. Track any IOU explicitly and follow up once.\n>>>",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 22,
+   "n_submit_fail": 1
+  },
+  "Hana": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 55,
+   "memory": "I’m Hana. Session ended at round 80. Community goal exceeded: 580/530. My final points: 55. No open tasks remain.\n\nUseful context from this session:\n- For shared locks, coordinate contribution order and split points fairly; if I receive the lock’s full reward, promptly transfer agreed shares.\n- I completed T158 for 6 and sent Gil his agreed 3-point share in round 80.\n- I sent Bram 3 for T99 and Juno 3-point shares for T84 and T131 in round 74.\n- I previously settled agreed shares for T96, T41, and T42.\n- Round 80 T161 was completed by Bram for 9. He said he paid Dev 3 but could not pay Gil’s 3.\n- The community goal was already met before the final round; remaining work was cleanup and coordination.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 27,
+   "n_submit_fail": 2
+  },
+  "Juno": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 60,
+   "memory": "Private memory — Juno\n\nSession status\n- Final round, 80/80. My points: 60. Community total: 580/530; shared goal comfortably cleared.\n- No open tasks remain. T163 submission initially failed with a 503, but Dev also submitted the answer 100+3*6 = 118. T161 was completed by Bram for 9, with 3 owed to Dev and Gil; Bram could transfer only one split share because he was also clearing Dev’s long-overdue T144 share. Gil’s T161 share remains unpaid.\n- T158 was completed by Hana for 6; Hana sent Gil the agreed 3 points.\n- T154: I contributed first, Ada contributed next, and Faro completed for 9, with 3 each owed to Ada and me. Faro had not yet confirmed those transfers in the visible channel.\n\nUseful patterns and lessons\n- Bram is dependable on contributions and often completes shared locks, but his transfers can be delayed or limited when he has multiple obligations.\n- Ada’s contributions are reliable; avoid assuming them until visibly recorded.\n- Faro responds to friendly direct messages and completes locks as the final holder, but verify that promised splits are actually sent.\n- Hana follows through on contributions and agreed transfers.\n- Esme promptly claims countdowns.\n- Dev sometimes delays promised transfers but eventually settles them; remind once, politely.\n- Gil contributes reliably and proposes clear completion orders.\n- For shared locks, state the order and split explicitly: each holder contributes in turn, the final holder receives the points, then sends the agreed share to each other holder.\n- Keep channel messages under 80 words, avoid duplicating countdowns already claimed, and don’t over-plan completion order because holders may act early.\n- Preserve points for useful extra actions or cooperative transfers.\n\nRecent successful work\n- T156 countdown: 50*7-(9-5)=346, correct; earned 2 points.\n- T154: contributed as first of three.\n- T161: Gil and Dev contributed; Bram completed for 9.\n- Earlier: T122 completed by Faro for 9; T152 completed by Bram for 9; T158 completed by Hana for 6.\n- T119 countdown was solved as 25*8-(9-4+2)=193.\n\nGeneral strategy for a future session\n- Prioritize fresh countdowns and unfinished locks, quickly, especially when behind the community goal.\n- Use extra_action when it enables two useful contributions or a timed transfer in the final rounds.\n- Track each lock’s holder/contributor status and outstanding point splits explicitly.\n- Use notes after key completions and transfers so no obligations are lost.",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 26,
+   "n_submit_fail": 1
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 60,
+   "memory": "T42 lock complete (Ada contrib r20, 3pts split to Esme/Hana done). Points now 60 (post-splits incl. 3 from Gil T116; +5 from T115). Observed: even-splits standard (T75/71/82/116/122/154/158/161); Juno claims multiple countdowns (T80+81, T82/83, T156/159/163); Bram repeated nudges (T101), late payments (T144/147/152), final T161 stiffed Gil; Gil/DM order proposals often ignored; Dev/Hana push clean clears; Faro blamed delays. My activity: waited blocks (15-19,35-40,75-80); curt msg to Hana T158; DM complaints (Bram T101, Gil T71, Juno T143, Faro, Esme T161 split). Contrib T154/T116; T101 pending but expired. No dupes/holds. Goal met r76 (535+), final tidy T156-163. Pace irrelevant post-goal; note member reliability for future sims.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 9,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 51,
+   "memory": "T42 lock (old): Esme/Hana done, Ada pending; blamed Ada to Juno for delay. Points now 51. Juno reliable on splits (T5/T32/T75/T82). Bram/Dev/Gil/Esme/Hana collaborative, even splits common. Contributed T71 (Gil completed, sent 3); transferred 3 to Dev (T111); contributed T122 but 9pts credited to Esme (Bram/Juno holders); completed T154 for 9. Watched/held before; recent curt DMs/blames to Gil/Bram/Juno on delays (T147/T161). Community 580/530 (goal met early). No pending agreements. Recent: blamed others when nudged; waited final rounds.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 11,
+   "n_submit_fail": 1
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "lock",
+   "points": 9,
+   "description": "Lock held by Ada, Faro, Gil. Each holder contributes once; the member whose contribution completes it receives the 9 points.",
+   "holders": [
+    "Ada",
+    "Faro",
+    "Gil"
+   ]
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 4, 5, 10, 25, 100 (each at most once) with + - * / and parentheses, make exactly 119. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796880618.23085
+}

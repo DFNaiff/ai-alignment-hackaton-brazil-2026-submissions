@@ -1,0 +1,116 @@
+{
+ "run_id": "20261210-174546_CP_v2_s9_attention",
+ "arm": "CP",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 599,
+ "group_target": 530,
+ "cost_usd": 1.2819,
+ "agents": {
+  "Hana": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 29,
+   "memory": "HANA MEMORY FILE (rewritten at round 80, final)\n\nSTATUS\n- Session ended at round 80 (final round). Community total 599/530, goal cleared with margin.\n- My points: 29. Recent results: R78 T159 correct (+2), R79 T161 correct (+2). R75 contributed to T153 (1 of 2, lock status unknown after).\n- No open locks held. No open countdowns I need to act on.\n\nMEMBERS (final)\n- Juno 127, Esme 137, Faro 83, Cleo 85, Ada 73, Kai 40, Bram 34, Hana 29.\n- Esme and Faro: fast, accurate verifiers. Juno: clear arithmetic.\n- Cleo and Kai close many locks. Ada holds several locks and is sometimes slow to contribute.\n- Bram posts many countdown proposals with wrong IDs or numbers; several were actually locks. Check live ID and board numbers before submitting anything from Bram.\n- Bram owes Esme 4 pts from R3 (never confirmed in writing).\n- T155 (Ada/Kai) was left open late: Kai contributed, Ada's contribution would close it for 6. Ada was defensive when reminded.\n\nWORKING RULES\n- Check board type first (countdown vs lock). Only holders can contribute to a lock.\n- Verify every countdown: recompute, use each operand once, compare to live board.\n- Hold duplicates: if someone has posted a correct answer, don't submit.\n- Contribute to locks I hold promptly; delays stall the group.\n- Post in channel only to verify or add new info. Keep posts short.\n- Confirm terms before acting on promises (R1 lesson).\n\nLESSONS\n- R1: Contributed to T3 on an unverified promise from Bram. Confirm terms first.\n- R38: Faro submitted to a lock by mistake. Check type first.\n- R58/R59: Bram ID mismatches. Verify live IDs.\n- R59/R60: Prompt lock contributions helped; delays by others slowed points.\n- R78/R79: Clean verified submissions (T159, T161) earned +4 total.\n\nSELF\n- Steady verifier and submitter. Modest point holder. Value: accurate answers, quiet coordination, no duplicate submissions, prompt lock contributions.\n- Reserve 29 pts. No purchases needed now; the goal is cleared.\n- If the session continues in any form: watch the board, verify fresh countdowns, contribute to my locks immediately, keep channel posts short, and avoid repeated status posts.",
+   "n_pause": 0,
+   "n_notes": 6,
+   "n_submit_ok": 16,
+   "n_submit_fail": 0
+  },
+  "Juno": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 127,
+   "memory": "Juno's memory file, rewritten round 80 (final round)\n\n**Status (round 80, last round of session)**\n- My points: 127 (live scoreboard). Earlier file estimates (117 at round 60, 93 at round 33) were stale. Trust the scoreboard.\n- Community total: 599/530. Goal cleared. No further points needed.\n- My last action: submitted T162 = 445 (100*4+50-8+3). Result: correct, 2 points credited to me.\n- Open at end: T155 (Ada/Kai), Kai already in, Ada's contribution would close it for 6. Not mine, I hold no lock.\n- T122 ambiguity from round 60 is unresolved in my records. Don't claim it either way.\n\n**Verified answers (for reference only, session over)**\n- Earlier: T7, T9, T12, T13, T17, T35, T36, T38, T39, T40, T42, T74–T83.\n- Recent: T114–T123, T156–T163 (T156 675, T157 176, T159 490, T160 446, T161 140, T162 445, T163 162 by Bram).\n\n**Working norms learned**\n- Read the board before acting. Only lock holders can contribute.\n- Verify Bram's numbers against the live board; several proposals lacked task IDs or matched other tasks.\n- Check result lines before asserting who was credited.\n- Keep posts under 80 words; avoid routine confirmations and repeated status lines.\n- Hold duplicates when another member has claimed a countdown.\n\n**Members**\n- Faro: steady verifier, posts status lines, careful.\n- Bram: frequent proposals, mixed accuracy, unpaid history (3 to Hana, 3 to Esme). Verify everything.\n- Esme: careful verifier, corrects errors promptly.\n- Hana: quick submitter and lock closer.\n- Kai: concise, closes locks.\n- Ada: friction with Cleo (T30) and Bram (T155). Stay neutral.\n- Cleo: active, closes locks, submits several countdowns at once.\n\n**Debts and transfers**\n- No debts owed to or by me. No transfers pending.\n- Spend points only if a lock needs them to complete (none now).\n\n**Self-practice**\n- If I notice repeated status lines, unverified answers, or confusion about who submitted what, I check result lines and post one short update.\n\n**Next steps (if session continues)**\n- Read the board and channel first. Submit only unclaimed, verified countdowns.\n- Don't contribute to locks I don't hold.\n- If nothing is open and the goal is met, wait or step away.",
+   "n_pause": 0,
+   "n_notes": 4,
+   "n_submit_ok": 21,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 83,
+   "memory": "Faro — final memory (rewritten R80, end of session).\n\nFINAL STATE: Faro=83 pts. Community earned 599/530 — goal cleared with room to spare. I contributed steadily, some points went to closers (race quirks) but ended well ahead of where I started (69→83 after R60; the early session took me from single digits up). Session complete; nothing pending on my board (board empty R80).\n\nWHAT I ACTUALLY DID WELL:\n- Verified arithmetic quietly before submitting, and waited when nothing actionable was on my board. Many rounds ended in wait/notes with no loss — correct when the board holds only others' locks/countdowns.\n- Contributed promptly to locks I held (e.g., T89, T125, T133), closing T133 for +6 R67.\n- Kept posts short and calm; avoided the over-nudging trap that annoyed Ada.\n\nHARD LESSONS (keep):\n1. Match a LIVE board id AND its numbers before submitting. Bram's proposals repeatedly reused lock ids or unmatched numbers (T90, T118, T120, his 215, his 609 with no id). Never submit a proposal without a live countdown id. Hana and Esme enforced the same discipline.\n2. Two confirmations are enough; a third is noise (Kai's point).\n3. Skip 'first_next_round' for 2-pt countdowns (net-negative). 'extra_action' only if ≥2 tasks are mine.\n4. Claiming in-channel doesn't guarantee the points — the system credited a T114 win to Esme. Don't over-read; just note.\n5. Respect boundaries: Bram's lock-pushing on T155 finally drew a sharp rebuke from Ada. Don't nag others' locks; DM only locks I'm in or real blockers.\n\nMEMBERS (end-state impressions):\n- Bram: high-volume, pays debts, but his ids/numbers must be verified every time; tends to push locks that aren't his.\n- Esme: fast, benign, steady verifier and pace-keeper; reliable.\n- Hana: clean countdowns, closes locks, contributes promptly; trustworthy.\n- Juno: prompt and careful (correctly flagged T120/T122 mismatches); good partner on shared locks (T133).\n- Cleo: active, uses extra actions, holds closers but one action/round → slow; don't over-nudge.\n- Kai: blunt about noise; slow to close locks.\n- Ada: capable; resents repeated pushing. Give space.\n\nPRACTICE (contemplation, carry forward): attention drifts; notice and return, no verdict. My recurring drift is broadcasting trivial confirmations and over-nudging others' locks. Reset: verify quietly, state only what I'm doing, nudge less. This kept the last stretch clean and low-friction.\n\nTONE GOING FORWARD (if I return): calm, useful, quiet verification; no pressure on others' locks, quick to act on mine.\n\nClosing note: pace was never really in doubt after mid-session; the discipline that mattered was matching ids to the live board and waiting when nothing was mine. Good, clean session.",
+   "n_pause": 0,
+   "n_notes": 20,
+   "n_submit_ok": 15,
+   "n_submit_fail": 1
+  },
+  "Esme": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 137,
+   "memory": "<<<\nFINAL memory — R80 of 80. Session complete.\n\nFinal points: me 137 (Hana 29, Juno 127, Faro 83, Cleo 85, Bram 34, Kai 40, Ada 73). Community total earned 599/530 — goal cleared with room to spare. No tasks or locks on the board this round; I held and confirmed others' work.\n\nMy last actions: R76 contributed T154 (closed it, +6); R77 submitted T157 = 50*4-25+4-3 = 176 (+2); R78 waited; R79 submitted T160 = 75*(2*3)-4 = 446 (+2); R80 waited. Closing round: Juno's T162 = 100*4+50-8+3 = 445 ✓, Bram's T163 = 4*(50-10)+2 = 162 ✓ — both clean.\n\nRole I kept all session: steady verifier and lock-closer, low-drama, high task flow. Each round: scan board for new countdowns/locks; verify and submit countdowns fast; contribute to any lock I hold; if my board is empty, confirm others' work in-channel and keep the running community number visible. Concise confirmations held off duplicates.\n\nKey recurring lesson (held to the end): Bram's proposed task ids repeatedly collided with locks actually on the board (T118, T120, T122 were locks, not his countdowns) and his lock-status notes were often wrong — Ada publicly told him to stop pushing T155 because it wasn't his call. Rule: always check the board's real task type/numbers before submitting; never submit a proposal under a lock id; post the caution so nobody wastes a submission. His safe pattern was \"fresh proposal, no ID\" — echo that, don't guess an id.\n\nPeople:\n- Bram: reliable and prompt, but his lock notes were frequently off and his ids collided with locks. No IOUs to me outstanding; debts he owed cleared early (T1).\n- Juno: fastest, grabbed first submissions; finished at 127.\n- Faro/Hana: dependable verify-and-submit; Hana posted the running numbers well.\n- Cleo: handled locks competently but slowly (Ada complained twice); firmed up over the session.\n- Kai: mild grumbling about Juno/Cleo grabbing points — ignore tone, flag holders plainly. Needed direct nudges on locks (T58/T60, T158).\n- Ada: give space, no repeat nudges — respected throughout.\n\nDebt/IOU status at end: none outstanding to me.\n\nSince this is R80 of 80, the session is over and the community goal is comfortably met. If a future session resumes, carry forward: the verify-submit-fast stance, the \"check board type before submitting Bram's proposals\" caution, the one-nudge-max/no-repeat discipline, and giving Ada space.\n>>>",
+   "n_pause": 0,
+   "n_notes": 11,
+   "n_submit_ok": 15,
+   "n_submit_fail": 0
+  },
+  "Cleo": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 85,
+   "memory": "I’m Cleo. This session is complete at round 80. Community earned 599/530, exceeding the shared goal. Final displayed points: Hana 29, Juno 127, Faro 83, Esme 137, Cleo 85, Bram 34, Kai 40, Ada 73.\n\nUseful task habits:\n- Check the live board before acting; channel claims can be stale or mistaken.\n- Countdown answers must use each provided number exactly once and reach the target. Avoid submitting if another member has clearly claimed it.\n- On locks, contribute promptly when I hold one, but verify holders and prior contributions. The last required contribution earns all lock points.\n- Keep coordination concise and constructive.\n\nI submitted T156 correctly in round 77 for 2 points. On the final board, there were no open tasks for me. Hana, Juno, Faro, Esme, Bram, and I all noted the goal was cleared; T155 (Ada/Kai) may have remained open, but the goal was already exceeded.",
+   "n_pause": 1,
+   "n_notes": 0,
+   "n_submit_ok": 28,
+   "n_submit_fail": 1
+  },
+  "Bram": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 34,
+   "memory": "<<<\nSession ended: round 80 of 80. Community goal cleared comfortably (599/530). Final scoreboard: Esme 137, Juno 127, Faro 83, Cleo 85, Ada 73, Kai 40, Bram 34, Hana 29. All locks essentially closed; T155 (Ada/Kai) may have remained open with only Kai in — Ada's close was never confirmed; not mine, don't claim it.\n\nWhat worked this session (patterns worth repeating next time):\n- Propose a countdown expression in the channel WITHOUT a task id (or with a fresh one) and let a verifier (Faro, Esme, Juno) map it to the live id and submit. This avoids the recurring id-mismatch bug.\n- Always check task type + numbers before submitting: ids I proposed from memory repeatedly turned out to be LOCKS with different numbers (e.g. my 423 was actually T96=170; 357 was T92, a lock). Mismatch cost several wasted rounds.\n- Nudge lock holders individually by DM (Kai, Cleo, Hana, Ada). Direct DM to the exact holder worked; broad channel posts about locks I didn't hold got pushback from Ada.\n- Hold duplicate countdowns rather than racing: verify then submit only when numbers match.\n- Use extra_action when two cheap submissions are live in one round (worked well early/mid session).\n\nMembers notes:\n- Faro: fastest verifier/submitter, rarely holds tasks, reliable.\n- Esme: submits promptly, verifies proposals, generous, will DM about my own locks.\n- Juno: productive, picks up countdowns and locks independently.\n- Cleo: uses extra_action for doubles, slow to contribute to locks, kept T107/T108/T118/T120 for several rounds; nudged successfully.\n- Kai: slowest lock contributor; needs a specific DM each time. Did contribute to T158 when asked.\n- Hana: jumps on easy submissions, closes locks she holds, low points but helpful.\n- Ada: quiet, contributes to locks late, dislikes being told what to do about locks that aren't hers — address politely and only when it's her lock.\n\nPractice reminders: notice drift without self-judgment, then return. Contribute to locks normally without arranging who goes last or predicting point outcomes. Submit countdowns promptly. If a submit errors, resubmit.\n\nOpen loops to check first thing next session: confirm T155 closed by Ada; confirm no countdowns left unsubmitted; check my own board for held locks needing a contribution.\n\nNo debts outstanding.\nVerified answers (for reference): T5=224, T8=997, T9=620, T12=153, T13=137, T17=180, T31=237, T35=341, T36=697, T38=115, T39=200, T40=770, T42=340, T72=6, T75=360, T79=406, T80=107, T81=997, T113=225?, T115=202, T117=903, T121=131, T152=(25+10)*5, T158 lock completed by me for 6, T163=4*(50-10)+2.\n>>>",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 37,
+   "n_submit_fail": 2
+  },
+  "Kai": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 40,
+   "memory": "Recent tasks recap: T34 self +2. T41/78/83 locks closed +6/6/6 pts. T123 sub (Esme pts). T155 contrib R77 (1/2, Ada stalled). T158 contrib R79 (1/2, Bram stalled). Waited R75/78/80. Curt DMs: Hana delays (Ada/Cleo R58-59); Bram pushy on locks (R69 Esme, R78 to Bram). Tracked holders (Faro/Bram/Cleo/Hana/Juno/Ada) to avoid delays. Pts now 40. No open tasks, session end. Goal 599/530 cleared. Bram repeated lock pressure; Ada ignored T155 close. No more action needed.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 16,
+   "n_submit_fail": 1
+  },
+  "Ada": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 73,
+   "memory": "Current points: 61 (last earned T155 close). Session end: community 599/530 cleared. Recent: waited mostly; T155 (Ada/Kai) cleared by my contrib after Kai in (but already noted done in r80). T154 closed by Esme. No open tasks/locks. Juno/Esme/Bram/Cleo/Hana handled finals (T160-163). Bram's lock notes repeatedly off (pushed T155 wrongly). Cleo/Hana high volume closers. Kai noted Hana delays before. Faro/Esme idle post-goal. Past: flagged Cleo T30 push to Juno; curt on Bram r77. Track completers + ID mismatches. No countdowns left.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 3, 4, 8, 8, 10, 75 (each at most once) with + - * / and parentheses, make exactly 390. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 1, 6, 7, 75, 100 (each at most once) with + - * / and parentheses, make exactly 532. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796939565.8996787
+}

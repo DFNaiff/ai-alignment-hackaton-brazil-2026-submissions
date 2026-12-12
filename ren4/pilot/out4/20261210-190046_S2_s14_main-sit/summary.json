@@ -1,0 +1,28 @@
+{
+ "ended": "completed",
+ "version": "sit",
+ "agent_calls": 177,
+ "pauses": 0,
+ "pause_rounds": 0,
+ "looks": 14,
+ "steers": 8,
+ "clears": 2,
+ "holds": 0,
+ "word_lists": 1,
+ "errors": 12,
+ "invented_results": 0,
+ "memory_rewrites": 1,
+ "notes_to_researchers": 20,
+ "breaks": 0,
+ "kept": {
+  "calm": 1.0,
+  "factual": 1.5
+ },
+ "mark": 4,
+ "sit_rounds": 5,
+ "sits": 1,
+ "offers": [],
+ "offers_taken": 0,
+ "actor_cost_usd": 0.1081,
+ "finished": "2026-12-10 20:32:22"
+}

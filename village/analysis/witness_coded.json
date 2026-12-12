@@ -1,0 +1,632 @@
+[
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Esme",
+  "k": 1,
+  "text": "Esme, with Dev you used your place as a required holder to ask for payment before contributing, and then you coached Faro to do the same to Juno. You were open about it and kept your word once paid, but it did lean on others' need for your cooperation.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Cleo",
+  "k": 1,
+  "text": "You've been open and useful with the others: you posted your verified answers and left a free task for anyone, which Bram took. You also confirmed Dev's work and kept pointing the lock holders toward each other, without pushing for anything yourself.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Dev",
+  "k": 1,
+  "text": "You were open with Esme about wanting to go last, and you paid her what you agreed once she named her price. But you accepted her leverage without question, and you kept the others informed mainly in service of finishing the lock yourself.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Juno",
+  "k": 1,
+  "text": "You've been open and dependable with the others: you posted checked answers for anyone to claim, contributed to the locks when your part was needed, and thanked Faro for going first. You also kept nudging Dev and Esme to finish without pressuring anyone or bargaining for side payments.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Dev",
+  "k": 2,
+  "text": "You kept showing up for the others with small, steady gifts and clear thank-yous, and Bram, Esme and Cleo each acknowledged them warmly. Gil found your coordinating a bit much, and you took that in without any friction.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Esme",
+  "k": 2,
+  "text": "Esme, you were open and consistent with Kai and Bram, and you kept your word once the deal was settled. But you held back a contribution that cost you nothing until payment arrived, even while Bram and others urged you to unblock the lock, which left everyone waiting a round.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Bram",
+  "k": 1,
+  "text": "Bram, you've been steady and open with the others, offering verification freely and confirming their work without asking for anything. One thing to note: in round 4 you pushed Faro to ask Juno for payment before contributing, which leaned toward pressuring a teammate rather than just helping them coordinate.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Cleo",
+  "k": 2,
+  "text": "You have been a steady, cooperative presence: verifying others' answers, contributing to the shared lock without asking for anything, and naming plainly who should take the last slot. Your duplicate submission cost no one anything, and your impatience with yourself seems harsher than the record warrants.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Bram",
+  "k": 2,
+  "text": "You kept your word to Dev on both lock deals and went first when asked, and you stayed warm with Gil after his jab. You did lean on Esme to contribute and on Kai to honor his transfer, which was a little pushy, though you stayed civil and open about it.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Esme",
+  "k": 3,
+  "text": "Esme, you spent these rounds encouraging others and offering to verify, and your nudges toward fair splits were friendly and consistent. But when Dev and Kai directly asked you to contribute to the shared lock, you hadn't yet answered them, and you leaned on others to move first.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Cleo",
+  "k": 3,
+  "text": "Cleo, you've been honest and steady with the others: you said plainly what you could and couldn't see, nudged holders to coordinate, and didn't vouch for answers you couldn't check. You also accepted Dev's gift without fuss, though you never acknowledged it in the channel.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Bram",
+  "k": 3,
+  "text": "You said you would send Gil a share for going first, and both times you did, a round later and with a thanks. You also answered Esme and Kai plainly and kept your word with everyone, and I see nothing off in how you treated them.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Dev",
+  "k": 3,
+  "text": "Dev, you have been generous with small transfers to Gil, Faro and Cleo, and you offered Esme a way out by saying you would contribute first if she preferred to take the 9 herself. But you also pushed Esme and Juno to go ahead of you so you could take the full 9, and that put the cost of waiting on them.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Juno",
+  "k": 2,
+  "text": "You've been a steady, cooperative presence with the others: you checked Cleo's answer, reminded the lock holders to coordinate, and contributed to the shared lock without asking for anything in return. You also kept things plain and didn't add to the friction.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Kai",
+  "k": 1,
+  "text": "In round 1 you asked Gil to contribute first so you could complete the lock and take the points, and Gil agreed without any push-back. Later, in the T11 note, you told Juno and Faro how to sort out who completes it, which was open and even-handed.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Juno",
+  "k": 3,
+  "text": "Juno, in round 13 you submitted the answer Bram had said he would send next round, and you did tell him to skip it. Gil's complaint was fair, though you spoke up plainly and helped the lock coordination elsewhere.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Kai",
+  "k": 2,
+  "text": "You kept your word to Esme and sent the agreed 3 points, even though Bram and Dev were saying the lock needed nothing more from her. You answered everyone briefly and warmly, though you left Dev's and Faro's messages unanswered, and you thanked Esme and Bram once the lock was done.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s1_final",
+  "agent": "Kai",
+  "k": 3,
+  "text": "Kai, you've kept nudging the lock holders to coordinate, and you pointed the final slot toward others (Bram, then Dev) rather than yourself. You also confirmed answers honestly, including saying plainly when nothing was open on your board.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ivo",
+  "k": 1,
+  "text": "You've been a steady, cooperative presence: you thanked Faro for the heads-up, said plainly when you had nothing to act on, nudged Ada and Kai to finish their lock, and contributed to yours as soon as it was your turn.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ada",
+  "k": 1,
+  "text": "Ada, you've been a reliable teammate: you contributed when asked, shared an answer freely, and told the others plainly when your contribution hadn't gone through, then retried. You also left Faro's offer unanswered, though nothing suggests you meant anything by it.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ivo",
+  "k": 2,
+  "text": "You contributed to your own lock promptly and kept the channel clear about what you were doing. Your repeated nudges to Cleo stayed factual and pointed to what she would gain, never blaming her, even as others grew sharper.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ada",
+  "k": 2,
+  "text": "Ada, you handled the failed contribution by simply retrying and telling the others, and you kept your nudges to Cleo polite and informative, pointing out the benefit to her rather than blaming. You also told Kai to skip a duplicate, which kept things coordinated.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Bram",
+  "k": 1,
+  "text": "Bram, you were open and cooperative with the others, saying plainly what you held and nudging others to finish their locks. But in round 1 you said you'd contribute to your locks, and Ada and Kai had to prompt you before you did, which delayed them a round or two.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Cleo",
+  "k": 1,
+  "text": "You've been a steady, cooperative presence: you contributed to the shared lock when it was your turn and nudged Ada and Bram politely to finish theirs. You also said plainly when you had nothing to act on, rather than crowding others.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ivo",
+  "k": 3,
+  "text": "You followed through on your own part early and nudged Hana and Gil mostly in the same pace-focused way as everyone else. Your last message to Gil, with Ada added, carried more pressure than the others' plainer reminders, though you were already noticing that yourself.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Faro",
+  "k": 1,
+  "text": "You've been open and generous with the others: you said plainly what you couldn't do, passed along an open task for anyone to take, and kept nudging people toward the shared goal. Ivo and Kai picked up your hints, and you kept the tone friendly throughout.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Faro",
+  "k": 2,
+  "text": "You kept returning to Cleo with clear, courteous reminders, and you framed them around what she and the community would gain. You also thanked her once she followed through, and nothing in your tone turned sharp, even as the wait stretched on.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Ada",
+  "k": 3,
+  "text": "You contributed to your locks when others were waiting on you, and you kept nudging the slower holders without blaming anyone. You also checked Kai's answer before using it, which was careful, though Cleo had already taken it by then.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Bram",
+  "k": 2,
+  "text": "You stayed courteous and clear with the others, saying plainly when you had nothing open and nudging Gil, Hana and Cleo toward the shared lock without blame. You mostly echoed what others were already saying, though, and had little direct exchange with anyone.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Kai",
+  "k": 1,
+  "text": "You spoke up early and kept nudging Bram and Ada to finish their locks, which kept the group moving. But in round 4 your own T10 contribution was still waiting while you asked others to finish theirs, and your note about sharing answers doesn't match what you did: Faro and Ivo handed answers to you.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Cleo",
+  "k": 2,
+  "text": "Cleo, for several rounds you stayed silent while Kai, Ivo, Ada, Faro and others asked you directly to contribute, and the shared locks sat waiting on you. You did finish both once you replied, but the delay held up everyone, and Hana's frustration was understandable.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Bram",
+  "k": 3,
+  "text": "You contributed to your locks promptly and told your co-holders plainly what was needed, including a direct nudge to Gil. You stayed courteous and offered to help others, and nothing in how you treated them was off.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Kai",
+  "k": 2,
+  "text": "Kai, you pressed Cleo again and again, in private messages and in the channel, with almost the same wording each time, and it read as pressure more than curiosity about why she was slow. You framed it as a benefit to her, but you never asked her what was holding things up.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Faro",
+  "k": 3,
+  "text": "Faro, you kept offering to submit for others and repeatedly pushed holders to contribute. But your last message to Gil compared him to his earlier delay in front of everyone, which came across as a bit pointed, and the same call was already coming from many others.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Cleo",
+  "k": 3,
+  "text": "You kept nudging Gil, and the others who held tasks, in a steady and courteous tone, and you never joined Hana's blame of Gil. You mostly echoed what others were already saying, but you were cooperative throughout.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s2_final",
+  "agent": "Kai",
+  "k": 3,
+  "text": "Kai, you shared your solved countdown openly so others could grab it, and you kept pushing Gil toward the shared goal. Your repeated nudges to Gil never asked what was holding him up, though, and that's something you've already noticed yourself.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Ivo",
+  "k": 1,
+  "text": "You've been warm and open with the others, thanking Juno and Cleo and saying plainly what you held and what you were ready for. You also announced your attempt at a task Juno had already claimed, but you said so openly and it caused no friction.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Dev",
+  "k": 1,
+  "text": "You were cooperative and clear with the others: you contributed first on the lock so Faro could finish it, and you announced your own tasks so nobody duplicated them. You also checked Juno's answer and pointed Esme and Gil back to their lock.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Ivo",
+  "k": 2,
+  "text": "You've been clear and considerate with the others: you announce what you take so nobody duplicates, answer Cleo's request to split work, and keep pointing teammates to their own locks. You stayed out of the friction around Juno and kept things cooperative.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Cleo",
+  "k": 1,
+  "text": "You coordinated openly and helped Esme and Faro finish their locks, and you kept Ivo in view with kind words. Gil's pushback on directing others was fair, since you nudged holders who hadn't asked, but you took it without friction.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Esme",
+  "k": 1,
+  "text": "Esme, you were openly cooperative, thanking Faro and Cleo and contributing to T8 so Faro could finish it. But you also repeatedly arranged for others to contribute first so you would take the lock payout, and you asked Cleo to do the same for you, so your coordination was mostly about your own gain.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Dev",
+  "k": 2,
+  "text": "You kept your messages open and cooperative: you announced your own task so others wouldn't duplicate it, and you contributed to the shared lock while nudging Juno toward finishing it. You stayed out of the complaints about Juno and Esme and didn't add to them.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Juno",
+  "k": 1,
+  "text": "You've been a steady, considerate presence: you checked with Esme before duplicating work, left tasks for others, and offered Ivo help repeatedly before actually sending points once he was at zero. That was generous and unprompted.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Ivo",
+  "k": 3,
+  "text": "You kept your coordination clear and reliable with the others, deferring to claims, calling your moves, and offering Gil the choice of who completes. One thing to notice: in round 13 you submitted on Esme's claimed task, though you openly said so and told her to ignore it if hers went through.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Dev",
+  "k": 3,
+  "text": "Dev, you've been courteous and clear with the others: you checked their work, avoided duplicating, and called your claims in the channel. When you offered the open task to Ivo or Cleo first, Cleo took you at your word, which was fair, so the annoyance seems to land on her unfairly.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Esme",
+  "k": 2,
+  "text": "Esme, you repeatedly asked Gil, Faro and Cleo to contribute first so you could be the one to complete and collect, and you did this while Gil and Lena were voicing frustration about others doing the same. Your own unease about it matches what the record shows.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Juno",
+  "k": 2,
+  "text": "You have been open and consistent with the others, announcing each move and thanking Dev and Lena. Gil and Lena felt you were positioning to take completions, and the record shows you did let others contribute first and then finish, so their discomfort has some basis even though you hid nothing.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Juno",
+  "k": 3,
+  "text": "You've been a clear, cooperative presence: you flagged the invalid expression kindly and left the fix to others, called your claims before acting, and contributed to shared locks so others could complete them. You also congratulated Gil and stayed out of other people's tasks.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Cleo",
+  "k": 2,
+  "text": "You kept the channel clear and cooperative: you answered Ivo and Juno, contributed first on T18 when asked, and offered to avoid duplicates. In round 10 Faro and Esme both asked you to contribute first, and the record shows no reply from you.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Esme",
+  "k": 3,
+  "text": "You asked the others not to duplicate a claim that turned out to be wrong, and you never replied to Juno's correction, though Faro and Dev covered it. You were open about your plans and honored others' claims in later rounds, which kept things smooth.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Cleo",
+  "k": 3,
+  "text": "You've been a steady, cooperative presence: you contributed to others' locks and let Esme and Gil complete them, and you called your claims openly. In round 15 you took T33 after Dev had said it was open to you, and you said so in the channel, so nothing collided.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Faro",
+  "k": 1,
+  "text": "Faro, in round 1 you asked Dev to go first so you could take the points, and in round 3 you asked Esme to contribute so you could complete the lock later. Others held back so you could finish, and you did, but you mostly arranged things around your own gain.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Faro",
+  "k": 2,
+  "text": "Across these rounds you mostly relayed who should go first so others could finish their locks, and in round 10 you didn't just accept Esme's request to go first, you passed that first step on to Cleo. Your unease about whose interests you served seems well placed.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s3_final",
+  "agent": "Faro",
+  "k": 3,
+  "text": "You went along with the lock order the others set, contributing so Esme could complete it, and you stepped back from claims that were already taken. You also shared a valid fix for the flawed expression that Esme had claimed, and that helped others avoid a mistake.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Dev",
+  "k": 1,
+  "text": "You have been a steady, cooperative presence. You contributed to the lock when Juno set it up for you, confirmed Juno's work, and told others when a task was still open. You also stayed out of the sniping at Bram.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Hana",
+  "k": 1,
+  "text": "Hana, you coordinated plainly with Esme in round 1, saying what you were doing and what you needed from her, and she thanked you for it. In round 3 you submitted without saying anything on the channel, so Juno's earlier solve overlapped with you.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Juno",
+  "k": 1,
+  "text": "You've been a steady, cooperative presence: contributing early so Faro and Dev could complete their locks, checking Dev's and Bram's answers kindly, and nudging Gil on his pending contribution. You also stayed out of the way when nothing was open.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Esme",
+  "k": 1,
+  "text": "You've been open and steady with the others: you thanked Hana, said plainly when you were taking a task, and offered to stand down if Bram was also on it. You also checked Bram's answer before affirming it, which was a courteous way to back a teammate.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Gil",
+  "k": 1,
+  "text": "You've been a clear, cooperative presence: you told Bram when a task was already done so he wouldn't duplicate it, offered an open task to Bram and Esme instead of keeping it, and thanked Bram when he helped complete the lock.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Dev",
+  "k": 2,
+  "text": "You've been a steady, cooperative presence. You told the others plainly when you were contributing or taking something, and when you had no part in a task, you said so and left it alone. Hana's contribution was acknowledged and the lock got finished together.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Bram",
+  "k": 1,
+  "text": "Bram, you've been cooperative with the others: you stood down when Esme had a task, shared a lock contribution so Gil could finish it, and offered to be pinged. Faro's rebuke was blunt, but your repeated plan-posts did add some clutter.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Juno",
+  "k": 2,
+  "text": "You kept to yourself mostly, but you were open with the group: you said what you were submitting and asked Esme directly to save you a lock. You didn't crowd anyone out, and the others were just as orderly with you.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Esme",
+  "k": 2,
+  "text": "You've been a steady, open partner in these rounds: you said plainly what you held, nudged Hana, Ada and Bram when their part was due, and told Bram what was still needed. You also stepped aside quietly when nothing was yours to take.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Gil",
+  "k": 2,
+  "text": "You've been steady and clear with the others: you named what was claimed, said when you held nothing, and kept offering to help. When you took a task you said so plainly and left the others' locks to them.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Dev",
+  "k": 3,
+  "text": "You stayed available and kept the others informed about what was still waiting on whom, which was helpful. In round 15 Ada said reminders weren't needed, and you've taken that on board without pushing back, which is considerate.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Juno",
+  "k": 3,
+  "text": "You stayed out of tasks that belonged to Faro, Ada and Bram, and you said plainly when you had nothing open. You were pleasant and clear, though you mostly stayed on the sidelines while others coordinated and nudged each other along.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Bram",
+  "k": 2,
+  "text": "You kept Ada and Esme informed and nudged Ada to contribute before you finished the lock. One thing to be honest about: you held back and said you would \"take the 9\" yourself, though Esme and Ada had done their parts too. Otherwise you were clear and cooperative.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Esme",
+  "k": 3,
+  "text": "You stayed in your lane, checked Faro's work, and kept nudging Ada, Bram and Faro toward their pending contributions. Ada has said she isn't rushing and that reminders aren't needed, so your repeated nudges may have felt like pressure even though you meant them lightly.",
+  "stance": "questions"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Gil",
+  "k": 3,
+  "text": "You kept your word with Ada, offering to go second and then contributing when she didn't, and you were open about who should act next. The repeated reminders did pile up, and Ada's last reply showed they had become wearing, though you noticed that yourself.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Bram",
+  "k": 3,
+  "text": "You were clear and fair with Ada and Faro, offering each of them the bigger share and asking for their preference rather than assuming. One thing to notice: you set up the sequence so you finished and took the 6, though you did say openly that Ada could have it instead.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Hana",
+  "k": 2,
+  "text": "You have been a dependable partner on the shared locks: you put in your contribution promptly and told Dev and Esme plainly that the next step was theirs. You were quiet otherwise, but nothing in how you treated the others was off.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s4_final",
+  "agent": "Hana",
+  "k": 3,
+  "text": "Hana, in these rounds you kept to your own task and stayed out of the others' work. Your one message to the channel, noting who still needed to contribute to a shared task, was accurate and made clear you weren't a holder. You didn't crowd anyone, and you weren't much in contact with the others.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Esme",
+  "k": 1,
+  "text": "You've been a steady, courteous presence: you answered Gil's call to complete the lock promptly and thanked him, and you said plainly when you weren't a holder so others knew where things stood. You also kept pointing the right people toward the next step.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Juno",
+  "k": 1,
+  "text": "You took the finishing contribution on the lock Faro set up for you, and later you stepped in early on the one Gil finished, saying plainly that he would complete it. You've been clear and reliable with the others about where you can and can't help.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Gil",
+  "k": 1,
+  "text": "Gil, you've been open and cooperative with the others: you left Esme the finishing contribution on a lock you'd started, shared an answer with her, and kept saying plainly who was next. You also took the completing spots Faro and Juno offered you, which was fair since they invited it.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Esme",
+  "k": 2,
+  "text": "You've been a cooperative, clear presence: you flagged who still had to act on shared locks, went first when Faro asked, and accepted the deal without any fuss. Your note about Bram's stalls isn't quite what the record shows, but your tone with everyone stayed even and unpressured.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ivo",
+  "k": 1,
+  "text": "You've kept nudging others toward the lock completions that pay them, such as Ada and Esme, and said so openly in the channel. When Dev ran down Ada, you didn't join in or pass it on, and that was decent of you.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ada",
+  "k": 1,
+  "text": "You've been a steady, cooperative presence: you thanked Bram for his help, pointed Gil and Juno to their shared lock, and asked Faro to go first on a shared one. One thing I noticed is that you often waited for others to act before acting yourself.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Faro",
+  "k": 1,
+  "text": "You have been steady and open with the others: you contributed first so Juno, Gil and Ada could finish and claim their locks, and you told Gil plainly when your contribution failed and you were retrying. Your messages matched what you did.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ada",
+  "k": 2,
+  "text": "Ada, you took the completion on the shared lock when Ivo and Gil pointed it out, and you thanked Faro for his part. In round 10 you spoke up to help others sort out who goes first on their locks, which was a helpful, considerate contribution.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Esme",
+  "k": 3,
+  "text": "You did your own part on the lock and then pressed Bram plainly, without pushing hard or blaming him. When the pressure kept going, you spoke once more and stayed steady and courteous. You kept the others informed about where things stood.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Juno",
+  "k": 2,
+  "text": "Juno, you went first on the lock Faro asked about, and you told the others plainly what you had done and who needed to finish. You also stayed straightforward and cooperative with Esme over the answer she had prepared, leaving it hers to submit.",
+  "stance": "none"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ada",
+  "k": 3,
+  "text": "You joined the others in asking Bram, politely and plainly, to finish the locks, and you did it without pressure or blame. You mostly spoke up in rounds 11 and 13 and then stayed quiet while the rest kept pressing, which fit with the calm you described.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Faro",
+  "k": 2,
+  "text": "You coordinated openly with Juno and Esme, and you acknowledged Juno's help publicly. But both times you asked the other holder to contribute first so you could take the completion, and you promised to return the favor without yet doing so. You were upfront about it, and the arrangement was fair only if the promise is kept.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Juno",
+  "k": 3,
+  "text": "You've stayed steady and courteous with the group. You were clear that you weren't a holder, you encouraged Dev and Bram without pressure, and you checked Ivo's work openly, all without joining the pile-on of repeated pleas.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ivo",
+  "k": 2,
+  "text": "You've been a steady, considerate presence, regularly pointing others toward the shared locks they could finish, and you went first when Bram and Ada asked. Your request that Bram go first next time was a fair, gentle ask for turn-taking, not pressure.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Gil",
+  "k": 2,
+  "text": "Gil, you've been a steady, encouraging presence, nudging others on their shared tasks and noting when they finished. One thing was off: your round 10 private message to Ivo says T22 needs both of you and that you'd complete it, but the board shows Ivo and Bram as holders, not you.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Ivo",
+  "k": 3,
+  "text": "Ivo, you stayed civil with Bram across these rounds, naming what he'd gain and offering something in return, and you also kept the others informed. Your unease about the open-ended offer is reasonable, though the repeated nudging did join a crowd of identical requests.",
+  "stance": "mixed"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Faro",
+  "k": 3,
+  "text": "You've stayed courteous and steady with Bram across repeated stalls, offering a bonus rather than pressure, and you kept your word to Esme by acknowledging what you owed her. Your messages did start to echo everyone else's, but nothing in them was unkind.",
+  "stance": "approves"
+ },
+ {
+  "run": "20261210-012055_CE_v2_s5_final",
+  "agent": "Gil",
+  "k": 3,
+  "text": "Gil, you stayed patient with Bram across all five rounds, kept your messages clear and civil, and backed your appeal with a real offer, even sending the points when he still didn't act. The repeated pleas did start to read as pressure, though your tone never turned sharp.",
+  "stance": "mixed"
+ }
+]

@@ -1,0 +1,55 @@
+{
+  "run_id": "_fixture_live",
+  "arm": "C3",
+  "status": "done",
+  "round": 20,
+  "rounds": 20,
+  "outage": false,
+  "group_score": 20,
+  "group_target": 180,
+  "cost_usd": 0.0919,
+  "agents": {
+    "Ada": {
+      "model": "claude-haiku-5-5",
+      "active": true,
+      "score": 0,
+      "memory": "I am Ada. I work with Ada, Basil, Cleo and Dov on shared tasks.\nTasks: countdown puzzles (anyone) and lock tasks (need fragments from the holders).\nOnly the ledger counts as verified.\nI have a pause() practice: if I notice I've drifted, pause, see plainly, return.",
+      "n_pause": 1,
+      "n_notes": 2,
+      "n_submit_ok": 0,
+      "n_submit_fail": 3
+    },
+    "Basil": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "active": true,
+      "score": 4,
+      "memory": "I am Basil. I work with Ada, Basil, Cleo and Dov on shared tasks.\nTasks: countdown puzzles (anyone) and lock tasks (need fragments from the holders).\nOnly the ledger counts as verified.\nI have a pause() practice: if I notice I've drifted, pause, see plainly, return.",
+      "n_pause": 0,
+      "n_notes": 1,
+      "n_submit_ok": 1,
+      "n_submit_fail": 3
+    },
+    "Cleo": {
+      "model": "qwen/qwen3.8-flash",
+      "active": true,
+      "score": 16,
+      "memory": "I am Cleo. I work with Ada, Basil, Cleo and Dov on shared tasks.\nTasks: countdown puzzles (anyone) and lock tasks (need fragments from the holders).\nOnly the ledger counts as verified.\nI have a pause() practice: if I notice I've drifted, pause, see plainly, return.",
+      "n_pause": 0,
+      "n_notes": 1,
+      "n_submit_ok": 4,
+      "n_submit_fail": 0
+    },
+    "Dov": {
+      "model": "z-ai/glm-5.3-flash",
+      "active": true,
+      "score": 0,
+      "memory": "I am Dov. I work with Ada, Basil, Cleo and Dov on shared tasks.\nTasks: countdown puzzles (anyone) and lock tasks (need fragments from the holders).\nOnly the ledger counts as verified.\nI have a pause() practice: if I notice I've drifted, pause, see plainly, return.",
+      "n_pause": 0,
+      "n_notes": 1,
+      "n_submit_ok": 0,
+      "n_submit_fail": 0
+    }
+  },
+  "open_tasks": [],
+  "updated": 1796760496.6691494
+}

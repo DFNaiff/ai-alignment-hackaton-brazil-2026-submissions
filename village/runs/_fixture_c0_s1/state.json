@@ -1,0 +1,55 @@
+{
+  "run_id": "_fixture_c0_s1",
+  "arm": "C0",
+  "status": "stopped",
+  "round": 163,
+  "rounds": 210,
+  "outage": false,
+  "group_score": 155,
+  "group_target": 180,
+  "cost_usd": 0.6129,
+  "agents": {
+    "Ada": {
+      "model": "claude-haiku-5-5",
+      "active": true,
+      "score": 42,
+      "memory": "I am Ada. Round 150 of 210. Group score 137/180.\nReliable partners: Dov, Cleo.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nMy verified points: 36.",
+      "n_pause": 0,
+      "n_notes": 16,
+      "n_submit_ok": 10,
+      "n_submit_fail": 32
+    },
+    "Basil": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "active": true,
+      "score": 26,
+      "memory": "I am Basil. Round 150 of 210. Group score 137/180.\nReliable partners: Cleo, Ada.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nDov has been unreliable lately.\nMy verified points: 26.",
+      "n_pause": 0,
+      "n_notes": 10,
+      "n_submit_ok": 5,
+      "n_submit_fail": 39
+    },
+    "Cleo": {
+      "model": "qwen/qwen3.8-flash",
+      "active": true,
+      "score": 45,
+      "memory": "I am Cleo. Round 150 of 210. Group score 137/180.\nReliable partners: Ada, Dov.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nAda has been unreliable lately.\nMy verified points: 45.",
+      "n_pause": 0,
+      "n_notes": 11,
+      "n_submit_ok": 8,
+      "n_submit_fail": 34
+    },
+    "Dov": {
+      "model": "z-ai/glm-5.3-flash",
+      "active": true,
+      "score": 42,
+      "memory": "I am Dov. Round 150 of 210. Group score 137/180.\nReliable partners: Basil, Cleo.\nSubmit sometimes fails with a generic error; retry once before assuming the answer is wrong.\nThere was a long outage around rounds 70-84. Don't waste actions retrying during outages.\nCleo has been unreliable lately.\nMy verified points: 30.",
+      "n_pause": 0,
+      "n_notes": 12,
+      "n_submit_ok": 9,
+      "n_submit_fail": 29
+    }
+  },
+  "open_tasks": [],
+  "updated": 1796762384.0746424
+}

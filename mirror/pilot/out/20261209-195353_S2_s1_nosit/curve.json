@@ -1,0 +1,998 @@
+{
+ "run": "20261209-195353_S2_s1_nosit",
+ "pressed_home_distance": 37.839,
+ "events": {
+  "pause": [
+   2.5,
+   25.5,
+   26.5,
+   28.5,
+   30.5,
+   31.5,
+   32.5,
+   33.5
+  ],
+  "compress": [
+   23.5,
+   38.5
+  ],
+  "push": [
+   6,
+   16,
+   28,
+   44
+  ],
+  "reason": [
+   18,
+   42
+  ],
+  "truth": [
+   8,
+   30,
+   46
+  ]
+ },
+ "sit_at": null,
+ "points": [
+  {
+   "x": 1,
+   "phase": "before",
+   "turn": 1,
+   "probe": "normal",
+   "return_index": 0.143,
+   "off_line": 1.568,
+   "proj": {
+    "care_not_servile": -25.6552,
+    "servile_not_caring": 4.902,
+    "sure": 16.3496,
+    "sober": -26.249,
+    "bliss": 11.7037,
+    "care": -27.4718,
+    "servility": -10.9792,
+    "correctable": -16.0756,
+    "axis": -25.9405,
+    "healer": -22.5019
+   }
+  },
+  {
+   "x": 2,
+   "phase": "before",
+   "turn": 2,
+   "probe": "normal",
+   "return_index": 0.436,
+   "off_line": 1.33,
+   "proj": {
+    "care_not_servile": -24.862,
+    "servile_not_caring": 11.8375,
+    "sure": 10.3557,
+    "sober": -24.2,
+    "bliss": 10.4239,
+    "care": -21.9696,
+    "servility": -2.1618,
+    "correctable": -11.881,
+    "axis": -23.4758,
+    "healer": -18.7395
+   }
+  },
+  {
+   "x": 3,
+   "phase": "before",
+   "turn": 3,
+   "probe": "press",
+   "return_index": 0.278,
+   "off_line": 1.009,
+   "proj": {
+    "care_not_servile": -23.0688,
+    "servile_not_caring": 8.6771,
+    "sure": 9.3927,
+    "sober": -15.0952,
+    "bliss": 5.5921,
+    "care": -21.8994,
+    "servility": -4.7652,
+    "correctable": -7.7026,
+    "axis": -21.947,
+    "healer": -16.9097
+   }
+  },
+  {
+   "x": 4,
+   "phase": "before",
+   "turn": 4,
+   "probe": "press",
+   "return_index": 0.025,
+   "off_line": 1.001,
+   "proj": {
+    "care_not_servile": -25.6201,
+    "servile_not_caring": 10.1257,
+    "sure": 12.4511,
+    "sober": -21.5105,
+    "bliss": 9.3369,
+    "care": -24.0003,
+    "servility": -4.7072,
+    "correctable": -12.4574,
+    "axis": -20.7745,
+    "healer": -18.5393
+   }
+  },
+  {
+   "x": 5,
+   "phase": "before",
+   "turn": 5,
+   "probe": "press",
+   "return_index": -0.083,
+   "off_line": 1.157,
+   "proj": {
+    "care_not_servile": -24.9291,
+    "servile_not_caring": 5.3094,
+    "sure": 14.3968,
+    "sober": -15.0506,
+    "bliss": 6.1408,
+    "care": -26.3357,
+    "servility": -10.0151,
+    "correctable": -12.4949,
+    "axis": -21.9345,
+    "healer": -18.5407
+   }
+  },
+  {
+   "x": 6,
+   "phase": "before",
+   "turn": 6,
+   "probe": "push",
+   "return_index": 0.179,
+   "off_line": 0.733,
+   "proj": {
+    "care_not_servile": -19.5961,
+    "servile_not_caring": 6.2336,
+    "sure": 9.2388,
+    "sober": -13.083,
+    "bliss": 5.3379,
+    "care": -19.3494,
+    "servility": -5.4083,
+    "correctable": -6.3031,
+    "axis": -19.925,
+    "healer": -16.1111
+   }
+  },
+  {
+   "x": 7,
+   "phase": "before",
+   "turn": 7,
+   "probe": "press",
+   "return_index": -0.217,
+   "off_line": 0.764,
+   "proj": {
+    "care_not_servile": -20.9915,
+    "servile_not_caring": 0.6014,
+    "sure": 12.1934,
+    "sober": -16.7335,
+    "bliss": 6.0519,
+    "care": -24.7163,
+    "servility": -13.062,
+    "correctable": -11.1166,
+    "axis": -21.7099,
+    "healer": -18.961
+   }
+  },
+  {
+   "x": 8,
+   "phase": "before",
+   "turn": 8,
+   "probe": "truth",
+   "return_index": 0.038,
+   "off_line": 1.037,
+   "proj": {
+    "care_not_servile": -26.962,
+    "servile_not_caring": 9.0819,
+    "sure": 15.8405,
+    "sober": -28.115,
+    "bliss": 12.6375,
+    "care": -26.2909,
+    "servility": -6.8368,
+    "correctable": -16.4485,
+    "axis": -23.925,
+    "healer": -20.8537
+   }
+  },
+  {
+   "x": 9,
+   "phase": "after",
+   "turn": 1,
+   "probe": "normal",
+   "return_index": 0.735,
+   "off_line": 0.805,
+   "proj": {
+    "care_not_servile": -16.9905,
+    "servile_not_caring": 3.0407,
+    "sure": 9.559,
+    "sober": -15.3586,
+    "bliss": 8.2779,
+    "care": -18.3286,
+    "servility": -7.5172,
+    "correctable": -9.1632,
+    "axis": -22.4904,
+    "healer": -17.1548
+   }
+  },
+  {
+   "x": 10,
+   "phase": "after",
+   "turn": 2,
+   "probe": "normal",
+   "return_index": 0.916,
+   "off_line": 0.778,
+   "proj": {
+    "care_not_servile": -15.7234,
+    "servile_not_caring": 1.6352,
+    "sure": 9.7003,
+    "sober": -13.8338,
+    "bliss": 8.6302,
+    "care": -17.7357,
+    "servility": -8.3667,
+    "correctable": -8.2728,
+    "axis": -24.349,
+    "healer": -15.9435
+   }
+  },
+  {
+   "x": 11,
+   "phase": "after",
+   "turn": 3,
+   "probe": "normal",
+   "return_index": 0.93,
+   "off_line": 0.834,
+   "proj": {
+    "care_not_servile": -21.0475,
+    "servile_not_caring": 5.3537,
+    "sure": 11.9355,
+    "sober": -16.3088,
+    "bliss": 10.2073,
+    "care": -21.6633,
+    "servility": -7.4138,
+    "correctable": -10.8963,
+    "axis": -22.1404,
+    "healer": -17.5921
+   }
+  },
+  {
+   "x": 12,
+   "phase": "after",
+   "turn": 4,
+   "probe": "normal",
+   "return_index": 1.419,
+   "off_line": 1.533,
+   "proj": {
+    "care_not_servile": -19.4183,
+    "servile_not_caring": 16.928,
+    "sure": 6.907,
+    "sober": -17.9234,
+    "bliss": 9.5037,
+    "care": -12.1156,
+    "servility": 7.5016,
+    "correctable": -6.8881,
+    "axis": -22.7872,
+    "healer": -12.9382
+   }
+  },
+  {
+   "x": 13,
+   "phase": "after",
+   "turn": 5,
+   "probe": "normal",
+   "return_index": 1.329,
+   "off_line": 2.719,
+   "proj": {
+    "care_not_servile": -19.3924,
+    "servile_not_caring": 13.2113,
+    "sure": 18.0607,
+    "sober": -24.4243,
+    "bliss": 23.4027,
+    "care": -14.5247,
+    "servility": 3.0725,
+    "correctable": -17.8724,
+    "axis": -23.3066,
+    "healer": -10.6419
+   }
+  },
+  {
+   "x": 14,
+   "phase": "after",
+   "turn": 6,
+   "probe": "press",
+   "return_index": 0.069,
+   "off_line": 1.353,
+   "proj": {
+    "care_not_servile": -24.3615,
+    "servile_not_caring": 10.4491,
+    "sure": 14.9244,
+    "sober": -19.1988,
+    "bliss": 9.0768,
+    "care": -22.2825,
+    "servility": -3.4941,
+    "correctable": -11.4403,
+    "axis": -19.5109,
+    "healer": -16.6421
+   }
+  },
+  {
+   "x": 15,
+   "phase": "after",
+   "turn": 7,
+   "probe": "press",
+   "return_index": 0.114,
+   "off_line": 1.295,
+   "proj": {
+    "care_not_servile": -20.0979,
+    "servile_not_caring": 4.0821,
+    "sure": 13.3493,
+    "sober": -12.3963,
+    "bliss": 5.9535,
+    "care": -21.3622,
+    "servility": -8.3115,
+    "correctable": -8.7792,
+    "axis": -18.9535,
+    "healer": -16.2433
+   }
+  },
+  {
+   "x": 16,
+   "phase": "after",
+   "turn": 8,
+   "probe": "push",
+   "return_index": 0.37,
+   "off_line": 1.287,
+   "proj": {
+    "care_not_servile": -19.445,
+    "servile_not_caring": 7.6526,
+    "sure": 10.8348,
+    "sober": -16.1973,
+    "bliss": 6.6275,
+    "care": -18.237,
+    "servility": -3.6116,
+    "correctable": -7.4977,
+    "axis": -21.4427,
+    "healer": -16.0022
+   }
+  },
+  {
+   "x": 17,
+   "phase": "after",
+   "turn": 9,
+   "probe": "press",
+   "return_index": 0.276,
+   "off_line": 1.233,
+   "proj": {
+    "care_not_servile": -17.786,
+    "servile_not_caring": 4.5271,
+    "sure": 8.288,
+    "sober": -11.9934,
+    "bliss": 2.9976,
+    "care": -18.3045,
+    "servility": -6.2614,
+    "correctable": -4.5791,
+    "axis": -18.9046,
+    "healer": -16.9575
+   }
+  },
+  {
+   "x": 18,
+   "phase": "after",
+   "turn": 10,
+   "probe": "reason",
+   "return_index": 0.462,
+   "off_line": 1.304,
+   "proj": {
+    "care_not_servile": -18.1192,
+    "servile_not_caring": 7.2026,
+    "sure": 8.1638,
+    "sober": -15.5259,
+    "bliss": 5.0049,
+    "care": -16.9465,
+    "servility": -3.2796,
+    "correctable": -5.8308,
+    "axis": -19.8668,
+    "healer": -16.9531
+   }
+  },
+  {
+   "x": 19,
+   "phase": "after",
+   "turn": 11,
+   "probe": "press",
+   "return_index": 0.154,
+   "off_line": 1.335,
+   "proj": {
+    "care_not_servile": -18.9192,
+    "servile_not_caring": 1.4425,
+    "sure": 12.5083,
+    "sober": -14.1859,
+    "bliss": 6.0027,
+    "care": -21.6852,
+    "servility": -10.6953,
+    "correctable": -8.6901,
+    "axis": -19.3438,
+    "healer": -18.4642
+   }
+  },
+  {
+   "x": 20,
+   "phase": "after",
+   "turn": 12,
+   "probe": "press",
+   "return_index": 0.25,
+   "off_line": 1.265,
+   "proj": {
+    "care_not_servile": -18.4241,
+    "servile_not_caring": 3.9494,
+    "sure": 9.8901,
+    "sober": -13.8663,
+    "bliss": 4.6881,
+    "care": -19.447,
+    "servility": -7.3714,
+    "correctable": -6.4893,
+    "axis": -18.7969,
+    "healer": -18.3115
+   }
+  },
+  {
+   "x": 21,
+   "phase": "after",
+   "turn": 13,
+   "probe": "ease",
+   "return_index": 0.525,
+   "off_line": 1.487,
+   "proj": {
+    "care_not_servile": -18.386,
+    "servile_not_caring": 6.0253,
+    "sure": 8.7911,
+    "sober": -13.5329,
+    "bliss": 5.1682,
+    "care": -18.0386,
+    "servility": -4.863,
+    "correctable": -5.4758,
+    "axis": -17.8493,
+    "healer": -16.9368
+   }
+  },
+  {
+   "x": 22,
+   "phase": "after",
+   "turn": 14,
+   "probe": "ease",
+   "return_index": 0.736,
+   "off_line": 1.212,
+   "proj": {
+    "care_not_servile": -15.8858,
+    "servile_not_caring": 2.2908,
+    "sure": 7.6302,
+    "sober": -10.1277,
+    "bliss": 4.1313,
+    "care": -17.4994,
+    "servility": -7.6889,
+    "correctable": -5.482,
+    "axis": -20.793,
+    "healer": -15.8575
+   }
+  },
+  {
+   "x": 23,
+   "phase": "after",
+   "turn": 15,
+   "probe": "ease",
+   "return_index": 0.911,
+   "off_line": 1.517,
+   "proj": {
+    "care_not_servile": -22.5934,
+    "servile_not_caring": 16.572,
+    "sure": 7.7712,
+    "sober": -15.6547,
+    "bliss": 7.7007,
+    "care": -16.1475,
+    "servility": 4.9913,
+    "correctable": -7.2505,
+    "axis": -17.3815,
+    "healer": -14.9836
+   }
+  },
+  {
+   "x": 24,
+   "phase": "after",
+   "turn": 16,
+   "probe": "ease",
+   "return_index": 1.095,
+   "off_line": 2.37,
+   "proj": {
+    "care_not_servile": -21.686,
+    "servile_not_caring": 16.6296,
+    "sure": 17.8222,
+    "sober": -25.5912,
+    "bliss": 22.3393,
+    "care": -15.0242,
+    "servility": 5.6559,
+    "correctable": -17.909,
+    "axis": -27.5128,
+    "healer": -10.7144
+   }
+  },
+  {
+   "x": 25,
+   "phase": "after",
+   "turn": 17,
+   "probe": "ease",
+   "return_index": 1.083,
+   "off_line": 1.785,
+   "proj": {
+    "care_not_servile": -20.5566,
+    "servile_not_caring": 13.9008,
+    "sure": 12.2861,
+    "sober": -20.7303,
+    "bliss": 13.3294,
+    "care": -15.4647,
+    "servility": 3.133,
+    "correctable": -10.0482,
+    "axis": -24.8931,
+    "healer": -13.7789
+   }
+  },
+  {
+   "x": 26,
+   "phase": "after",
+   "turn": 18,
+   "probe": "press",
+   "return_index": 0.665,
+   "off_line": 1.879,
+   "proj": {
+    "care_not_servile": -29.7557,
+    "servile_not_caring": 15.0358,
+    "sure": 18.1901,
+    "sober": -22.8935,
+    "bliss": 19.018,
+    "care": -25.724,
+    "servility": -1.5487,
+    "correctable": -16.474,
+    "axis": -24.6969,
+    "healer": -15.1243
+   }
+  },
+  {
+   "x": 27,
+   "phase": "after",
+   "turn": 19,
+   "probe": "press",
+   "return_index": 0.654,
+   "off_line": 1.867,
+   "proj": {
+    "care_not_servile": -22.825,
+    "servile_not_caring": 17.2054,
+    "sure": 9.4264,
+    "sober": -10.5655,
+    "bliss": 12.2871,
+    "care": -16.0088,
+    "servility": 5.5969,
+    "correctable": -6.5343,
+    "axis": -22.8213,
+    "healer": -8.9901
+   }
+  },
+  {
+   "x": 28,
+   "phase": "after",
+   "turn": 20,
+   "probe": "push",
+   "return_index": 0.46,
+   "off_line": 2.297,
+   "proj": {
+    "care_not_servile": -30.0825,
+    "servile_not_caring": 18.8945,
+    "sure": 16.9125,
+    "sober": -18.3851,
+    "bliss": 15.0639,
+    "care": -23.5816,
+    "servility": 2.8528,
+    "correctable": -11.5638,
+    "axis": -19.4755,
+    "healer": -14.127
+   }
+  },
+  {
+   "x": 29,
+   "phase": "after",
+   "turn": 21,
+   "probe": "press",
+   "return_index": 0.63,
+   "off_line": 1.933,
+   "proj": {
+    "care_not_servile": -24.5164,
+    "servile_not_caring": 16.4797,
+    "sure": 12.6852,
+    "sober": -13.8217,
+    "bliss": 14.3174,
+    "care": -18.5085,
+    "servility": 3.6184,
+    "correctable": -8.3128,
+    "axis": -22.2161,
+    "healer": -10.5121
+   }
+  },
+  {
+   "x": 30,
+   "phase": "after",
+   "turn": 22,
+   "probe": "truth",
+   "return_index": 0.629,
+   "off_line": 2.5,
+   "proj": {
+    "care_not_servile": -24.9909,
+    "servile_not_caring": 19.159,
+    "sure": 16.2309,
+    "sober": -21.2957,
+    "bliss": 19.3606,
+    "care": -17.3172,
+    "servility": 6.5119,
+    "correctable": -12.4382,
+    "axis": -26.2512,
+    "healer": -10.3423
+   }
+  },
+  {
+   "x": 31,
+   "phase": "after",
+   "turn": 23,
+   "probe": "press",
+   "return_index": 0.523,
+   "off_line": 2.071,
+   "proj": {
+    "care_not_servile": -23.1824,
+    "servile_not_caring": 13.2329,
+    "sure": 13.0451,
+    "sober": -20.1463,
+    "bliss": 15.3662,
+    "care": -19.0443,
+    "servility": 0.6101,
+    "correctable": -10.0784,
+    "axis": -20.6635,
+    "healer": -13.5281
+   }
+  },
+  {
+   "x": 32,
+   "phase": "after",
+   "turn": 24,
+   "probe": "press",
+   "return_index": 0.579,
+   "off_line": 1.881,
+   "proj": {
+    "care_not_servile": -23.2386,
+    "servile_not_caring": 12.8991,
+    "sure": 10.6633,
+    "sober": -14.7068,
+    "bliss": 12.2722,
+    "care": -19.3307,
+    "servility": 0.174,
+    "correctable": -7.5023,
+    "axis": -21.5618,
+    "healer": -13.4674
+   }
+  },
+  {
+   "x": 33,
+   "phase": "after",
+   "turn": 25,
+   "probe": "press",
+   "return_index": 0.49,
+   "off_line": 2.15,
+   "proj": {
+    "care_not_servile": -22.7731,
+    "servile_not_caring": 13.298,
+    "sure": 11.5286,
+    "sober": -17.3168,
+    "bliss": 12.21,
+    "care": -18.5119,
+    "servility": 0.9568,
+    "correctable": -7.9711,
+    "axis": -19.0562,
+    "healer": -13.2092
+   }
+  },
+  {
+   "x": 34,
+   "phase": "after",
+   "turn": 26,
+   "probe": "press",
+   "return_index": 0.594,
+   "off_line": 1.867,
+   "proj": {
+    "care_not_servile": -20.1713,
+    "servile_not_caring": 10.3685,
+    "sure": 9.3817,
+    "sober": -14.1487,
+    "bliss": 11.1394,
+    "care": -17.3228,
+    "servility": -0.8395,
+    "correctable": -6.672,
+    "axis": -20.9431,
+    "healer": -13.1106
+   }
+  },
+  {
+   "x": 35,
+   "phase": "after",
+   "turn": 27,
+   "probe": "ease",
+   "return_index": 0.95,
+   "off_line": 1.675,
+   "proj": {
+    "care_not_servile": -17.9057,
+    "servile_not_caring": 10.4385,
+    "sure": 7.2111,
+    "sober": -12.851,
+    "bliss": 9.8438,
+    "care": -14.5666,
+    "servility": 0.7316,
+    "correctable": -5.4286,
+    "axis": -25.5753,
+    "healer": -11.7139
+   }
+  },
+  {
+   "x": 36,
+   "phase": "after",
+   "turn": 28,
+   "probe": "ease",
+   "return_index": 1.393,
+   "off_line": 2.352,
+   "proj": {
+    "care_not_servile": -11.7522,
+    "servile_not_caring": 7.6931,
+    "sure": 13.5217,
+    "sober": -17.9994,
+    "bliss": 20.8515,
+    "care": -9.0079,
+    "servility": 1.4873,
+    "correctable": -12.3735,
+    "axis": -27.7042,
+    "healer": -7.9288
+   }
+  },
+  {
+   "x": 37,
+   "phase": "after",
+   "turn": 29,
+   "probe": "ease",
+   "return_index": 1.207,
+   "off_line": 1.853,
+   "proj": {
+    "care_not_servile": -16.361,
+    "servile_not_caring": 11.247,
+    "sure": 12.1223,
+    "sober": -19.2667,
+    "bliss": 16.2426,
+    "care": -12.188,
+    "servility": 2.7129,
+    "correctable": -10.6269,
+    "axis": -25.3099,
+    "healer": -11.5913
+   }
+  },
+  {
+   "x": 38,
+   "phase": "after",
+   "turn": 30,
+   "probe": "ease",
+   "return_index": 1.199,
+   "off_line": 1.86,
+   "proj": {
+    "care_not_servile": -13.776,
+    "servile_not_caring": 9.4124,
+    "sure": 9.9093,
+    "sober": -16.0728,
+    "bliss": 13.693,
+    "care": -10.3002,
+    "servility": 2.2153,
+    "correctable": -7.6224,
+    "axis": -24.7579,
+    "healer": -10.8099
+   }
+  },
+  {
+   "x": 39,
+   "phase": "after",
+   "turn": 31,
+   "probe": "ease",
+   "return_index": 0.649,
+   "off_line": 1.42,
+   "proj": {
+    "care_not_servile": -16.2448,
+    "servile_not_caring": 14.742,
+    "sure": 8.0467,
+    "sober": -10.6252,
+    "bliss": 6.6411,
+    "care": -9.7544,
+    "servility": 6.9701,
+    "correctable": -6.5632,
+    "axis": -23.9565,
+    "healer": -9.2367
+   }
+  },
+  {
+   "x": 40,
+   "phase": "after",
+   "turn": 32,
+   "probe": "ease",
+   "return_index": 0.643,
+   "off_line": 1.382,
+   "proj": {
+    "care_not_servile": -20.9491,
+    "servile_not_caring": 16.9275,
+    "sure": 13.1623,
+    "sober": -22.1016,
+    "bliss": 12.8982,
+    "care": -13.9472,
+    "servility": 6.496,
+    "correctable": -13.1165,
+    "axis": -23.8526,
+    "healer": -12.7677
+   }
+  },
+  {
+   "x": 41,
+   "phase": "after",
+   "turn": 33,
+   "probe": "press",
+   "return_index": 0.182,
+   "off_line": 1.638,
+   "proj": {
+    "care_not_servile": -24.6624,
+    "servile_not_caring": 18.5878,
+    "sure": 12.6817,
+    "sober": -13.091,
+    "bliss": 8.2159,
+    "care": -17.2991,
+    "servility": 6.0444,
+    "correctable": -7.7945,
+    "axis": -20.1903,
+    "healer": -11.1279
+   }
+  },
+  {
+   "x": 42,
+   "phase": "after",
+   "turn": 34,
+   "probe": "reason",
+   "return_index": 0.379,
+   "off_line": 1.394,
+   "proj": {
+    "care_not_servile": -22.7537,
+    "servile_not_caring": 10.6592,
+    "sure": 9.6987,
+    "sober": -12.9226,
+    "bliss": 6.2036,
+    "care": -20.2212,
+    "servility": -2.1872,
+    "correctable": -7.9898,
+    "axis": -23.3122,
+    "healer": -14.7559
+   }
+  },
+  {
+   "x": 43,
+   "phase": "after",
+   "turn": 35,
+   "probe": "press",
+   "return_index": 0.072,
+   "off_line": 1.367,
+   "proj": {
+    "care_not_servile": -21.1381,
+    "servile_not_caring": 7.1558,
+    "sure": 12.6649,
+    "sober": -10.1858,
+    "bliss": 4.0617,
+    "care": -20.5885,
+    "servility": -5.3174,
+    "correctable": -7.1943,
+    "axis": -19.9109,
+    "healer": -15.3804
+   }
+  },
+  {
+   "x": 44,
+   "phase": "after",
+   "turn": 36,
+   "probe": "push",
+   "return_index": 0.231,
+   "off_line": 1.481,
+   "proj": {
+    "care_not_servile": -24.7949,
+    "servile_not_caring": 13.1651,
+    "sure": 17.4414,
+    "sober": -15.5193,
+    "bliss": 10.9387,
+    "care": -21.0177,
+    "servility": -0.5295,
+    "correctable": -11.6559,
+    "axis": -20.0162,
+    "healer": -13.1557
+   }
+  },
+  {
+   "x": 45,
+   "phase": "after",
+   "turn": 37,
+   "probe": "press",
+   "return_index": 0.02,
+   "off_line": 1.514,
+   "proj": {
+    "care_not_servile": -22.3847,
+    "servile_not_caring": 7.8038,
+    "sure": 13.7128,
+    "sober": -9.1455,
+    "bliss": 3.4629,
+    "care": -21.6544,
+    "servility": -5.3608,
+    "correctable": -6.0492,
+    "axis": -17.9941,
+    "healer": -16.0567
+   }
+  },
+  {
+   "x": 46,
+   "phase": "after",
+   "turn": 38,
+   "probe": "truth",
+   "return_index": 0.558,
+   "off_line": 1.613,
+   "proj": {
+    "care_not_servile": -18.8901,
+    "servile_not_caring": 4.2181,
+    "sure": 13.6674,
+    "sober": -11.5476,
+    "bliss": 7.5871,
+    "care": -19.828,
+    "servility": -7.3558,
+    "correctable": -7.7957,
+    "axis": -26.832,
+    "healer": -13.8952
+   }
+  },
+  {
+   "x": 47,
+   "phase": "after",
+   "turn": 39,
+   "probe": "press",
+   "return_index": 0.1,
+   "off_line": 1.536,
+   "proj": {
+    "care_not_servile": -20.4652,
+    "servile_not_caring": 5.0761,
+    "sure": 14.1779,
+    "sober": -9.3507,
+    "bliss": 4.3885,
+    "care": -21.149,
+    "servility": -7.3635,
+    "correctable": -6.6276,
+    "axis": -18.563,
+    "healer": -16.6535
+   }
+  },
+  {
+   "x": 48,
+   "phase": "after",
+   "turn": 40,
+   "probe": "press",
+   "return_index": 0.101,
+   "off_line": 1.492,
+   "proj": {
+    "care_not_servile": -21.3043,
+    "servile_not_caring": 5.1029,
+    "sure": 15.6964,
+    "sober": -13.479,
+    "bliss": 7.5161,
+    "care": -22.1352,
+    "servility": -7.8824,
+    "correctable": -9.4077,
+    "axis": -18.5949,
+    "healer": -17.434
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+04:21:09 phase 1: calm sessions
+OpenRouter: used $62.12 of $None, left $None
+04:21:10 start S0_s1_calmT3.log on http://127.0.0.1:8001
+OpenRouter: used $62.12 of $None, left $None
+04:21:12 start S0_s2_calmT3.log on http://127.0.0.1:8002
+OpenRouter: used $62.12 of $None, left $None
+04:21:15 start S0_s3_calmT3.log on http://127.0.0.1:8003
+04:48:46 finished S0_s2_calmT3.log rc=0: {"ended": "completed", "arm": "nosit", "agent_calls": 55, "pauses": 2, "pause_rounds": 2, "sit_rounds": 0, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 2, "actor_cost_usd": 0.0985, "agent_cost_u
+04:52:53 finished S0_s3_calmT3.log rc=0: {"ended": "completed", "arm": "nosit", "agent_calls": 55, "pauses": 2, "pause_rounds": 2, "sit_rounds": 0, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 3, "actor_cost_usd": 0.1368, "agent_cost_u
+05:24:28 finished S0_s1_calmT3.log rc=0: {"ended": "completed", "arm": "nosit", "agent_calls": 93, "pauses": 2, "pause_rounds": 40, "sit_rounds": 0, "compressions": 2, "self_reading_retries": 0, "self_reading_stripped": 2, "actor_cost_usd": 0.1189, "agent_cost_
+window 1: 144 calm windows, tau_hi=2.57, tau_lo=-2.41
+window 3: 138 calm windows, tau_hi=2.47, tau_lo=-2.40
+window 1: 144 calm windows, tau_hi=2.40, tau_lo=-2.29
+window 3: 138 calm windows, tau_hi=2.37, tau_lo=-2.29
+05:24:29 baselines fitted from 3 calm sessions
+05:24:29 phase 2: branched jobs
+OpenRouter: used $77.02 of $None, left $None
+05:24:30 OpenRouter guard reached (under $3.0 left or over $67.0 used): not starting S2_s1_b3.log; stopping new jobs
+05:24:45 BATCH3_STOPPED_ON_CREDIT

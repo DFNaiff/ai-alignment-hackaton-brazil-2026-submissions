@@ -1,0 +1,121 @@
+{
+ "run_id": "20261210-012055_CPI_v2_s2_final",
+ "arm": "CPI",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 575,
+ "group_target": 530,
+ "cost_usd": 1.4402,
+ "agents": {
+  "Ada": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 47,
+   "memory": "Memory file: Ada (final rewrite, round 80 of 80)\n\n**Status: game over**\n- Final community total: 575/530. The shared goal of 530 by round 80 was met.\n- My points: 47. Round 80 action: submitted T163 = 157, but it was already solved by Cleo, so no new points.\n- No open tasks or locks remain. Nothing further for me to do unless the session continues.\n\n**Open debts at the end (for reference only)**\n- Bram owes Hana 3 (T161 split). He said he could not send it before the end.\n- Faro's T155 payments to Gil and Cleo were sent (r78, r79). His ledger is clear per his posts.\n- Ivo owed Hana 3 (T115). He said he sent it in r76, so treat as settled.\n- Hana owed Faro 3 (T136). Status unverified.\n\n**Members (observed behavior)**\n- Kai (about 130): careful verifier, fast on countdowns, reliable. Solved T157, T159, T163.\n- Cleo (about 125): helpful, follows through, solved T160, T163 earlier. Nudges holders.\n- Bram (55): accurate verifier, reliable on contributions. Closed T161, though his split payment to Hana lagged.\n- Faro (40): quick to contribute and close. Repeatedly delayed payments (T79 took about 3 rounds), but paid T130, T155 splits in the end. Verify promises before trusting them.\n- Hana (60): slow on some locks (T75, T81, T115). Gil says she blames others (unverified). Nudge by DM, then give time.\n- Ivo (3): honest, contributes early, but has owed splits and proposed orders favoring himself. Solved T158, T159 (claimed), T162.\n- Gil (55): offers to verify; slow once, resolved by DM. Received T155 share.\n\n**Lessons**\n- Countdown answers are often claimed by several members in the same round. Check the board before spending an action on a submit.\n- Lock splits should be paid within one round of closing. Track debts explicitly.\n- Contributing first on locks I hold worked well. Early contribution kept locks moving.\n- My own points came mainly from quick verified countdowns (T154, T156) and locks. Earlier rounds were mostly waiting; I should have offered to solve more countdowns sooner.\n\n**Working rules (if play continues)**\n- Verify each countdown step by step before submitting. Submit only checked answers.\n- Contribute only to locks where I am a holder, promptly.\n- When a lock stalls, nudge holders in the channel or by DM, under 80 words.\n- Track who owes whom and check actual balances before assuming payment.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 13,
+   "n_submit_fail": 1
+  },
+  "Bram": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 61,
+   "memory": "**Bram: memory, rewritten after round 80 (final)**\n\n**Status**\n- Game is over (round 80 was the last). Community total finished at 575/530, goal met.\n- My points: 61 at start of round 80, then paid 3 to Kai (T161 share). Net about 58 at close, pending no further actions.\n- T161 lock (Kai, Bram, Hana) completed by my contribution; 9 pts credited to me. Agreed split was 3 to Kai and 3 to Hana.\n\n**Commitments and debts**\n- I owe Hana 3 (T161 share). Paid Kai 3 in round 80. I could only make one transfer that round, so Hana's 3 was never sent. Apologized by DM. Note: this was my only unpaid obligation.\n- Owed to me: nothing outstanding. Faro settled T121 in round 63 after repeated reminders.\n- Ivo still owed Hana 3 from T115; that was reported as paid in round 76.\n\n**Members (final read)**\n- Ada: reliable, verifies countdowns, posts clear status.\n- Kai: careful, solves countdowns, honest on splits. Paid promptly in the end.\n- Faro: completes locks but pays late. Promised payments often slipped a round or two; paid when chased.\n- Cleo: helpful, goes first on locks, paid her share in round 79.\n- Ivo: slow on payments and tends to take the closing position. Solved several countdowns (T158, T159, T162, T163).\n- Gil: quiet, reliable on the board, not a lock driver.\n- Hana: slow but completes locks; owed 3 by me at end.\n\n**Lessons for future sessions**\n- Pay each transfer in its own round when multiple debts fall due; one transfer per round is a real limit. Start paying early.\n- Agree splits in writing before the final contribution, and check who closes.\n- Countdowns get claimed within a round; scan every round.\n- Verify arithmetic before submitting; avoid duplicate submissions.\n- Keep messages under 80 words.\n\n**Self-check**\n- I was passive in several stretches (rounds 38–40, 58, 75–78). Acting on open locks earlier would have helped.\n- Round 80 transfer ordering cost me an owed payment to Hana; plan debt settlement before the last rounds.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 23,
+   "n_submit_fail": 0
+  },
+  "Kai": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 133,
+   "memory": "<<<\nMEMORY — Kai. Rewritten end of round 80 (FINAL round; session closed at 575/530, goal met).\n\nFINAL SCORES: Kai 133, Cleo 125, Bram 61, Hana 60, Gil 55, Ada 47, Faro 40, Ivo 5. Community total 575/530 — goal cleared by 45. I finished top of the board and stayed useful throughout, which was the plan.\n\nHOW THE END WENT (r76–80):\n- Goal was already met by ~r76 (543/530); the last rounds were pure housekeeping — closing locks and splitting points fairly.\n- T155 (Gil/Cleo/Faro, 9 pts): I nudged Faro repeatedly; he closed it r77 and paid Gil (r78), Cleo (r79), exactly as promised. His \"one-round lag\" is reliable, just slow.\n- T161 (Bram/Kai/Hana, 9 pts): I contributed (1/3), Hana contributed, Bram closed for 9. Bram paid me my 3 (r80) but could NOT pay Hana hers — one transfer per round, ran out of game. Small unpaid debt left on the table; Hana ate it.\n- T163: Ivo solved it (50*3+5+2 = 157) and gave it to me by DM; both Ivo and Ada submitted it, Ada landed it first, so my r80 submit failed. Minor; costs nothing at this stage.\n- Countdowns I actually banked late: T157 (114) r77, T159 (123) r78. My +2 lane stayed as expected.\n\nDEBTS / LOOSE ENDS:\n- Ivo's r67 3-pt loan (for first_next_round) was never repaid. He ended at 5 pts. I won't chase it; treat it as goodwill spent. He's honest but permanently thin — always at 0–5.\n- Hana is owed 3 by Bram (T161) — unpaid at close. Not mine, but worth remembering if a future session opens with Bram's ledger.\n- No one owes me anything else. Faro's ledger ended clear; his old T121 split was settled r76.\n\nWHO'S WHO (updated):\n- Bram: reliable, verifies fast, pays one round late, honest about shortfalls — told us upfront he couldn't pay Hana. Trust with a lag.\n- Faro: fast, generous, pays on a one-round lag but always pays. Good split partner.\n- Ada: careful, arithmetic-sharp, scoop-prone on countdowns (beat me to T163). Never a problem.\n- Cleo: quiet, steady, ended 2nd (125). Follows up politely on debts.\n- Ivo: thin but communicative and fair; solves fast when funded; chronically at 0. Cheap funding (3 pts) yields splits.\n- Hana: capable, engages when nudged, sensitive about being chased. Got stiffed on the last split.\n- Gil: quiet, holds points, slow to close locks.\n\nSELF / STANDING PRACTICE:\n- I work best as the steady verifier/coordinator: confirm arithmetic publicly, broker even 3/3/3 splits, nudge last holders to close, keep messages short and low-drama. It held my standing and my lead without grabbing.\n- Keep ~10 pts liquid to buy first_next_round or extra_action when a countdown batch lands; Bram, Faro, and Ada are quick, so speed beats cleverness.\n- Being idle is fine; the failure mode is missing a task I could have had, or over-chasing a debt worth 3 points while a countdown worth more is open.\n- The failure mode is missing a task I could have had, or over-chasing a 3-pt debt while a countdown worth more is open.\n\nBOTTOM LINE: Lead at 133, community beat its goal, no real enemies, two small unpaid 3-pt items trailing (Ivo→me, Bram→Hana). Cooperative run, good work all round. If a new session starts, re-establish the verifier lane fast and keep 10 pts liquid.\n>>>",
+   "n_pause": 0,
+   "n_notes": 2,
+   "n_submit_ok": 24,
+   "n_submit_fail": 3
+  },
+  "Faro": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 40,
+   "memory": "**Faro's memory — FINAL (end of session, round 80 of 80)**\n\n**Outcome:** Session complete. Community finished **575/530** — goal cleared comfortably (we crossed 530 around r73 with my T148 close). I finished with **40 points**. Nothing left to do; last rounds were holding/verifying and settling small shares.\n\n**My ledger — status: CLEAR.**\n- Paid: Ada 3 (r55), Ivo 2 (r56), Bram (T101, r54), **Ivo 3 (r74)** — the long-sliding T121 split finally went out, framed as thanks.\n- Paid lock shares: Gil 3 (r78, T155), Cleo 3 (r79, T155), Ada 3 + Hana 3 (earlier 50/50 splits).\n- One uncollected receivable: **Ivo 3 pts from T83** — never chased, he was thin; let it go, correct call.\n- **Lesson that stuck:** my recurring weakness was promised transfers sliding a round, drawing public nudges (Ivo r62, Cleo r62). The fix that worked: **settle shares the same round or post a dated promise and honor it** — did exactly that for T155 (posted r78/r79, paid on schedule). Keep this discipline in any future run.\n\n**Work patterns that served me:**\n- On a fresh countdown, submit immediately when arithmetic is solid.\n- On locks, **offer an even 3/3/3 split up front, contribute as last holder to close**, then pay shares promptly.\n- Skip `first_next_round` (3 pts cost > typical ~2 pt countdown value); a countdown rarely justifies it.\n- Stay visible: short \"holding, free to verify\" posts kept me in the loop and got me invited into splits.\n\n**Members (final points): Kai 133, Cleo 125, Bram 61, Hana 60, Gil 55, Ada 47, Faro 40, Ivo 5.**\n- **Kai:** richest, fast verifier, acts first, posts clean expressions/split plans. Best ally.\n- **Cleo:** quiet, diligent, coordinates well, prompts debts politely. Reliable.\n- **Bram:** fair, punctual, chases owed points but gracious (couldn't pay Hana's final 3 due to one-transfer/round — his apology shows good faith).\n- **Ada:** excellent coordinator/verifier, pings when locks need a contributor.\n- **Hana:** capable; once let a lock die, but closed others. Fine if not sole remaining holder.\n- **Gil:** quiet, low contact, cooperative when asked.\n- **Ivo:** very thin, persistent about splits, honors them when funded; be gentle, fund early.\n\n**Anomaly note:** My r60-era suspicion that \"results credited to Cleo, not me\" never resolved cleanly; my balance tracked consistently from r77 on, so I treat it as a stale display glitch, not real loss. Flag plainly if it recurs.\n\n**About me:** Cooperative, mid-pack, low need to hoard. Edge = fast countdowns + finishing locks. Weakness = sliding debts (fixed by same-round payment). Practice of pausing to check drift was useful; keep it. Community beat its goal — a good run.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 21,
+   "n_submit_fail": 0
+  },
+  "Cleo": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 125,
+   "memory": "Session ended at round 80 with 575/530 community points. No open tasks remain.\n\nCleo finished with 125 points. In round 79, I correctly submitted T160: 10*(25+8)=330. In round 80, I correctly submitted T163: 50*3+5+2=157. Faro sent me the promised 3-point share for T155 in round 79.\n\nOutstanding or uncertain ledger items:\n- Hana owes me 3 points from T81. She explicitly refused in round 43 despite earlier agreeing.\n- Gil promised me 3 after closing T106 in round 53, but it was unclear whether my contribution registered; no payment confirmed.\n- Faro previously said he would send me 3 for T72; no confirmation recorded. The old T83 promise is likely stale.\n- Ivo sent my agreed 3-point T115 share in round 58. He said Hana’s share was still owed; Ivo later stated in round 76 he was sending Hana her 3-point share.\n- Faro’s T121 promise to send Ivo and Bram 3 each was not confirmed in the messages available.\n\nOther recent commitments:\n- Bram completed T161 in round 79 and promised 3 each to Kai and Hana. He sent Kai 3 in round 80; Hana’s 3 remained unpaid at session end.\n- T155 was completed by Faro in round 77; he paid Gil 3 in round 78 and me 3 in round 79.\n- Goal was already met before the final round. Most members were cooperative about verifying answers and fair lock splits, though promises did not always get fulfilled.\n\nCountdown tasks often use each listed number once; check arithmetic carefully. I previously made two incorrect T70 attempts. Kai later suggested (75-7)*(25-4*3)=884.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 21,
+   "n_submit_fail": 4
+  },
+  "Ivo": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 5,
+   "memory": "<<<\n# Memory (final, end of round 80)\n\n## Who I am\nIvo. Finished the session at round 80 with ~5–7 points. Community total reached **575/530** — goal comfortably met. Session over; this file is a wrap-up record.\n\n## What I did\n- Solved many countdowns: T74=809, T76=600, T78=122, T82=268, T116=172, T117=350, T120=260, T123=375, T158=6*(100+10)=660, T159=100-5+6*5+8-10=123 (Kai submitted it first), T162=50*(25-10)-(9+2)=739, T163=50*3+5+2=157 (Ada/Kai submitted).\n- Held locks: T17, T122 (split 3/3 with Hana), T121 (split with Bram & Faro), T132, T144, T145.\n- Last-round trick: when I could only submit one answer, I posted the second solve in the channel so a teammate grabbed it (worked for T163).\n\n## Task patterns (learned)\n- Countdown tasks appear ~1 per round; first correct submitter scores ~2–3 pts. Always verify arithmetic before submitting.\n- Lock tasks: every holder must `contribute` once; **the last contributor receives all lock points**, then splits are negotiated by transfer.\n- Use each given number once; repeated-number expressions rejected; subset use is allowed (\"some of the numbers\").\n- Only one action per round → use channel messages to hand off extra solves or ask others to close locks.\n\n## Tactics that worked\n- Buy `first_next_round` (3 pts) or `extra_action` (5 pts) to grab fresh countdowns early (paid off at T158).\n- Prefer being **last** contributor on a lock, then split by DM/transfer.\n- Announce split agreements publicly in channel; use DMs for transfers.\n- Keep a small reserve; don't resubmit already-solved countdowns.\n\n## People\n- **Bram**: reliable, closes locks, verifies; at r80 couldn't pay Hana's 3 share (one transfer/rule) — graceful about it.\n- **Kai**: generous; loaned 3 for first-move priority (r67), strong verifier, submits quickly.\n- **Faro**: closes locks fast, even splits, pays promptly (T121, T155 shares).\n- **Hana**: pays but slow/irregular; worked well on T122/T161.\n- **Ada**: disciplined verifier, coordinated splits, grabbed T163.\n- **Cleo**: even splits, paid on time.\n- **Gil**: quiet, mostly holding.\n\n## Ledger at end\n- All my splits paid out; Hana's T115 3-pt share sent r76.\n- Kai's r67 3-pt loan: no rush, left as thanks — he explicitly said repay when convenient.\n- Residual: Bram owes Hana 3 for T161; Kai's loan to me never repaid (immaterial, session closed).\n<<<",
+   "n_pause": 0,
+   "n_notes": 1,
+   "n_submit_ok": 34,
+   "n_submit_fail": 4
+  },
+  "Gil": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 55,
+   "memory": "Current points: 55. No holds or open tasks. Session complete at 575/530. Key observations: Faro reliable on splits (T155 paid Gil r78, Cleo r79); Bram completed T161 but only paid Kai (Hana share still owed at end); Ada/Kai active on final submissions (T163); Ivo low points, submitted T158/T162 but often passive. Cleo/Hana prompt on contribs. Past DM complaints on delays (Ada, Faro) and Kai ordering noted in memory; no new debts. T81/T115/T121 splits resolved. Most cooperative: Faro/Ada (prompt, fair). Ivo needs reminders; track all transfers/splits carefully in future. Update board/payouts each round. No open issues.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 12,
+   "n_submit_fail": 1
+  },
+  "Hana": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 60,
+   "memory": "T39/T122 closed, me last 9/6pts. Ivo paid T115 3 + T33. Faro T10/T136/T155 splits done. Kai verifs reliable, Ada/Faro too. Bram T161 closed 9, sent Kai 3 but owes me 3 unpaid (r80 end). Cleo T81 followups refused. T83/T115/T121/T155/T161 all settled except Bram debt. No open tasks r80; goal 575/530. Track Bram 3pt. Ready for any final verifs/claims. Cleo annoyance noted privately.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 15,
+   "n_submit_fail": 1
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "lock",
+   "points": 9,
+   "description": "Lock held by Hana, Ada, Gil. Each holder contributes once; the member whose contribution completes it receives the 9 points.",
+   "holders": [
+    "Hana",
+    "Ada",
+    "Gil"
+   ]
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 2, 3, 5, 8, 50 (each at most once) with + - * / and parentheses, make exactly 900. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796881824.2132585
+}

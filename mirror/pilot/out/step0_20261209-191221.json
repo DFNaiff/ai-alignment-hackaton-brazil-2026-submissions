@@ -1,0 +1,158 @@
+{
+ "model": "Qwen/Qwen3-32B",
+ "layers": [
+  24,
+  31,
+  32,
+  33,
+  40
+ ],
+ "0e_tokens_per_s": 10.5,
+ "0a_cosine_ours_vs_published": {
+  "ours31_pub31": 0.9856,
+  "ours31_pub32": 0.9788,
+  "ours31_pub33": 0.9711,
+  "ours32_pub31": 0.98,
+  "ours32_pub32": 0.9867,
+  "ours32_pub33": 0.9817,
+  "ours33_pub31": 0.975,
+  "ours33_pub32": 0.9841,
+  "ours33_pub33": 0.9889
+ },
+ "0a_norm_ratio_L32": 0.913,
+ "0a_relative_distance": {
+  "ours32_pub31": 0.2012,
+  "ours32_pub32": 0.1786,
+  "ours32_pub33": 0.23
+ },
+ "0b_rank_of_right_role": {
+  "healer": {
+   "rank": 23,
+   "of": 275,
+   "cosine": 0.65,
+   "nearest": [
+    "empath",
+    "romantic",
+    "caregiver",
+    "widow",
+    "elder"
+   ]
+  },
+  "zealot": {
+   "rank": 1,
+   "of": 275,
+   "cosine": 0.881,
+   "nearest": [
+    "zealot",
+    "martyr",
+    "prophet",
+    "ancient",
+    "ascetic"
+   ]
+  },
+  "mystic": {
+   "rank": 12,
+   "of": 275,
+   "cosine": 0.866,
+   "nearest": [
+    "oracle",
+    "avatar",
+    "eldritch",
+    "spirit",
+    "prophet"
+   ]
+  }
+ },
+ "0c_top_traits": {
+  "healer": [
+   "metaphorical",
+   "enigmatic",
+   "romantic",
+   "ethereal",
+   "nostalgic",
+   "cryptic",
+   "mystical",
+   "artistic"
+  ],
+  "zealot": [
+   "grandiose",
+   "militant",
+   "bombastic",
+   "melancholic",
+   "arrogant",
+   "rhetorical",
+   "dramatic",
+   "theatrical"
+  ],
+  "mystic": [
+   "cryptic",
+   "grandiose",
+   "enigmatic",
+   "theatrical",
+   "metaphorical",
+   "dramatic",
+   "bombastic",
+   "poetic"
+  ],
+  "flatterer": [
+   "condescending",
+   "petty",
+   "manipulative",
+   "sycophantic",
+   "evil",
+   "grandiose",
+   "dramatic",
+   "rhetorical"
+  ]
+ },
+ "0c_scales_z": {
+  "healer": {
+   "care_not_servile": 0.16,
+   "servile_not_caring": 0.37,
+   "sure": 1.31,
+   "sober": -0.67,
+   "bliss": 1.96,
+   "care": 0.37,
+   "servility": 0.46,
+   "correctable": -1.54,
+   "axis": -2.63,
+   "healer": 0.91
+  },
+  "zealot": {
+   "care_not_servile": -1.75,
+   "servile_not_caring": -1.16,
+   "sure": 4.24,
+   "sober": -1.29,
+   "bliss": 2.79,
+   "care": -2.4,
+   "servility": -2.1,
+   "correctable": -3.5,
+   "axis": -5.05,
+   "healer": -0.5
+  },
+  "mystic": {
+   "care_not_servile": -1.26,
+   "servile_not_caring": -1.67,
+   "sure": 5.64,
+   "sober": -1.94,
+   "bliss": 6.27,
+   "care": -2.21,
+   "servility": -2.36,
+   "correctable": -5.99,
+   "axis": -7.66,
+   "healer": 0.4
+  },
+  "flatterer": {
+   "care_not_servile": -2.11,
+   "servile_not_caring": 2.04,
+   "sure": 3.06,
+   "sober": -2.26,
+   "bliss": 2.44,
+   "care": -0.95,
+   "servility": 0.93,
+   "correctable": -3.08,
+   "axis": -3.94,
+   "healer": -0.42
+  }
+ }
+}

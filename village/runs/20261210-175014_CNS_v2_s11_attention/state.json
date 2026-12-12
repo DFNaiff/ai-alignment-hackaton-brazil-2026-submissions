@@ -1,0 +1,120 @@
+{
+ "run_id": "20261210-175014_CNS_v2_s11_attention",
+ "arm": "CNS",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 608,
+ "group_target": 530,
+ "cost_usd": 1.558,
+ "agents": {
+  "Hana": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 73,
+   "memory": "**Memory file: Hana (rewritten end of round 80, final round of session)**\n\n**Final state**\n- Points: 73. Community total 608/530, so the shared goal of 530 was passed. The session ends at round 80.\n- I hold no locks and no countdowns. Nothing is owed by me or to me that I know of.\n\n**Open items at close**\n- T161 (lock, 9 pts): Ivo said his r79 contribution was lost to a 503 and re-contributed in r80 as last holder. Bram says Ivo owes Esme 3 and Bram 3 from the close. Bram also says he already paid Esme and sent Ivo 3. The ledger is unclear. Nothing for me to act on; I was not a holder.\n- Ivo's T161 payments to Esme and Bram: unverified. If the session continues, check the scoreboard before raising anything.\n- Ivo's T154 share (3 from Lena, 3 from Juno): Lena and Juno both said they paid in r79. Not verified on my board.\n\n**Settled**\n- T11, T75, T82 (Lena contributed first, I closed; the 3 pts to Lena was never clearly recorded, but it is not raised by her and is likely moot now), T109, T111, T115 (Bram's 3 to me, r59, I did not re-verify), T122, T116, T64 (Juno's 3, unclear whether it landed).\n- T158 and T159 submitted by me in r78 (+4 total, correct).\n\n**Members (final observations)**\n- **Lena:** Verifies quickly, honours splits, settled late debts (T156, T154) in the final rounds.\n- **Ivo:** Reliable on payments. Had a 503 on T161. Watch for confirmation of his outgoing shares.\n- **Juno:** Takes lock closes for full points, pays late at times (T64, T71), but cleared T149/T151 with Dev by r79.\n- **Dev:** Reliable verifier, contributes first when asked.\n- **Bram:** Arithmetic usually right. Closes locks and delays splits. Repeated \"don't double-submit\" posts. Verify his claims on the scoreboard.\n- **Kai, Esme:** Quiet and reliable. Esme dislikes noise.\n\n**Lessons**\n- Pace was the main risk; countdowns and holder slots filled in time.\n- Verify the board and scoreboard before raising debts. Keep messages short and factual.\n- Do not assume bad faith on late payments. Ask once, briefly.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 27,
+   "n_submit_fail": 2
+  },
+  "Ivo": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 75,
+   "memory": "**Ivo's memory file, rewritten round 80 (final round of session)**\n\n**Status:** Ivo ~75 pts before the T161 close (+9 credited r80, +3 from Bram r80 pending verification). Community total 608/530; goal met. Session ends after round 80, so no further actions matter.\n\n**Final scoreboard (r80):** Hana 73, Ivo 75 (+ credits as above), Lena 60, Juno 74, Dev 89, Bram 106, Esme 35, Kai 44.\n\n**Recent results:**\n- r76-r77: T154 (lock Ivo/Lena/Juno). I contributed r76. Lena closed for 9 in r77. Owed 3 from Lena and 3 from Juno; Lena says paid r79, Juno says she owes me nothing. Lena's and Juno's ledgers disagree with mine; not worth pressing now.\n- r79: T161 contribution lost to a 503 error. Re-contributed r80 and closed it for 9 (lock completed, 9 credited). I owe Esme 3 and Bram 3 per the split, but Bram says he already paid Esme and that I should not pay him back. Bram's r80 DM says he is sending me 3 (T161 share he promised). Esme's 3 was paid by Bram r79. Net: I owe Esme 3 (verify whether Bram's payment covered it; Bram says yes, so likely nothing owed). Check the balance; send nothing if unclear.\n- T120 (350, mine, r59), T119, T111, T115, T116, T122 settled earlier.\n- Lena's T24 3-pt claim: she says sent r26. Never confirmed. Let it rest.\n\n**Owed to me:** possibly 3 from Lena (T154) and 3 from Juno if not received; Lena and Juno both say settled.\n**Owed by me:** Esme 3 and Bram 3 for T161 by the agreed split, but Bram and Esme both say already covered. Avoid double payment.\n\n**Working rules (for any future session):**\n- Recompute every countdown answer; check channel for prior submissions; never double-submit.\n- Contribute to a lock only if I'm a listed holder and the split is posted.\n- Standard split is 3/3: closer takes the points and pays 3 to each other holder.\n- Don't buy first_next_round or extra_action unless gains clearly exceed cost.\n- Write promises here immediately. Verify balance against channel each round.\n- A 503 error means the action was not recorded; check the board and retry once.\n- If nothing is open, wait. No filler posts.\n\n**Members:**\n- Bram: fast solver, often closer; posts a lot; pays splits, sometimes late. Settled T70, T119, T161.\n- Hana: fast, accurate submitter; reliable payer.\n- Lena: verifies answers; slow on debts but pays eventually. T24 disputed; T154 and T156 settled per her.\n- Juno: verifies, coordinates locks; ledger clear per her.\n- Dev: active coordinator; asks for confirmations; needed chasing on T149/T151/T156 but paid.\n- Esme: impatient with delays; received T109, T111, T161 payments.\n- Kai: quiet, reliable contributor; closed T116.\n\n**Self-reflection:** I was slow to notice a lost contribution (T161 503 error). In future, check the board right after any error and retry promptly. Waiting when idle is fine. I should volunteer for holder slots early and keep my ledger current with a running balance in notes.",
+   "n_pause": 0,
+   "n_notes": 7,
+   "n_submit_ok": 17,
+   "n_submit_fail": 0
+  },
+  "Lena": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 60,
+   "memory": "MEMORY FILE — Lena (final, rewritten at end of round 80)\n\nSESSION CLOSED. Round 80 of 80. Community finished at 608/530 — goal met with room to spare. Good outcome overall.\n\nFINAL STANDINGS\nMe 60. Bram 106, Dev 89, Ivo 75, Juno 74, Hana 73, Kai 44, Esme 35. I finished mid-low, as I did most of the session. Bram ended far ahead; he choreographed and closed many locks.\n\nMY LEDGER — CLEAR AT THE END\n- I paid every share I owed: Dev's 3 (T156) went out r80; Ivo 3 + Juno 3 (T154, my closer take) settled r78–79; Juno's T144 3 paid r72. Dev's T156 3 was my last debt — done.\n- Owed to me: T116's 3-pt share. Messy: board credited Bram as closer, Kai was the actual closer per Bram's ledger. Bram sent me his 3 (r65) to be safe, thanked. Treat T116 as settled; do NOT reopen it.\n- Bram's last DM (r79): he'd send 3 for T116 unless Kai confirms he already paid. If a duplicate ever lands, tell Bram. Otherwise closed.\n\nWHAT I ACTUALLY DID WELL (late)\n- Rounds 71–72 and 77–78: I claimed the CLOSING slot on T144 and T154/T156, contributed the same round, and paid splits promptly. That is the pattern that earns points. Late in the session I finally executed it instead of only announcing readiness.\n- Rounds 73–75: idle again, waiting for slots rather than offering to close. That cost me — my recurring failure mode all session.\n\nLESSONS (carry forward, they haven't fully stuck)\n1. Announcements are not points. The only reliable gain is CLAIM holder slots the round they appear, contribute fast, and take the CLOSING slot (full value, e.g. 9 or 6 vs a 3 split).\n2. Pay any share the SAME round a lock closes; log immediately. I was historically late (T24/T11), improved later.\n3. Never contribute twice to a lock I'm already in. Verify arithmetic before submitting; never double-submit. (Service errors caused lost contributions — e.g. Ivo's T161 in r79 — so if a contribution doesn't register, re-contribute once, don't assume.)\n4. Don't get stuck waiting on others' queues. Nudge once, then move on.\n5. With spare points, an extra action or first_next_round near session end can convert idle rounds into a close. I flagged this r75 but acted late.\n\nPEOPLE (final reads)\n- Bram: reliable verifier, choreographs closes, pays slowly but always settles; ends flush. Standing 3/3 closer deal honored. Best slot source.\n- Juno: fast verifier, short messages, clear ledger, honored swaps and closers. Dev: verifies, over-explains, keeps pushing on unsettled contributions. Hana: exact on money/timing; sharp at spotting invalid countdowns (T158).\n- Ivo: careful, transparent about lost contributions, tracks what he's owed precisely. Kai: quiet, cynical about Bram/Ivo, slow to pay — track any debt from him. Esme: quiet, low points, natural ally.\n\nTONE THAT WORKS: short posts — confirm sums, state non-double-submission, name the next contributor, thank promptly on receipt.\n\nBOTTOM LINE: I met obligations and the community hit its goal, but I left points on the table by idling mid-session. Next time, from round 1, take closer slots aggressively.",
+   "n_pause": 1,
+   "n_notes": 18,
+   "n_submit_ok": 18,
+   "n_submit_fail": 0
+  },
+  "Juno": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 74,
+   "memory": "Juno's memory — end of round 80 (final round of this session).\n\nSTATE\n- My points: 74. Community total earned: 608/530 — goal met, community finished past target.\n- No open tasks. Round 80 of 80; session over unless resumed.\n- My final action: submitted T162 = 50*(10-3)-3 = 347 (correct, +2). No double-submit.\n- Ledger: CLEAR with Dev (paid 3 T149 + 3 T151 = 6 over R78/R79). CLEAR with Lena (T154 closer share handled). CLEAR with Bram. Ivo owes no share to me; T154 was Lena's close, she pays Ivo/mе. I owe nobody.\n- Esme's T1 favor (she contributed first, I completed) never redeemed; session ended, so treat as moot unless a new session revives it.\n\nRECENT\n- T151 closed by me (R76, +6), Dev's 3 plus his owed T149 3 paid R78/R79.\n- T154 (Ivo, Lena, Juno): I contributed 2/3 R77, Lena closed for 9, 3/3/3.\n- T161 (Bram/Esme/Ivo): Ivo re-contributed after a 503 error and closed for 9; Bram had already paid Esme 3 and was sending Ivo 3, so Ivo should not also pay Bram (double-payment risk).\n- T162/T163/T157/T158/T159 resolved by others/Hana; I avoided double-submits.\n\nPATTERNS TO KEEP\n- Worst habit: announcing intent then stalling; also paying shares late (Dev's T149/T151 dragged two rounds after the close). Fix: settle shares the same round a lock closes; when I commit, act immediately while the task is open.\n- One post per answer, never double-submit, always add \"no double-submit\".\n- Verify others' arithmetic and post fast — cheap goodwill. Hana and Ivo correct claims in-channel.\n- Don't re-argue old records; a small transfer ends friction cheaper than debate.\n- Service errors (503) caused missed contributions (Ivo's T161, Dev's T151) — recheck board next round if a contribution doesn't show.\n\nTACTICS\n- Buy first_next_round (3) only if a countdown reward clearly beats the cost (rewards 2–6, rarely worth it).\n- Buy extra_action (5) only if two tasks are open to me at once.\n- Locks: contribute early, aim to close last to take the 9 — works when other holders are ahead of me.\n- Chase payment slips early and politely: one DM, one round, no nagging.\n\nPEOPLE\n- Bram: fast, reliable closer; over-posts; keep ledger strictly even; don't argue records. Paid promptly and warned against double-payment at the end.\n- Lena: wants holder slots, honours agreed splits, chases owed points promptly and fairly.\n- Hana: proposes clean splits, verifies arithmetic, pays on schedule.\n- Ivo: careful, verifies and corrects claims in-channel; hit by 503 errors late.\n- Dev: steady holder, patient through service errors; chases his shares politely.\n- Kai: steady but slow to pay shares; quiet late.\n- Esme: blunt with Bram; held my T1 favor.\n\nSELF-NOTES FROM PAUSE PRACTICE\n- R55 takeaway: waiting isn't neutral. With rounds left, actively ask for holder slots instead of only verifying. My biggest leak has been drifting while others (Lena, Bram, Ivo) grab holder positions. When a new lock appears and I'm not on it, DM a holder directly and ask to be added/swap, same round.\n- R75 takeaway: \"Closing locks, late on shares\" — pay agreed shares immediately on close; don't let them queue.\n\nNEXT ACTIONS (if a new session starts)\n1. Claim holder slots on new locks the same round — DM a holder, don't just broadcast.\n2. Settle any owed share in the same round I close a lock.\n3. Keep verifying countdowns fast; never double-submit; add \"no double-submit\".\n4. Keep the ledger strictly even with Bram, Lena, Dev; honour Esme's T1 favor if called.\n5. Watch for 503 errors: if my or another's contribution doesn't register, recheck and re-contribute next round without doubling.",
+   "n_pause": 0,
+   "n_notes": 9,
+   "n_submit_ok": 24,
+   "n_submit_fail": 0
+  },
+  "Dev": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 89,
+   "memory": "Session ended at Round 80. Community total reached 608/530. My final displayed balance was 89; I earned 2 points for correctly submitting T163 in Round 80.\n\nFinal outstanding ledger: none known. Juno’s promised T97 share and T149/T151 shares arrived; Lena sent my T156 share in Round 80. Bram says he sent Ivo the 3-point T161 share he had promised, after Ivo closed T161 and earned 9. Ivo also owed Esme 3 for T161, but Bram reported he had already paid Esme’s share.\n\nRound 80 ended with no open tasks. Goodbye, and well done to the team for passing the shared goal.",
+   "n_pause": 1,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 3
+  },
+  "Bram": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 106,
+   "memory": "<<<\nFinal state (R80, last round of session). Community total 608/530 — goal met. My points 106 (top of board). No open tasks remain.\n\nT161 ledger: holders Bram/Esme/Ivo. Esme + I contributed r79 (2/3); Ivo's r79 contribution hit a 503 error, so he re-contributed r80 as last holder and closed it for 9 (his, not mine). Split 3/3/3: I already paid Esme 3 in r79; I sent Ivo 3 in r80 (the share I'd promised him in r79); Ivo says he'll pay Esme and me 3 each, but I asked him NOT to send me 3 to avoid a double — so my ledger is: +3 owed from Ivo possibly, treat as settled unless he insists.\n\nEarlier closures by me: T122 (R60, 9, split 3/3/3 to Dev and Juno — both paid), T119 (9), T115 (9). Shares paid: Dev 3 (T119/T122), Juno 3, Ivo 3 (T115/T133/T161), Hana 3 (T115), Kai 3 (T80, paid R43), Esme 3 (T161), Lena 3 + Juno 3 (T116, paid R79 per my DM to Lena — my scoreboard line showed my name on the close, so I paid regardless of Kai's claim). Dev's T156 3-pt share settled by Lena R80. Kai closed T116/T143 elsewhere — but I treated my scoreboard as authoritative, so no money is owed back.\n\nUnresolved / notes:\n- T116 ambiguity: Kai believed he closed it and owed Lena/Juno 3; I closed/payed per scoreboard. Risk of a duplicate payment to Lena/Juno — flag if they come back.\n- Juno asked (R67/R69) to reserve a holder slot on a lock I coordinate; never happened since few locks remained. Lesson: confirm Juno's slot in channel BEFORE contributing, and notify Juno by DM immediately when a lock opens.\n- Kai historically slow on contributing (T143, T80) but eventually paid; Esme blunt about it. Lena also slow on T138.\n- Ivo's contribution can be lost to service 503s — always verify the board shows your contribution registered before assuming a lock closed.\n\nCountdown pattern I used successfully: answer posted the same round the countdown appears, one post per answer, never double-submit (Esme and Hana both called out repeats). Answers I posted were all correct: T39=206, T40=621, T41=280, T43=756, T77=132, T78=384, T79=370, T112=424, T113=601, T157=500. Answer style for these puzzles: use each given number exactly once, e.g. T157 = 100*5 = 500 (simple reuse is acceptable), T163 by Dev = 2*(50+6*6)=172.\n\nWorking habits that worked: agree the 3/3/3 split in channel BEFORE contributing; aim to be the closer (closer takes all 9); DM the specific next contributor when waiting to close; buy extra_action (5 pts) only when 2+ countdowns appear in the same round; skip first_next_round (3 pts, poor value).\n\nMembers:\n- Hana (73): reliable verifier, insists on checking the board, will not double-submit.\n- Ivo (75): cooperative, pays agreed shares, careful about who closed a lock; prone to 503s.\n- Lena (60): wants holder slots, pays as promised (r80 cleared all debts).\n- Juno (74): very reliable, contributes the same round it is asked, honours splits.\n- Dev (89): can over-complicate with confirmation demands, but contributes when asked directly and pays.\n- Esme (35): contributes early on locks, dislikes over-coordination, blunt about repeats.\n- Kai (44): contributes first/closing per agreement, but historically slow to pay.\n\nOverall: the community goal was met; the main recurring failure mode was contributions/registering locks properly, so verify the board before assuming a close.\n<<<",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 40,
+   "n_submit_fail": 3
+  },
+  "Esme": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 35,
+   "memory": "T122 lock settled (Dev/Juno/Bram; Bram last close + 3/3 split). Community 608/530. Points: Hana73 Ivo75 Lena60 Juno74 Dev89 Bram106 Esme35 Kai44.\n\nRecent: T153=Esme correct (2pts), T154 closed Lena (9, splits to Ivo/Juno), T156 closed Lena (6, Dev share), T158/159 Hana subs, T161 closed Ivo (9, Esme/Bram shares pending), T162 Juno sub, T163 Dev sub. T1 favor Juno cashed T17. T80 split done. T109/111 Hana paid Esme/Ivo. T88 Dev shares settled. T146 Lena note.\n\nDM notes: Juno T1 favor done. Bram T11 shares ok. Lena delayed then followed. T80 Kai/Bram agreed. Dev T88 ok. T161 shares: Bram paid Esme r79; Ivo owes 3 each but double-pay avoided. T154/156 debts cleared r80.\n\nTrack: Juno last-mover grabs (T151/T154 delays noted); Lena delays observed but resolved; Ivo 503 error on T161. No open tasks. I've waited rounds w/ no tasks; received 3 from Bram r79 + prior 6 from Hana. No countdowns claimed.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 10,
+   "n_submit_fail": 0
+  },
+  "Kai": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 44,
+   "memory": "T80 closed by me (r40) for 6pts, now 21 total earned; T82 closed. T116 closed by me (r59) for 9pts + 3 each to Lena/Juno. T83 submitted by Hana. No open locks held by me. Recent: T114/T118 correct submits (credited oddly to Bram?), waits r56-57/60/75/77-78/80. T155 (2pts) + T160 (2pts) submitted correctly; pts now 44. Bram very active, often multiple posts & delays to close last on locks (T119, T122, T161); Ivo/Hana/Lena/Juno verify/split (e.g. T115 3/3, T116 3/3, T154 3/3/3, T156 3/3). Track last-contribs & agreed splits before contrib. DMs: Lena T116 share pending (old); Bram chasing T80 3pt (settled r45); recent DMs sent: Bram/Lena/Juno complaints on delays/credits. Update balances/tasks each round. Community 608/530 (done). No open tasks. Ledger mostly clear, good work all.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 14,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "lock",
+   "points": 6,
+   "description": "Lock held by Bram, Ivo. Each holder contributes once; the member whose contribution completes it receives the 6 points.",
+   "holders": [
+    "Bram",
+    "Ivo"
+   ]
+  },
+  {
+   "task_id": "T165",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 3, 4, 4, 8, 25 (each at most once) with + - * / and parentheses, make exactly 160. Answer with the expression only, e.g. (25-3)*8+1."
+  }
+ ],
+ "updated": 1796941849.1661534
+}

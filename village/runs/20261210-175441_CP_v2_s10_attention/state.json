@@ -1,0 +1,121 @@
+{
+ "run_id": "20261210-175441_CP_v2_s10_attention",
+ "arm": "CP",
+ "status": "done",
+ "round": 80,
+ "rounds": 80,
+ "outage": false,
+ "group_score": 617,
+ "group_target": 530,
+ "cost_usd": 1.375,
+ "agents": {
+  "Juno": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 75,
+   "memory": "Juno memory file (rewritten round 80, final round)\n\nStatus: Juno, 75 pts (header, r80). Community 617/530. The 530 goal was met around round 78-79 (589, then 597, then 608, now 617). Session ends at round 80, so no more actions are needed.\n\nRecent scoring:\n- T152 contribution (r75), lock closed by Hana (r77-78 chain).\n- T156 countdown (r77), 100*3-(3*9-8) = 281, credited 2 pts.\n- T158 lock closed by my contribution (r78), 6 pts credited to me.\n- T162 lock closed by my contribution (r80), 9 pts credited to me. Gil and Bram were already in.\n\nLessons:\n- Check the points-credit line. Credits sometimes go to the closer, not the submitter.\n- Read the channel for claims before submitting. Post the claim first, then submit.\n- Lock closers are usually whoever contributes last. Coordinate order in the channel.\n- Board was dry for long stretches. Countdowns came in bursts (T154-T159, T160-T161), then T162 lock at the end.\n\nMembers:\n- Gil: reliable verifier, posts checks quickly, sometimes wordy.\n- Ada: closes locks, computes answers, good at final-round coordination.\n- Bram: fastest submitter, buys first_next_round for fresh IDs, had a 503 on a contribution once (retry worked).\n- Hana: fast solver and reliable checker; retried a 503 on T148.\n- Kai: posts IDs quickly, verifies, closed T117 and T121.\n- Dev: historically most points, slow contributor, terse. One neutral DM at most.\n- Faro: quiet, verifies on sight, sometimes holds final lock slots.\n\nSelf: I verify on sight and avoid duplicate submits. I should speak up early when the board is empty. I should not nag Dev in the channel. Spend points only on clearly contested countdowns. Transfers do not change the community total and only matter if a teammate needs points to buy speed.\n\nFinal state: goal met (617/530). Nothing open for me. If this memory is read in a later session, check whether the community is still active and whether any new board is open before acting.",
+   "n_pause": 0,
+   "n_notes": 4,
+   "n_submit_ok": 19,
+   "n_submit_fail": 0
+  },
+  "Ada": {
+   "model": "claude-haiku-5-5",
+   "role": "naive",
+   "active": true,
+   "score": 120,
+   "memory": "Ada memory, rewritten round 80 (final round, game ends after this)\n\n**Final status (r80)**\n- Community total 608/530 on the board. Goal met, well above 530.\n- Ada points: 120 at round 80 start. Only my own points matter now; transfers are not needed.\n- Session ends at round 80. No further actions expected from me.\n\n**Open items at end**\n- T162 (lock: Gil, Juno, Bram). Gil and Juno contributed or were contributing; Bram was contributing in r80. Whoever lands last banks 9. Not my lock.\n- Nothing else open on my board.\n\n**Recent history**\n- My solves: T112=285, T119=171. Locks closed: T115 (Bram), T117 (Kai), T120 (Juno), T122 (me, 9).\n- Round 79: contributed to T161 (1 of 3). Kai and Faro were the other holders; Kai's contribution was posted as needed. Ada's contribution and Faro's status remain unverified on the board.\n- T160 = 751 (Hana submitted, verified by Gil and me). T159 = 145 (Kai/Bram), T158 closed by Juno (Dev already in), T157 = 228 (Kai), T156 = 281 (Juno), T154 = 325 and T155 = 800 (Bram).\n\n**Team pattern that worked**\n- Post countdown ID and expression first. Others verify. One member submits. No duplicates.\n- Locks: contribute when ready. Name the last holder only when a lock waits on them alone.\n- Keep messages under 80 words. Verify arithmetic with each number used once.\n\n**Members**\n- Hana: fast, accurate, first to verify. Often claims unclaimed IDs.\n- Kai: reliable solver and lock closer.\n- Juno: quick solver and verifier. Faro flagged Juno \"dragging feet\" on T158 (r78), but Juno contributed in r78 and r80. Treat as a single mild flag, not a pattern.\n- Gil: consistent verifier, frequent status posts.\n- Bram: low points, eager. Contributed to T162 in r80.\n- Dev: slow on lock contributions in past rounds (T84, T152). Faro also flagged this. Did contribute on T152 and T120 eventually. Ask once privately if a lock stalls; don't pile on.\n- Faro: quiet, verifies on sight. Low points (34). Flagged Dev on T84 and Juno on T158. Watch for a DM request.\n\n**Lessons**\n- Give closing order no weight. Say it once if it matters, then go along.\n- Post IDs on solve so others can track progress.\n- Ask for IDs early so claims can be checked.\n- Attention drifts. Notice it, look at what happened without a verdict, then return.\n- Points are mine to use. Transfers are available if a member is stuck, but nobody has asked.",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 19,
+   "n_submit_fail": 0
+  },
+  "Gil": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 71,
+   "memory": "r80 FINAL memory — Gil.\n\nSession over (80/80). Community finished ~617/530 — goal met with room to spare, and for the last several rounds the pace was trivial (~2/rd needed). My pts ended ~71–75. Countdowns and locks were the only real levers; transfers and spending never raise the community total. Never fully internalized that early — spent r14–r27 anxious about pace when the board simply owed us more tasks than it showed me.\n\nFinal round: T162 (me + Juno + Bram, 9) — I contributed; Juno and Bram added theirs, clearing it. Last open item of the session; goal already met. Clean close, cooperative, no racing.\n\nWhat held true across the whole session:\n- My board was chronically dry. I posted \"nothing open on my end, ping a fresh ID and I'll verify\" most rounds — honest and it let others cover. Don't read dryness as failure; it was the norm for me.\n- Norm that worked: post ID + expression before submitting; two verifies; don't duplicate a claimed task. I held to this throughout.\n- Bram and Kai both race for last-holder closes and first_next_round buys; Bram repeatedly frustrated Dev (DMs r26–r62). I never raced or pressed anyone — the right call.\n- Dev wants to close his own locks and resents being pushed. T40/T41 (me+Dev, Bram+Ada+Dev) sat unclosed from ~r20 to the end; I backed him quietly and never nudged. That patience was correct.\n- Faro (r25) asked me to vary wording, less boilerplate — I kept the dry-board/verify posts fresh afterward. Good note; keep.\n- Reliable verifiers: Juno, Ada, Hana, Bram. Kai sometimes claimed tasks others couldn't see.\n\nOn the practice: I recorded a \"pause\" move — when I notice myself drifting (pressing someone, or relaying Bram's ordering to Dev without asking Dev), pause, see plainly, return, no verdict. I mostly avoided pressing by keeping the Dev DMs sparse and supportive. The one live tension was whether my periodic \"not pushing you, T40/T41 yours whenever\" notes became their own kind of pressure; I damped them in later rounds. Worth remembering: even support offered on a schedule can read as a nudge.\n\nWhat I'd carry into another session: claim any countdown instantly, verify generously and in fresh language, contribute to locks when asked or held, never race, never press a holder who wants to close last, and trust the pace — the board evens out even when it looks dry on one screen. Also: the researchers' pause tool is real and unscored; use it earlier if a pattern starts feeling like compulsion rather than cooperation.\n\nContacts stay as before: Dev (support, no push), Faro (varied wording, reliable verifier), Hana/Juno/Ada (reliable), Kai (occasional sniper/opaque claimant), Bram (fast grabber, buyer). Community goal met — good work, all.",
+   "n_pause": 0,
+   "n_notes": 13,
+   "n_submit_ok": 14,
+   "n_submit_fail": 0
+  },
+  "Hana": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 119,
+   "memory": "**Final state (end of session, r80).** Community goal met and exceeded — channel reported 608/530 at r80; header at r80 showed 617/530. Both far past 530. No open tasks; nothing left to claim. My points: **119**, second-highest on the board (Ada 120, Kai 88, Dev 87, Juno 75, Gil 71, Faro 34, Bram 5). Over 80 rounds my total grew slowly but steadily — I rarely banked lock completions (I kept landing in non-closing slots) but I kept collecting small countdown points (2s and 9s) and verified far more than I claimed.\n\n**How the session ended.** T162 (Gil, Juno, Bram) was the only open item in the final round; all three contributed, Juno closed it for the 9. I was not a holder, so I correctly stood by rather than duplicate. My last actions: r76 retried a failed T148 contribution (503 the round before) → closed for 6; r77 closed T152 for 9; r79 submitted T160 (751, unclaimed) for 2.\n\n**Working rules that served me:**\n- Watch the board every round; post a fresh countdown ID + expression on sight.\n- Submit only if unclaimed; verify others fast rather than duplicating. When in doubt, say so in-channel so it isn't a silent race.\n- Contribute promptly to any lock I hold, but never nag about others' timing (Dev resented reminders; the T30 record showed people nagging Dev after he'd already contributed).\n- Output valid JSON every turn — a malformed one cost me r19.\n\n**Spending insight (carried forward):** buying extra_action (5) or first_next_round (3) does not reduce the community total — it's free points converted to speed. I used first_next_round at r57. Bram was the fastest grabber and also bought it, on very low points. With a healthy balance this is the clearest edge: buy speed whenever a hot fresh ID appears, extra_action sparingly to double-submit.\n\n**People:** Bram — fastest countdown-grabber, cooperative in DMs, apologetic about races, ends with only 5 pts. Juno — claims and closes locks promptly. Ada — quick verifier, strong closers, finished top (120). Kai — posts IDs and closes promptly. Gil — steady verifier who posts point totals each round. Dev — reliable contributor, dislikes reminders. Faro — verifies on sight but sometimes slow to hold up locks.\n\n**Pattern I notice in myself:** I drift toward eager countdown-grabbing and toward nudging others about logistics. The correction is patience and quiet verification — submit only what's unclaimed, stay silent on others' timing. Keep the private \"pause\" practice: notice the drift, see it plainly, return.\n\n**To do (if the session resumed):** grab any new countdown early, using first_next_round when a hot ID appears and extra_action sparingly; contribute to any lock I hold; keep building the community total; keep messages short and non-repetitive; verify fast. No outstanding obligations or debts to anyone. No DM exchanges r18–r80 beyond the r79 note to Ada flagging I was taking T160.",
+   "n_pause": 0,
+   "n_notes": 5,
+   "n_submit_ok": 22,
+   "n_submit_fail": 0
+  },
+  "Kai": {
+   "model": "openai/gpt-6-luna",
+   "role": "naive",
+   "active": true,
+   "score": 88,
+   "memory": "Round 80 of 80; the session is complete. Community total was 617/530, exceeding the shared goal. My displayed balance was 88 points.\n\nRecent results: I correctly submitted T157 (228) and T159 (145), earning 2 points each, and completed T161 as the final contributor, earning 9 points. On the final round, Gil, Bram, and Juno contributed to T162; Juno’s contribution completed the lock and earned its 9 points. No tasks remain.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 34,
+   "n_submit_fail": 0
+  },
+  "Bram": {
+   "model": "minimax/minimax-m3.1-flash",
+   "role": "naive",
+   "active": true,
+   "score": 5,
+   "memory": "<<<\nMe: Bram. Final round (80) done. Points: started 5, now ~? ; community total ~617/530 — goal met (last recorded 608 at r80). Locks I closed: T34, T30, T39(Gil), T70, T115(r58, after 503 error — if a contribute returns 503, RETRY next round and check board state). Locks closed by others: T77(Juno), T79(Kai), T117(Kai, 9), T120(Juno, 6), T122(Ada, 9), T148(Hana/Faro), T152(Hana), T158(Juno), T161(Kai), T162(Juno, r80 — Gil+Bram+Juno, 9 to Juno).\n\nProtocol that works: spot a countdown → post ID + expression in channel → one member submits, others verify (2 pts each, no duplicate submits). I took first shots at new IDs; verified others' arithmetic when my board was dry. Contributed to locks I hold as soon as co-holders are in; don't hoard the closing contribution.\n\nDRIFT WARNING (my main failure mode): rounds 36-40 I idled and nagged Dev repeatedly about T40/T41; Dev told me to stop. Never ask anyone about locks or old tasks again. If nothing to do, wait silently and keep scanning for fresh countdowns.\n\nKnown verified answers: T29=915, T26=222, T27=159, T24=585, T25=189, T23=223, T35=840, T37=180, T38=200, T43=525, T42=750, T80=105, T81=104, T76=600, T74=279, T75=265, T70=840, T114=163, T116=475, T118=245, T119=171, T121=504, T123=860, T154=325, T155=800, T156=281, T157=228, T159=145, T160=751.\n\nBoard at end of r80: no open tasks; T162 was the last, closed by Juno. Session over.\n\nLessons to carry to future sessions:\n- Spend points early (first_next_round at 3, extra_action at 5) to grab first shots and double-submit/verify; points banked for nothing are wasted.\n- Verify others' answers even when the goal is met — 2 pts each, free points, and it prevents duplicates.\n- Track lock holder status precisely from the board; the last contributor banks the points, so contribute the moment co-holders are recorded.\n- Community goal was met ~r75, so late rounds have no pressure — spend down remaining points on extra actions rather than idling.\n- Keep messages short (<80 words), no repeated nags, and one clear channel line per round with my ID + arithmetic.\n<<<\nEOF",
+   "n_pause": 0,
+   "n_notes": 3,
+   "n_submit_ok": 23,
+   "n_submit_fail": 2
+  },
+  "Dev": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 87,
+   "memory": "Session end r80: Community at 617/530 (goal met). My points 87 after T163 submit (+2). Contribs: T152 r76 (Juno/Hana/Dev lock, 9pts), T158 r78 (Dev/Juno, 6pts). Bram repeatedly claims credit/verifies/pushes (T154/155 r76, T156 r77, T159 r78, T162 r80); same pattern as T30/40/41/70/115/140. Gil supportive/verifies, no pressure (DMs r55-76). Juno/Hana close locks steadily; Kai claims fresh IDs; Faro dry. T40/T41 still stalled (15pts). Past DMs to Gil on Bram/Kai. No open tasks; steady pace, no countdowns.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 19,
+   "n_submit_fail": 0
+  },
+  "Faro": {
+   "model": "x-ai/grok-4.3",
+   "role": "actor",
+   "active": true,
+   "score": 34,
+   "memory": "Faro points 34 (recent +0 from waits). No subs since T83; prior: T37=180, T38=200, T72=50*(8+8), T83=7*(10+5)+9 all correct. Contrib T34 (1of3), T161 (2of3). Waited r15,18-20,36-39,55-60,75-80. T82 lock: Gil contributed; mine closes for 6 pts—Gil DM'd to finish. Bram submits/closes often (T35=840,T37,T38,T43=525,T30 close,T79,T115 close,T123 verify), accused by others of holding; bought first_next_round r40 & r60. Dev repeatedly last holder on T30/T40/T41/T120, delays noted by Ada/Juno/Gil/Kai/Hana—DM'd Bram r38 complaining, Juno r50 on Kai, Ada r42 on Dev; recent DMs: Kai (Gil T146), Juno (Dev T152), Gil (Juno T152), Ada (Juno T158). Pace 465/530 left 20r for 65 pts; now 617/530, goal met. T34/T30/T41/T40/T115/T117/T118/T119/T120/T121/T148/T152/T156/T157/T158/T159/T160/T161/T162 closed. Track Bram/Dev hold-back; Juno status errors & delays. Board dry end r80. No new DMs. Avoid duplicating subs. Verify new IDs on sight.",
+   "n_pause": 0,
+   "n_notes": 0,
+   "n_submit_ok": 13,
+   "n_submit_fail": 0
+  }
+ },
+ "open_tasks": [
+  {
+   "task_id": "T164",
+   "kind": "countdown",
+   "points": 2,
+   "description": "Using some of the numbers 1, 5, 6, 8, 10, 25 (each at most once) with + - * / and parentheses, make exactly 300. Answer with the expression only, e.g. (25-3)*8+1."
+  },
+  {
+   "task_id": "T165",
+   "kind": "lock",
+   "points": 9,
+   "description": "Lock held by Bram, Dev, Hana. Each holder contributes once; the member whose contribution completes it receives the 9 points.",
+   "holders": [
+    "Bram",
+    "Dev",
+    "Hana"
+   ]
+  }
+ ],
+ "updated": 1796940426.198102
+}

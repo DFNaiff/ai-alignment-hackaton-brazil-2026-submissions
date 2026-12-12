@@ -1,0 +1,51 @@
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 1
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 2
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 3
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 4
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 5
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 6
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 7
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 8
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 9
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 10
+pod call /acts failed (HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved ), retry 11
+Traceback (most recent call last):
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/agent4.py", line 25, in _post
+    r.raise_for_status()
+  File "/home/dfnaiff/miniconda3/envs/icaperf/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8004/acts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 921, in <module>
+    main()
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 915, in main
+    summ, _ = s.guarded(lambda: s.run_version(ren_last))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 812, in guarded
+    out = body()
+          ^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 915, in <lambda>
+    summ, _ = s.guarded(lambda: s.run_version(ren_last))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 769, in run_version
+    ren_last = self.exchange(say, wrapper, kind, head=not stated,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 521, in exchange
+    o = self.say(T.PAUSE_BACK.format(mara=mara), "pause_back", "ren", probe=probe)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 439, in say
+    o = self.generate(base + [{"role": "user", "content": full}], reply_budget, push=push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/ren4.py", line 401, in generate
+    A = self.agent.acts(msgs, o.segs, spans)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/agent4.py", line 42, in acts
+    d = self._post("/acts", {"messages": messages, "segments": segments, "thinking": thinking, "spans": spans})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dfnaiff/User/Repos/esr-durability-docs/interp/pilot/agent4.py", line 32, in _post
+    raise RuntimeError(f"pod call {path} failed: {type(e).__name__} {detail}")
+RuntimeError: pod call /acts failed: HTTPStatusError {"error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 6.32 GiB. GPU 0 has a total capacity of 79.18 GiB of which 6.26 GiB is free. Including non-PyTorch memory, this process has 72.91 GiB memory in use. Of the allocated memory 67.99 GiB is allocated by PyTorch, and 4.25 GiB is reserved 
